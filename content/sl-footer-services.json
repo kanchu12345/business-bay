@@ -1,0 +1,112 @@
+{
+  "locale": "en-LK",
+  "region": "Colombo, Western Province, Kandy & Galle, Sri Lanka",
+  "contact": {
+    "phoneDisplay": "074 113 4881",
+    "phoneHref": "tel:+94741134881",
+    "whatsappHref": "https://wa.me/94741134881",
+    "email": "info@businessbay.lk"
+  },
+  "footerAboutColumn": {
+    "heading": "About",
+    "links": [
+      { "label": "Our Sri Lanka Story", "href": "#about" },
+      { "label": "The Business Bay Standard", "href": "#about" },
+      { "label": "Why Homeowners Choose Us", "href": "#compare" },
+      { "label": "Colombo & Island-Wide Reviews", "href": "#testimonials" },
+      { "label": "Pricing & Warranty FAQ", "href": "#faq" }
+    ]
+  },
+  "footerServicesColumn": {
+    "heading": "Services",
+    "links": [
+      { "label": "Split & Inverter AC Service", "serviceKey": "ac-servicing", "href": "#services" },
+      { "label": "AC Jet Wash & Deep Clean", "serviceKey": "coil-cleaning", "href": "#services" },
+      { "label": "Roof & Wall Waterproofing", "serviceKey": "waterproofing", "href": "#services" },
+      { "label": "Electrical & Solar Backup", "serviceKey": "electrical", "href": "#services" },
+      { "label": "Plumbing & Pump Repair", "serviceKey": "plumbing", "href": "#services" },
+      { "label": "Interior & Exterior Painting", "serviceKey": "painting", "href": "#services" },
+      { "label": "Carpentry & Handyman", "serviceKey": "handyman", "href": "#services" },
+      { "label": "Overhead Water Tank Cleaning", "serviceKey": "water-tank", "href": "#services" }
+    ],
+    "amcFooterLink": {
+      "label": "Annual Maintenance Plans (AMC) →",
+      "serviceKey": "annual-contracts",
+      "href": "#services"
+    }
+  },
+  "serviceCards": [
+    {
+      "order": 1,
+      "serviceKey": "annual-contracts",
+      "title": "Annual Maintenance Plans",
+      "buttonLabel": "Annual Maintenance Plans",
+      "pricing": "Plans from LKR 4,500 / month",
+      "description": "Scheduled preventive home & office AMC plans with 24/7 priority emergency cover across Colombo, Western Province, Kandy, and Galle."
+    },
+    {
+      "order": 2,
+      "serviceKey": "ac-servicing",
+      "title": "Split & Inverter AC Service",
+      "buttonLabel": "Split & Inverter AC Service",
+      "pricing": "From LKR 3,500 per unit",
+      "description": "Our thorough 14-point Split & Inverter AC service keeps cooling crisp and CEB/LECO electricity bills low through Sri Lanka’s tropical heat."
+    },
+    {
+      "order": 3,
+      "serviceKey": "coil-cleaning",
+      "title": "AC Jet Wash & Deep Clean",
+      "buttonLabel": "AC Jet Wash & Deep Clean",
+      "pricing": "From LKR 5,500 per unit",
+      "description": "Mess-free waterproof bag Jet Wash and evaporator coil restoration to eliminate monsoon mold odors, coastal salt-air buildup, and compressor strain."
+    },
+    {
+      "order": 4,
+      "serviceKey": "waterproofing",
+      "title": "Roof & Wall Waterproofing",
+      "buttonLabel": "Roof & Wall Waterproofing",
+      "pricing": "Free Moisture Survey · From LKR 1,200 / sq.ft",
+      "description": "SLS-certified flat roof, balcony, bathroom, and exterior wall waterproofing with thermal dampness tracing to stop monsoon leaks for good."
+    },
+    {
+      "order": 5,
+      "serviceKey": "electrical",
+      "title": "Electrical & Solar Backup",
+      "buttonLabel": "Electrical & Solar Backup",
+      "pricing": "Inspection from LKR 2,500",
+      "description": "CEB & IET-compliant fault finding, DB board upgrades, lightning-surge protection, solar inverter backup, and generator changeover wiring."
+    },
+    {
+      "order": 6,
+      "serviceKey": "plumbing",
+      "title": "Plumbing & Pump Repair",
+      "buttonLabel": "Plumbing & Pump Repair",
+      "pricing": "Inspection from LKR 2,500",
+      "description": "Pressure pump & float-switch repairs, hot water geyser servicing, thermal concealed leak detection, and high-pressure monsoon drain jetting."
+    },
+    {
+      "order": 7,
+      "serviceKey": "painting",
+      "title": "Interior & Exterior Painting",
+      "buttonLabel": "Interior & Exterior Painting",
+      "pricing": "Free On-Site Quote · From LKR 95 / sq.ft",
+      "description": "Flawless move-in repaints, office refreshes, and anti-fungal Nippon & Dulux WeatherShield exterior coatings for Sri Lankan homes and villas."
+    },
+    {
+      "order": 8,
+      "serviceKey": "handyman",
+      "title": "Carpentry & Handyman",
+      "buttonLabel": "Carpentry & Handyman",
+      "pricing": "From LKR 2,500 per visit",
+      "description": "Yale & smart door lock fitting, swollen monsoon timber door alignment, pantry hinges, laser-levelled TV mounting, and bathroom resealing."
+    },
+    {
+      "order": 9,
+      "serviceKey": "water-tank",
+      "title": "Overhead Water Tank Cleaning",
+      "buttonLabel": "Overhead Water Tank Cleaning",
+      "pricing": "From LKR 4,500 per tank",
+      "description": "SLS food-safe overhead & underground sump draining, sludge vacuuming, high-pressure scrubbing, disinfection, and before/after photo proof."
+    }
+  ]
+}
