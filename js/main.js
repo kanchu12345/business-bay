@@ -358,6 +358,33 @@ function initSearch() {
 }
 
 /* Scroll-Reveal Animations */
+let scrollRevealObserver = null;
+
+function observeScrollAnimations(root = document) {
+  const els = root.querySelectorAll('[data-animate]:not(.is-visible)');
+  if (!els.length) return;
+
+  const prefersReduced =
+    window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  const reveal = (el) => el.classList.add('is-visible');
+
+  if (prefersReduced || !('IntersectionObserver' in window)) {
+    els.forEach(reveal);
+    return;
+  }
+
+  const viewportH = window.innerHeight || document.documentElement.clientHeight;
+  els.forEach((el) => {
+    const rect = el.getBoundingClientRect();
+    if (rect.top < viewportH * 0.96 && rect.bottom > 0) {
+      reveal(el);
+    } else if (scrollRevealObserver) {
+      scrollRevealObserver.observe(el);
+    }
+  });
+}
+
 function initScrollAnimations() {
   const animatedEls = document.querySelectorAll('[data-animate]');
   if (!animatedEls.length) return;
@@ -372,27 +399,47 @@ function initScrollAnimations() {
     return;
   }
 
-  const observer = new IntersectionObserver(
+  scrollRevealObserver = new IntersectionObserver(
     (entries) => {
       entries.forEach((entry) => {
         if (entry.isIntersecting) {
           reveal(entry.target);
-          observer.unobserve(entry.target);
+          scrollRevealObserver.unobserve(entry.target);
         }
       });
     },
-    { threshold: 0.12, rootMargin: '0px 0px -40px 0px' }
+    { threshold: 0.08, rootMargin: '0px 0px -30px 0px' }
   );
 
-  const viewportH = window.innerHeight || document.documentElement.clientHeight;
-  animatedEls.forEach((el) => {
-    const rect = el.getBoundingClientRect();
-    if (rect.top < viewportH * 0.95 && rect.bottom > 0) {
-      reveal(el);
-    } else {
-      observer.observe(el);
+  observeScrollAnimations(document);
+
+  // Scroll listener fallback so no element ever stays stuck invisible
+  let scrollTicking = false;
+  const checkRemainingOnScroll = () => {
+    scrollTicking = false;
+    const remaining = document.querySelectorAll('[data-animate]:not(.is-visible)');
+    if (!remaining.length) {
+      window.removeEventListener('scroll', onScrollFallback);
+      return;
     }
-  });
+    const vh = window.innerHeight || document.documentElement.clientHeight;
+    remaining.forEach((el) => {
+      const rect = el.getBoundingClientRect();
+      if (rect.top < vh * 0.98 && rect.bottom > 0) {
+        reveal(el);
+        if (scrollRevealObserver) scrollRevealObserver.unobserve(el);
+      }
+    });
+  };
+
+  const onScrollFallback = () => {
+    if (!scrollTicking) {
+      scrollTicking = true;
+      window.requestAnimationFrame(checkRemainingOnScroll);
+    }
+  };
+
+  window.addEventListener('scroll', onScrollFallback, { passive: true });
 }
 
 /* Count-Up Stats Animation */
@@ -487,8 +534,8 @@ function initReviews() {
       filter === 'all' ? REVIEWS_DATA : REVIEWS_DATA.filter((r) => r.category === filter);
     grid.innerHTML = list
       .map(
-        (r) => `
-      <article class="review-card">
+        (r, idx) => `
+      <article class="review-card" data-animate="fade-up" style="--anim-delay: ${Math.min(idx * 60, 300)}ms;">
         <div>
           <div class="review-card-head">
             <span class="review-stars" aria-label="${r.rating} out of 5 stars">★★★★★</span>
@@ -506,6 +553,7 @@ function initReviews() {
       </article>`
       )
       .join('');
+    observeScrollAnimations(grid);
   };
 
   render('all');

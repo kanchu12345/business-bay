@@ -138,16 +138,40 @@ button {
 }
 
 .btn-primary {
+  position: relative;
+  overflow: hidden;
   background: linear-gradient(135deg, var(--bb-navy) 0%, var(--bb-royal) 55%, var(--bb-cobalt) 100%);
   color: var(--bb-white);
   border-color: rgba(184, 194, 204, 0.35);
   box-shadow: 0 6px 20px rgba(0, 56, 112, 0.28);
 }
 
+.btn-primary::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 65%;
+  height: 100%;
+  background: linear-gradient(
+    110deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.28) 50%,
+    transparent 100%
+  );
+  transform: skewX(-22deg);
+  transition: left 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+}
+
 .btn-primary:hover {
   transform: translateY(-2px);
   box-shadow: 0 10px 26px rgba(0, 74, 153, 0.38);
   border-color: var(--bb-silver);
+}
+
+.btn-primary:hover::after {
+  left: 140%;
 }
 
 .btn-silver {
@@ -477,7 +501,28 @@ button {
   background: var(--bb-midnight);
 }
 
-.hero-bg {
+@keyframes heroBgZoom {
+  0% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(1.08);
+  }
+}
+
+@keyframes heroSlideIn {
+  0% {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-bg,
+.hero img.hero-bg {
   position: absolute;
   inset: 0;
   width: 100%;
@@ -485,6 +530,8 @@ button {
   object-fit: cover;
   object-position: center;
   z-index: 0;
+  animation: heroBgZoom 18s ease-in-out infinite alternate;
+  will-change: transform;
 }
 
 .hero-overlay {
@@ -521,6 +568,7 @@ button {
   text-transform: uppercase;
   margin-bottom: 20px;
   backdrop-filter: blur(8px);
+  animation: heroSlideIn 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.05s both;
 }
 
 .hero-pill-dot {
@@ -541,6 +589,7 @@ button {
   margin: 0 0 18px;
   color: var(--bb-white);
   text-shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+  animation: heroSlideIn 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.16s both;
 }
 
 .hero h1 span {
@@ -552,6 +601,7 @@ button {
   color: rgba(244, 247, 250, 0.9);
   max-width: 620px;
   margin: 0 0 30px;
+  animation: heroSlideIn 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.28s both;
 }
 
 .hero-cta-group {
@@ -559,6 +609,7 @@ button {
   flex-wrap: wrap;
   gap: 14px;
   align-items: center;
+  animation: heroSlideIn 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.4s both;
 }
 
 .hero-trust-inline {
@@ -570,6 +621,7 @@ button {
   border-top: 1px solid rgba(184, 194, 204, 0.25);
   font-size: 0.88rem;
   color: var(--bb-silver-light);
+  animation: heroSlideIn 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.52s both;
 }
 
 .hero-trust-inline span {
@@ -769,13 +821,13 @@ button {
   justify-content: center;
   margin-bottom: 20px;
   color: var(--bb-navy);
-  transition: background var(--transition), color var(--transition), transform var(--transition);
+  transition: background var(--transition), color var(--transition), transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .service-card:hover .service-icon-wrap {
   background: linear-gradient(135deg, var(--bb-navy) 0%, var(--bb-royal) 100%);
   color: var(--bb-white);
-  transform: scale(1.05);
+  transform: scale(1.1) rotate(-4deg);
 }
 
 .service-card h3 {
@@ -1172,7 +1224,7 @@ button {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  transition: transform 0.4s ease;
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .insta-tile:hover img {
@@ -1239,6 +1291,12 @@ button {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.blog-card:hover .blog-thumb img,
+.blog-card:hover img {
+  transform: scale(1.07);
 }
 
 .blog-body {
@@ -1841,28 +1899,28 @@ button {
   opacity: 0;
   will-change: opacity, transform;
   transition:
-    opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1) var(--anim-delay, 0ms),
-    transform 0.65s cubic-bezier(0.22, 1, 0.36, 1) var(--anim-delay, 0ms);
+    opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1) var(--anim-delay, 0ms),
+    transform 0.75s cubic-bezier(0.22, 1, 0.36, 1) var(--anim-delay, 0ms);
 }
 
 [data-animate="fade-up"] {
-  transform: translateY(24px);
+  transform: translateY(42px);
 }
 
 [data-animate="fade-down"] {
-  transform: translateY(-24px);
+  transform: translateY(-36px);
 }
 
 [data-animate="fade-left"] {
-  transform: translateX(24px);
+  transform: translateX(-48px);
 }
 
 [data-animate="fade-right"] {
-  transform: translateX(-24px);
+  transform: translateX(48px);
 }
 
 [data-animate="zoom-in"] {
-  transform: scale(0.95);
+  transform: scale(0.9);
 }
 
 [data-animate].is-visible {
@@ -1876,6 +1934,20 @@ button {
     transform: none !important;
     transition: none !important;
   }
+  .hero-bg,
+  .hero img.hero-bg,
+  .hero-pill,
+  .hero h1,
+  .hero-lead,
+  .hero-cta-group,
+  .hero-trust-inline {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+  .btn-primary::after {
+    display: none;
+  }
   .fab-whatsapp::before {
     animation: none !important;
     display: none;
@@ -1884,7 +1956,10 @@ button {
   .pillar-card,
   .blog-card,
   .testimonial-card,
-  .review-card {
+  .review-card,
+  .service-icon-wrap,
+  .insta-tile img,
+  .blog-thumb img {
     transition: none !important;
   }
 }
