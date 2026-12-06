@@ -1536,25 +1536,61 @@ button {
   color: var(--bb-silver-dark);
 }
 
-.footer-credit {
-  margin: 0;
-  font-size: 0.82rem;
-  color: var(--bb-silver);
-  letter-spacing: 0.01em;
-}
-
-.footer-credit a {
-  color: var(--bb-silver-light);
-  font-weight: 600;
+.infinite-credit-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #0b131e;
+  border: 1px solid rgba(86, 180, 249, 0.25);
+  border-radius: 50px;
+  padding: 7px 14px;
+  font-size: 0.78rem;
+  color: #e2e8f0;
   text-decoration: none;
-  border-bottom: 1px solid rgba(192, 200, 212, 0.35);
-  padding-bottom: 1px;
-  transition: color var(--transition), border-color var(--transition);
+  letter-spacing: 0.02em;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-.footer-credit a:hover {
-  color: var(--bb-white);
-  border-bottom-color: var(--bb-white);
+.infinite-credit-icon {
+  flex-shrink: 0;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.infinite-credit-text {
+  line-height: 1;
+}
+
+.infinite-credit-brand {
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  background: linear-gradient(90deg, #ffffff 0%, #8cd3ff 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.infinite-credit-arrow {
+  color: #3bb873;
+  font-weight: 700;
+  font-size: 0.9rem;
+  line-height: 1;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.infinite-credit-badge:hover {
+  transform: translateY(-2px);
+  border-color: #56b4f9;
+  box-shadow: 0 6px 20px rgba(86, 180, 249, 0.25);
+}
+
+.infinite-credit-badge:hover .infinite-credit-icon {
+  transform: scale(1.15);
+}
+
+.infinite-credit-badge:hover .infinite-credit-arrow {
+  transform: translate(2px, -2px);
 }
 
 /* ==========================================================================
