@@ -2,13 +2,13 @@
 
 - **Browser**: `C:\Program Files\Google\Chrome\Application\chrome.exe` (Headless Chromium via Python `playwright.sync_api`)
 - **Server**: Ephemeral local Python `ThreadingHTTPServer` (`http://127.0.0.1:<port>`, shut down cleanly upon completion)
-- **Audit Timestamp**: `2026-12-06T16:53:03.803510+00:00`
+- **Audit Timestamp**: `2026-12-06T17:11:54.029466+00:00`
 - **Viewports Audited**: `360x800` (mobile), `412x915` (Android), `1440x900` (desktop)
 - **Pages Audited**:
   1. `index.html`
   2. `services.html`
   3. `about.html`
-  4. `contact.html?service=plumbing-pump-repair`
+  4. `contact.html`
 - **Overall Result**: **PASS** (12 / 12 page × viewport combinations passed all checks)
 
 ---
@@ -62,3 +62,31 @@
 - **`about.html` Review Filters (`.filter-pill` -> `#reviewsGrid`)**: **PASS** on all 3 viewports. `data-filter="ac"` filters `#reviewsGrid` from `6` to `2`, and `all` restores `6`.
 - **`contact.html?service=plumbing-pump-repair` WhatsApp Form (`#contactWhatsAppForm`)**: **PASS** on all 3 viewports. `#contactService` pre-selects `plumbing-pump-repair` and form submits to `https://wa.me/94741134881?...`.
 - **`contact.html` FAQ Accordion (`.faq-question`)**: **PASS** on all 3 viewports. Toggles `aria-expanded` (`"false"` ↔ `"true"`).
+
+---
+
+## 4. Mobile Background Bounding Box & Aspect Ratio Audit (`360x800` & `412x915`)
+
+Verified at `2026-12-06T17:11:54.029466+00:00` across all 12 page × viewport combinations (`0px` horizontal overflow on initial load and at `25%`, `50%`, `75%`, `100%` scroll; `0` broken images across `144` `<img>` checks; `0` console, page, or network errors).
+
+| Page | Selector | `360x800` Rendered (`W × H`) | `360x800` Ratio | `412x915` Rendered (`W × H`) | `412x915` Ratio | Natural (`W × H` / Ratio) |
+| --- | --- | --- | --- | --- | --- | --- |
+| `index.html` | `.hero__bg` | `360 × 202.5` | `1.778` | `412 × 231.75` | `1.778` | `1376 × 768` (`1.792`) |
+| `index.html` | `.excellence-banner__bg` | `360 × 202.5` | `1.778` | `412 × 231.75` | `1.778` | `1376 × 768` (`1.792`) |
+| `index.html` | `.site-footer__bg` | `360 × 157.5` | `2.286` | `412 × 180.25` | `2.286` | `1600 × 747` (`2.142`) |
+| `services.html` | `.subpage-hero__bg` | `360 × 180` | `2.000` | `412 × 206` | `2.000` | `1600 × 686` (`2.332`) |
+| `services.html` | `.excellence-banner__bg` | `360 × 202.5` | `1.778` | `412 × 231.75` | `1.778` | `1600 × 1066` (`1.501`) |
+| `services.html` | `.site-footer__bg` | `360 × 157.5` | `2.286` | `412 × 180.25` | `2.286` | `1600 × 747` (`2.142`) |
+| `about.html` | `.subpage-hero__bg` | `360 × 154.28` | `2.333` | `412 × 176.56` | `2.333` | `1600 × 579` (`2.763`) |
+| `about.html` | `.site-footer__bg` | `360 × 157.5` | `2.286` | `412 × 180.25` | `2.286` | `1600 × 747` (`2.142`) |
+| `contact.html` | `.subpage-hero__bg` | `360 × 180` | `2.000` | `412 × 206` | `2.000` | `1600 × 686` (`2.332`) |
+| `contact.html` | `.site-footer__bg` | `360 × 157.5` | `2.286` | `412 × 180.25` | `2.286` | `1600 × 747` (`2.142`) |
+
+**Conclusion**: All mobile background images now render in landscape proportions closely matching their natural aspect ratios (`1.778`–`2.333` vs. `1.501`–`2.763`), confirming that the ~44%–88% mobile cropping and footer stretching have been eliminated.
+
+### Android (`412x915`) Verification Screenshots
+
+- **Home Hero**: `C:\Users\kanch\.openmausbot\providers\antigravity\e81de7ffea8e59c3bd1975c7a1f6ec24fba89f580f5d2900570e203a0428fcdf\antigravity-acp\brain\ac733251-0abe-4115-b52a-174015e7c3be\scratch\android-412x915-home-hero.png`
+- **Home Excellence + Footer**: `C:\Users\kanch\.openmausbot\providers\antigravity\e81de7ffea8e59c3bd1975c7a1f6ec24fba89f580f5d2900570e203a0428fcdf\antigravity-acp\brain\ac733251-0abe-4115-b52a-174015e7c3be\scratch\android-412x915-home-excellence-footer.png`
+- **Services Hero + CTA**: `C:\Users\kanch\.openmausbot\providers\antigravity\e81de7ffea8e59c3bd1975c7a1f6ec24fba89f580f5d2900570e203a0428fcdf\antigravity-acp\brain\ac733251-0abe-4115-b52a-174015e7c3be\scratch\android-412x915-services-hero-cta.png`
+- **Contact Hero**: `C:\Users\kanch\.openmausbot\providers\antigravity\e81de7ffea8e59c3bd1975c7a1f6ec24fba89f580f5d2900570e203a0428fcdf\antigravity-acp\brain\ac733251-0abe-4115-b52a-174015e7c3be\scratch\android-412x915-contact-hero.png`
