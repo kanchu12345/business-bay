@@ -8,8 +8,8 @@ const SERVICE_DATA = {
     subtitle: 'Year-round peace of mind for Sri Lankan homes, apartments, and commercial suites.',
     badge: 'Most Popular',
     pricing: 'Plans from LKR 4,500 / month',
-    response: 'Priority 60-Min Emergency Dispatch',
-    warranty: '12-Month Service & 6-Month Parts Warranty',
+    response: 'Priority Colombo Dispatch',
+    warranty: '90-Day Service & 6-Month Parts Warranty',
     description:
       'Protect your Colombo 01–15 residence, Nawala or Rajagiriya home, Mount Lavinia villa, or commercial office with scheduled preventive visits and 24/7 emergency callouts across Western Province, Kandy, and Galle. Transparent LKR annual plans with zero surprise repair bills — call 074 113 4881 for a free property assessment.',
     highlights: [
@@ -25,7 +25,7 @@ const SERVICE_DATA = {
     badge: '14-Point Check',
     pricing: 'From LKR 3,500 per unit',
     response: 'Same-Day Technician Dispatch',
-    warranty: '12-Month Workmanship Warranty',
+    warranty: '90-Day Workmanship Warranty',
     description:
       'Keep your cooling crisp and CEB/LECO electricity bills low through Sri Lanka’s year-round heat and coastal humidity. Our qualified HVAC technicians service all major Inverter & Split brands (Daikin, LG, Abans, Singer, Gree, Mitsubishi) across Colombo, Nugegoda, Dehiwala, Kandy, and Galle.',
     highlights: [
@@ -72,8 +72,8 @@ const SERVICE_DATA = {
     subtitle: 'CEB & IET-compliant electricians for DB boards, solar inverters, and generator changeover.',
     badge: '24/7 Emergency',
     pricing: 'Inspection from LKR 2,500',
-    response: 'Under 60-Min Emergency Response',
-    warranty: '12-Month Service Warranty',
+    response: '60–90 Min Colombo Dispatch',
+    warranty: '90-Day Service Warranty',
     description:
       'From tripping RCD breakers and DB board upgrades to solar/hybrid inverter backup wiring, automatic generator changeover switches, and lightning-surge protection, our licensed electricians keep your Sri Lankan home or office safe and powered.',
     highlights: [
@@ -88,8 +88,8 @@ const SERVICE_DATA = {
     subtitle: 'Pressure pump servicing, geyser repairs, concealed leak tracing, and drain jetting.',
     badge: 'Zero Mess',
     pricing: 'Inspection from LKR 2,500',
-    response: '60-Min Urgent Callout',
-    warranty: '12-Month Workmanship Warranty',
+    response: '60–90 Min Urgent Callout',
+    warranty: '90-Day Workmanship Warranty',
     description:
       'Keep water pressure steady and stop hidden leaks before they damage walls or inflate your NWSDB water bill. Our master plumbers service domestic pressure pumps, float switches, hot water geysers, and monsoon-blocked drains.',
     highlights: [
@@ -105,7 +105,7 @@ const SERVICE_DATA = {
     badge: 'Turnkey Finish',
     pricing: 'Free On-Site Quote · From LKR 95 / sq.ft',
     response: 'Free Color & Scope Survey in 24 Hours',
-    warranty: '12-Month Finish Warranty',
+    warranty: '6-Month Workmanship Warranty',
     description:
       'Whether refreshing a Colombo 03 apartment between tenants or protecting a coastal facade in Dehiwala, Mount Lavinia, or Galle, we treat monsoon dampness, apply anti-fungal primers, and deliver crisp, clean WeatherShield finishes on schedule.',
     highlights: [
@@ -121,7 +121,7 @@ const SERVICE_DATA = {
     badge: 'Multi-Skilled',
     pricing: 'From LKR 2,500 per visit',
     response: 'Flexible Same-Day & Weekend Slots',
-    warranty: '12-Month Service Warranty',
+    warranty: '90-Day Service Warranty',
     description:
       'Knock out your entire home or office repair list in a single visit. Our uniformed Business Bay technicians handle swollen monsoon timber doors, Yale/smart lock installations, cabinetry hinges, TV mounting, and bathroom silicone resealing.',
     highlights: [
@@ -167,20 +167,19 @@ const BLOG_ARTICLES = {
       <p>Our 14-point AC service keeps every vent cold, dry, and whisper-quiet all year round.</p>
     `
   },
-  'duct-cost': {
-    tag: 'Indoor Air Quality · Pricing Guide',
-    title: 'What Affects AC Duct Cleaning Costs in Sri Lankan Homes & Offices?',
-    readTime: '5 min read',
+  'ac-cost': {
+    tag: 'Transparent Pricing · LKR Guide',
+    title: 'How Much Does AC Servicing & Jet Wash Cost in Colombo?',
+    readTime: '4 min read',
     body: `
-      <p>Transparent pricing starts with understanding what actually determines the time, equipment, and crew size needed for proper HVAC duct cleaning in Sri Lanka.</p>
-      <h4>4 Key Cost Factors</h4>
+      <p>Knowing standard local LKR rates before booking helps you avoid surprise add-on charges on site. Here is how Business Bay prices residential and office AC care in Colombo:</p>
+      <h4>Standard LKR Service Tiers</h4>
       <ul>
-        <li><strong>Number of FCU / Thermostat Zones:</strong> A 1-bedroom Colombo apartment typically has 2–3 zones, while a multi-storey home or office can have 7 or more independent air handlers.</li>
-        <li><strong>Duct Material & Accessibility:</strong> Rigid sheet-metal ducts vs. flexible ducting require tailored rotary brush heads and access hatches.</li>
-        <li><strong>Coil & Blower Contamination:</strong> Adding a deep coil wash alongside duct sanitation prevents fresh dust and mold from blowing back into clean ducts.</li>
-        <li><strong>Sanitization Grade:</strong> Food-safe botanical or hospital-grade anti-microbial fogging ensures monsoon mold spores are eliminated.</li>
+        <li><strong>14-Point Routine Service (From LKR 3,500 / unit):</strong> Filter wash, indoor/outdoor coil brush-down, drain line flush, amp draw check, and thermostat calibration.</li>
+        <li><strong>Waterproof Bag Jet Wash (From LKR 5,500 / unit):</strong> Full high-pressure chemical-safe wash inside a waterproof collection jacket—ideal for musty odors, damp mold, or weak airflow.</li>
+        <li><strong>Refrigerant Top-Up &amp; Leak Check:</strong> Quoted upfront in LKR only after pressure-testing with calibrated R32 / R410A gauges.</li>
       </ul>
-      <p>Every Business Bay duct quote includes a fixed written LKR scope and before-and-after borescope photos—no hidden add-ons on site.</p>
+      <p>Every visit includes a written LKR estimate before we start—and you pay only after testing the cooling.</p>
     `
   },
   'travel-checklist': {
@@ -214,57 +213,57 @@ const BLOG_ARTICLES = {
 const REVIEWS_DATA = [
   {
     name: 'Kasun Perera',
-    area: 'Colombo 07 (Cinnamon Gardens)',
+    area: 'Colombo 07',
     category: 'ac',
-    categoryLabel: 'AC & Duct',
+    categoryLabel: 'AC & Cooling',
     date: 'Nov 2026',
     rating: 5,
-    text: 'Booked Business Bay for a full 14-point AC service and duct cleaning in our Colombo 07 apartment. The engineers arrived on the dot, protected every sofa, and showed us real before/after camera footage.'
+    text: 'Our bedroom inverter AC was dripping water onto the wall. The technician arrived on time, cleared the blocked drain line, and did a full jet wash with the waterproof bag so nothing got wet. Paid by bank transfer after testing.'
   },
   {
     name: 'Dilani Jayawardena',
-    area: 'Nawala, Rajagiriya',
+    area: 'Nawala',
     category: 'amc',
     categoryLabel: 'Annual Contract',
     date: 'Nov 2026',
     rating: 5,
-    text: 'Switched our home to Business Bay’s Annual Contract earlier this year. Having one reliable team handle our AC, booster pumps, and electrical checks with zero surprise fees is worth every rupee.'
+    text: 'We signed up for their residential AMC for our parents’ house in Nawala. Having one team handle quarterly AC servicing and small plumbing fixes without having to chase different baas is a huge relief.'
   },
   {
     name: 'Nalin Wijesekera',
-    area: 'Colombo 03 (Kollupitiya)',
+    area: 'Colombo 03',
     category: 'electrical',
     categoryLabel: 'Electrical',
     date: 'Oct 2026',
     rating: 5,
-    text: 'Our office DB board tripped at 8 AM before a client presentation. A Business Bay electrician arrived within 40 minutes, traced the faulty breaker cleanly, and had us back online.'
+    text: 'Our office trip switch kept going off every time the water heater and AC ran together. Their electrician traced a loose neutral in the DB board within 30 minutes and gave a clear written bill.'
   },
   {
     name: 'Roshani Fernando',
-    area: 'Dehiwala – Mount Lavinia',
+    area: 'Mount Lavinia',
     category: 'plumbing',
     categoryLabel: 'Plumbing',
     date: 'Oct 2026',
-    rating: 5,
-    text: 'They found a hidden bathroom mixer leak using thermal imaging without breaking a single extra tile. Polite crew, immaculate clean-up, and clear pricing before starting.'
+    rating: 4,
+    text: 'They arrived about 20 minutes late because of Galle Road traffic, but called ahead to let us know. Replaced our faulty pressure pump switch cleanly and checked for leaks before leaving.'
   },
   {
     name: 'Ashan Silva',
     area: 'Kandy',
     category: 'ac',
-    categoryLabel: 'AC & Duct',
+    categoryLabel: 'AC & Cooling',
     date: 'Sep 2026',
     rating: 5,
-    text: 'Consistent quality every single visit. Our cooling improved noticeably after their deep coil wash and our monthly CEB electricity bill dropped right away.'
+    text: 'Had three split units serviced before the warm weather picked up. No pushy upselling for gas refills—they showed me the pressure gauge reading and said the gas level was already fine.'
   },
   {
     name: 'Tharini De Silva',
-    area: 'Galle Fort & Coastal',
+    area: 'Galle',
     category: 'amc',
     categoryLabel: 'Annual Contract',
     date: 'Sep 2026',
     rating: 5,
-    text: 'From coastal salt-air AC care to handyman mounting, Business Bay lives up to Connected to Success. Easy WhatsApp scheduling on 0741134881 and real engineers, never subcontractors.'
+    text: 'Salt air in Galle corrodes outdoor AC units fast. Their team washes the condenser coils properly every quarter and sends before-and-after photos on WhatsApp since I’m not always on site.'
   }
 ];
 
@@ -311,7 +310,7 @@ function initSearch() {
       action: () => openServiceModal(key)
     })),
     { title: 'How We Compare', desc: 'See why Business Bay outperforms standard contractors', href: '#compare' },
-    { title: 'Customer Testimonials', desc: '4.9/5 rating across 2,400+ Sri Lankan reviews', href: '#testimonials' },
+    { title: 'Customer Testimonials', desc: '4.8/5 client rating across Colombo & island-wide jobs', href: '#testimonials' },
     { title: 'FAQ & Pricing Policy', desc: 'Answers on callouts, warranties & island-wide coverage', href: '#faq' },
     { title: 'Get a Free Quote', desc: 'Request an instant callback or estimation', action: () => openQuoteModal('') }
   ];
@@ -538,7 +537,7 @@ function initReviews() {
       <article class="review-card" data-animate="fade-up" style="--anim-delay: ${Math.min(idx * 60, 300)}ms;">
         <div>
           <div class="review-card-head">
-            <span class="review-stars" aria-label="${r.rating} out of 5 stars">★★★★★</span>
+            <span class="review-stars" aria-label="${r.rating} out of 5 stars">${'★'.repeat(r.rating)}${'☆'.repeat(5 - r.rating)}</span>
             <span class="review-badge">${r.categoryLabel}</span>
           </div>
           <p class="review-text">“${r.text}”</p>

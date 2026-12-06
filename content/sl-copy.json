@@ -1,8 +1,8 @@
 {
   "meta": {
     "title": "Business Bay | Home & Commercial Maintenance Services Sri Lanka — Connected to Success",
-    "description": "Business Bay is Sri Lanka's trusted residential & commercial property maintenance team for AC servicing, duct cleaning, electrical, plumbing, painting, handyman & annual contracts across Colombo, Western Province, Kandy, and Galle.",
-    "keywords": "Business Bay Maintenance Sri Lanka, AC Servicing Colombo, Duct Cleaning Sri Lanka, Plumbing Electrical Handyman Colombo, Annual Maintenance Contract Sri Lanka",
+    "description": "Business Bay is Sri Lanka's reliable residential & commercial property maintenance team for AC servicing, roof waterproofing, electrical, plumbing, painting, handyman & annual contracts across Colombo, Western Province, Kandy, and Galle.",
+    "keywords": "Business Bay Maintenance Sri Lanka, AC Servicing Colombo, Roof Waterproofing Colombo, Plumbing Electrical Handyman Colombo, Annual Maintenance Contract Sri Lanka",
     "phoneDisplay": "074 113 4881",
     "phoneRaw": "0741134881",
     "telHref": "tel:+94741134881",
@@ -12,46 +12,46 @@
   },
   "hero": {
     "pill": "Business Bay · Connected to Success",
-    "headline": "Sri Lanka’s Trusted & Premier Property Maintenance Specialists",
-    "subtitle": "Precision AC servicing, duct sanitation, electrical, plumbing, painting, and annual contracts across Colombo, Western Province, Kandy, and Galle—delivered by full-time in-house engineers.",
-    "primaryCta": "Get Free Estimation",
+    "headline": "Sri Lanka’s Reliable Home & Commercial Maintenance Team",
+    "subtitle": "AC servicing, roof waterproofing, electrical, plumbing, painting, and annual maintenance across Colombo, Western Province, Kandy, and Galle—with upfront LKR quotes and pay-after-service peace of mind.",
+    "primaryCta": "Get a Free Quote",
     "secondaryCta": "Explore Services",
     "trustPoints": [
-      "In-House Certified Technicians",
-      "Upfront Transparent LKR Quotes",
-      "24/7 Emergency Support"
+      "100% In-House Technicians",
+      "Upfront Written LKR Quotes",
+      "Pay After Job Completion"
     ]
   },
   "stats": [
     {
-      "value": "4.9",
+      "value": "4.8",
       "suffix": " ★",
-      "label": "Rated from 2K+ Google Reviews"
+      "label": "Verified Client Rating"
     },
     {
-      "value": "470000",
+      "value": "1200",
       "suffix": "+",
-      "label": "Jobs Completed"
+      "label": "Colombo & Island Jobs"
     },
     {
-      "value": "45000",
-      "suffix": "+",
-      "label": "Happy Customers"
+      "value": "100",
+      "suffix": "%",
+      "label": "In-House Technicians"
     },
     {
-      "value": "35",
-      "suffix": "+",
-      "label": "Teams on the Road"
+      "value": "15",
+      "suffix": " Min",
+      "label": "WhatsApp Quote Reply"
+    },
+    {
+      "value": "90",
+      "suffix": " Days",
+      "label": "Repair Workmanship Warranty"
     },
     {
       "value": "6",
-      "suffix": "",
-      "label": "Month Parts Warranty"
-    },
-    {
-      "value": "12",
-      "suffix": "",
-      "label": "Month Service Warranty"
+      "suffix": " Mos",
+      "label": "OEM Parts Warranty"
     }
   ],
   "services": {
@@ -69,9 +69,9 @@
         "summary": "Our thorough 14-point AC service and diagnostics keep your cooling crisp and CEB/LECO electricity costs low through Sri Lanka’s tropical heat and humidity."
       },
       {
-        "key": "duct-cleaning",
-        "title": "Duct Cleaning",
-        "summary": "Rotary-brush and HEPA negative-pressure extraction removing dust, allergens, and monsoon mold with before/after video proof."
+        "key": "waterproofing",
+        "title": "Roof & Wall Waterproofing",
+        "summary": "Flat roof, balcony, bathroom, and exterior wall waterproofing using SLS-certified elastomeric membranes and moisture tracing to stop monsoon leaks."
       },
       {
         "key": "coil-cleaning",
@@ -107,10 +107,10 @@
   },
   "about": {
     "whoWeAreTitle": "Who We Are",
-    "whoWeAreBody": "Business Bay Maintenance was founded with one clear mission: delivering world-class engineering workmanship, transparent LKR pricing, and a seamless booking experience for Sri Lankan homeowners, apartments, and corporate workspaces. Every Business Bay engineer is trained on minimal fuss, maximum precision, and long-lasting root-cause fixes the first time around.",
-    "standardTitle": "Connected to Success · The Business Bay Standard",
-    "standardBody": "In Sri Lanka’s tropical climate of year-round heat, coastal salt air, and heavy monsoon rains, dependable maintenance keeps homes comfortable and businesses running without interruption. Recognised across Colombo 01–15, Nawala, Rajagiriya, Nugegoda, Dehiwala, Mount Lavinia, Kandy, and Galle for our midnight-navy and silver fleet, genuine OEM parts, and unwavering attention to detail, Business Bay sets the benchmark for modern property care.",
-    "videoCaption": "Watch: Inside Business Bay’s 14-Point Quality Standard"
+    "whoWeAreBody": "Business Bay Maintenance was built to solve a common problem for Sri Lankan homeowners and office managers: finding reliable technicians who turn up on time, quote honestly in LKR, and fix the root cause without cutting corners. Every technician is a vetted, full-time employee—never random day-labor.",
+    "standardTitle": "The Business Bay Standard",
+    "standardBody": "Sri Lanka’s heat, coastal salt air, and heavy monsoon rains put constant strain on ACs, roofs, pumps, and wiring. Serving Colombo 01–15, Nawala, Rajagiriya, Nugegoda, Dehiwala, Mount Lavinia, Kandy, and Galle, we protect floors and furniture during every visit, use genuine OEM spare parts, and send before-and-after photo proof on WhatsApp so you know exactly what was done.",
+    "videoCaption": "See What’s Included: Our 14-Point Inspection Checklist"
   },
   "featuredQuote": {
     "heading": "What Our Customers Say About Us",
@@ -119,7 +119,7 @@
   },
   "comparison": {
     "heading": "How We Compare",
-    "subheading": "See why over 45,000 Sri Lankan homeowners and commercial tenants across Colombo, Kandy, and Galle trust our full-time engineering division.",
+    "subheading": "See why homeowners, apartment residents, and commercial offices across Colombo, Kandy, and Galle choose our in-house maintenance team.",
     "columns": [
       "Maintenance Standard",
       "Business Bay",
@@ -127,28 +127,28 @@
     ],
     "rows": [
       {
-        "feature": "Full-Time In-House Certified Technicians (Zero Day-Labor Subcontractors)",
+        "feature": "Full-Time In-House Technicians (Zero Unvetted Subcontractors)",
         "businessBay": "100% In-House Uniformed Crew",
         "competitor": "Frequently outsourced"
       },
       {
-        "feature": "12-Month Workmanship & 6-Month OEM Parts Warranty",
-        "businessBay": "Included in Writing",
+        "feature": "Workmanship & Genuine OEM Spare Parts Warranty",
+        "businessBay": "90-Day Service · 6-Month Parts",
         "competitor": "30 days or none"
       },
       {
         "feature": "Clear Upfront LKR Quotation Before Any Repair Starts",
-        "businessBay": "Guaranteed Fixed Scope",
+        "businessBay": "Written Scope · Pay After Job",
         "competitor": "Surprise add-on fees"
       },
       {
-        "feature": "Emergency Dispatch Across Colombo & Western Province",
-        "businessBay": "Under 60 Mins Priority Response",
+        "feature": "Same-Day Dispatch Across Colombo 01–15 & Suburbs",
+        "businessBay": "60–90 Min Priority Response",
         "competitor": "Next-day or unscheduled"
       },
       {
-        "feature": "Before & After Photographic / Borescope Evidence",
-        "businessBay": "Standard on Every Duct & Tank Job",
+        "feature": "Before & After WhatsApp Photo / Moisture Meter Proof",
+        "businessBay": "Standard on AC, Tank & Roof Jobs",
         "competitor": "Rarely provided"
       }
     ]
@@ -176,10 +176,10 @@
         "summary": "Service your AC every 3 to 4 months in Sri Lanka’s tropical heat and monsoon humidity to prevent drain leaks and high CEB/LECO bills."
       },
       {
-        "key": "duct-cost",
+        "key": "ac-cost",
         "tag": "Pricing Guide",
-        "title": "What Affects AC Duct Cleaning Costs in Sri Lankan Homes?",
-        "summary": "Learn how FCU zone count, duct type, and coil condition shape transparent LKR duct sanitation quotes."
+        "title": "How Much Does AC Servicing & Jet Wash Cost in Colombo?",
+        "summary": "A transparent LKR breakdown of standard AC servicing, waterproof bag jet-washing, and R32/R410A gas top-ups."
       },
       {
         "key": "travel-checklist",
@@ -198,23 +198,23 @@
   "faqs": [
     {
       "question": "Which areas of Sri Lanka does Business Bay Maintenance cover?",
-      "answer": "Our main fleet operates across Colombo 01–15, Nawala, Rajagiriya, Nugegoda, Dehiwala, Mount Lavinia, and Greater Western Province, with dedicated service coverage extending to Kandy and Galle."
+      "answer": "Our Colombo 03 dispatch team covers Colombo 01–15, Nawala, Rajagiriya, Nugegoda, Dehiwala, and Mount Lavinia for same-day visits, with scheduled service coverage extending across Greater Western Province, Kandy, and Galle."
     },
     {
       "question": "Do you charge a callout fee before giving a quotation?",
-      "answer": "We provide free phone & on-site estimations for planned works, painting, duct cleaning, and Annual Contracts, and clearly state diagnostic rates in LKR upfront before dispatching an emergency engineer."
+      "answer": "Phone and WhatsApp estimates are always free. For on-site fault diagnosis (electrical, plumbing, or leak tracing), our inspection fee starts at LKR 2,500—and is waived if you proceed with the repair."
     },
     {
-      "question": "Are your technicians in-house employees?",
-      "answer": "Yes. Every Business Bay HVAC specialist, electrician, plumber, and handyman is a vetted, insured, full-time employee wearing our midnight-navy uniform—never unvetted casual labor."
+      "question": "Are your technicians in-house employees, and how do I pay?",
+      "answer": "Yes—every HVAC technician, electrician, plumber, and handyman is a vetted, full-time employee, never unvetted casual labor. You only pay after the job is tested and completed, via Cash, Online Bank Transfer, or LANKAQR."
     },
     {
       "question": "What warranty comes with Business Bay repairs?",
-      "answer": "All completed work carries our 12-month workmanship warranty alongside a 6-month warranty on OEM replacement parts supplied and fitted by our team."
+      "answer": "Standard repairs and AC servicing carry a written 90-day workmanship warranty, OEM spare parts carry a 6-month replacement warranty, and roof waterproofing projects carry up to a 5-year warranty."
     },
     {
       "question": "How quickly can I book an emergency technician or WhatsApp callback?",
-      "answer": "Call us directly on 074 113 4881 or message us on WhatsApp at wa.me/94741134881 for 24/7 rapid dispatch—with under 60-minute priority response across Colombo."
+      "answer": "Call us on 074 113 4881 or message us on WhatsApp at wa.me/94741134881. We confirm quotes within 15 minutes and offer 60–90 minute emergency dispatch within Colombo 01–15 and immediate suburbs."
     }
   ],
   "newsletter": {
@@ -234,10 +234,10 @@
       "email": "info@businessbay.lk"
     },
     "coverage": [
-      "Licensed & Insured Technicians",
-      "470,000+ Jobs Completed",
-      "Colombo, Western Province, Kandy & Galle Coverage",
-      "12-Month Service Warranty"
+      "100% In-House Technicians",
+      "Upfront Written LKR Quotes",
+      "Pay After Job Completion",
+      "90-Day Service Warranty"
     ],
     "copyright": "© 2026 Business Bay — Connected to Success. All Rights Reserved.",
     "credit": "Designed & Engineered by Infinite Design"
