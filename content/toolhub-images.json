@@ -1,0 +1,232 @@
+{
+  "source": "https://toolhub.ae/",
+  "inspected_pages": [
+    "https://toolhub.ae/",
+    "https://toolhub.ae/services/",
+    "https://toolhub.ae/ac-repair-services-dubai/"
+  ],
+  "local_dir": "H:\\web developments\\repair\\assets\\toolhub-ref",
+  "downloaded_count": 20,
+  "failed_or_missing_on_origin": [
+    {
+      "filename": "amc.jpg",
+      "source_url": "https://toolhub.ae/wp-content/uploads/2025/01/d036e870-162e-4147-a144-923f0e6b0404.jpg",
+      "pages": ["/", "/ac-repair-services-dubai/"],
+      "status": 404,
+      "notes": "Referenced in <img> tags on homepage (after AC section / before AMC) and on /ac-repair-services-dubai/ (widget c324301), but returns HTTP 404 on toolhub.ae."
+    },
+    {
+      "pages": ["/ac-repair-services-dubai/"],
+      "notes": "7 of the 8 flip-box widgets (9465e3b AC Installation, 601d8ae AC Gas Refill/Leak Detection, da4fae7 AC Repair and Troubleshooting, 9e2282a AC Maintenance and Cleaning, af931c3 AC Parts Replacement, 66988c6 Emergency AC Services, 44ef0a2 Residential and Commercial Services) have no background-image URL in post-1595.css; only e0dc377 (AC Duct Cleaning) has an image."
+    }
+  ],
+  "images": [
+    {
+      "filename": "hero.jpg",
+      "local_path": "H:\\web developments\\repair\\assets\\toolhub-ref\\hero.jpg",
+      "source_url": "https://toolhub.ae/wp-content/uploads/2024/08/220804.jpg",
+      "page": "/",
+      "section": "Hero Banner (Expert Solutions for Every Home Need)",
+      "element_id": "5b6ff473",
+      "category": "technician_uniform",
+      "needs_business_bay_branding": true,
+      "description": "Male technician in white hard hat, black t-shirt, orange suspenders/harness, and work gloves tightening pipe valve."
+    },
+    {
+      "filename": "who-we-are.jpg",
+      "local_path": "H:\\web developments\\repair\\assets\\toolhub-ref\\who-we-are.jpg",
+      "source_url": "https://toolhub.ae/wp-content/uploads/2024/08/19395.jpg",
+      "page": "/",
+      "section": "Who We Are",
+      "element_id": "367575ac",
+      "category": "technician_uniform",
+      "needs_business_bay_branding": true,
+      "description": "Black-and-white photo of technician in hard hat and collared work shirt/jacket inspecting overhead wiring with flashlight."
+    },
+    {
+      "filename": "excellence.jpg",
+      "local_path": "H:\\web developments\\repair\\assets\\toolhub-ref\\excellence.jpg",
+      "source_url": "https://toolhub.ae/wp-content/uploads/2024/08/34076.jpg",
+      "page": "/",
+      "section": "Excellence in Every Detail, Guaranteed Quality",
+      "element_id": "46b9d978",
+      "category": "technician_uniform",
+      "needs_business_bay_branding": true,
+      "description": "Black-and-white photo of technician in cap and short-sleeve collared work shirt repairing under-sink plumbing."
+    },
+    {
+      "filename": "blog-ac-cleaning.jpg",
+      "local_path": "H:\\web developments\\repair\\assets\\toolhub-ref\\blog-ac-cleaning.jpg",
+      "source_url": "https://toolhub.ae/wp-content/uploads/2025/03/istockphoto-1437896577-612x612-1.jpg",
+      "page": "/",
+      "section": "Blog (Top Signs Your AC Needs Cleaning and Maintenance)",
+      "category": "technician_uniform",
+      "needs_business_bay_branding": true,
+      "description": "Technician arms/torso in dark blue work jacket with reflective sleeve stripe testing an outdoor AC condenser unit with a multimeter."
+    },
+    {
+      "filename": "footer-banner.jpg",
+      "local_path": "H:\\web developments\\repair\\assets\\toolhub-ref\\footer-banner.jpg",
+      "source_url": "https://toolhub.ae/wp-content/uploads/2024/08/1377599.jpg",
+      "page": "/ (footer template post-372)",
+      "section": "Footer CTA",
+      "element_id": "61bc503f",
+      "category": "environment_equipment",
+      "needs_business_bay_branding": false,
+      "description": "Pure product/tool photo: two red-and-black screwdrivers on a white background."
+    },
+    {
+      "filename": "services-banner.jpg",
+      "local_path": "H:\\web developments\\repair\\assets\\toolhub-ref\\services-banner.jpg",
+      "source_url": "https://toolhub.ae/wp-content/uploads/2024/08/28244.jpg",
+      "page": "/services/",
+      "section": "Page Header Banner (Services - Comprehensive Care)",
+      "element_id": "7005cc03",
+      "category": "environment_equipment",
+      "needs_business_bay_branding": false,
+      "description": "Pure environment/fixture photo: close-up of a chrome bathroom faucet with running water."
+    },
+    {
+      "filename": "services-cta.jpg",
+      "local_path": "H:\\web developments\\repair\\assets\\toolhub-ref\\services-cta.jpg",
+      "source_url": "https://toolhub.ae/wp-content/uploads/2024/08/rawpixel-799380-unsplash.jpg",
+      "page": "/services/",
+      "section": "Bottom CTA (Complete Solutions for Your Every Need)",
+      "element_id": "6581ac65",
+      "category": "office_team_non_uniform",
+      "needs_business_bay_branding": false,
+      "description": "Office meeting stock photo (note: wall has 'mashroom5' sign in background; not technician uniform)."
+    },
+    {
+      "filename": "svc-ac.jpg",
+      "local_path": "H:\\web developments\\repair\\assets\\toolhub-ref\\svc-ac.jpg",
+      "source_url": "https://toolhub.ae/wp-content/uploads/elementor/thumbs/56718-qsm13las3epjsmu4xwyfnxjpqp1zedcj569f5373q8.jpg",
+      "page": "/services/",
+      "section": "Service Card 1: AC SERVICE",
+      "category": "technician_uniform",
+      "needs_business_bay_branding": true,
+      "description": "Technician in cap, grey t-shirt, and dark work pants kneeling next to outdoor AC unit."
+    },
+    {
+      "filename": "svc-handyman.jpg",
+      "local_path": "H:\\web developments\\repair\\assets\\toolhub-ref\\svc-handyman.jpg",
+      "source_url": "https://toolhub.ae/wp-content/uploads/elementor/thumbs/5088-qsm161nlxu2i3z9slz5d6b91kwyhhx3atbl293k3hc.jpg",
+      "page": "/services/",
+      "section": "Service Card 2: HANDYMAN",
+      "category": "technician_uniform",
+      "needs_business_bay_branding": true,
+      "description": "Technician in dark grey t-shirt and work pants installing/repairing floor tile."
+    },
+    {
+      "filename": "svc-plumbing.jpg",
+      "local_path": "H:\\web developments\\repair\\assets\\toolhub-ref\\svc-plumbing.jpg",
+      "source_url": "https://toolhub.ae/wp-content/uploads/elementor/thumbs/277854-qsm17m1xbw7pgkzvgnizbx0p818ibrb712q71p8h40.jpg",
+      "page": "/services/",
+      "section": "Service Card 3: PLUMBING",
+      "category": "technician_uniform",
+      "needs_business_bay_branding": true,
+      "description": "Close-up of plumber in dark collared shirt tightening chrome sink trap with wrench."
+    },
+    {
+      "filename": "svc-carpentry.jpg",
+      "local_path": "H:\\web developments\\repair\\assets\\toolhub-ref\\svc-carpentry.jpg",
+      "source_url": "https://toolhub.ae/wp-content/uploads/elementor/thumbs/2151352607-qsm19wrq1bcxu9nq1na5fc59hxwt54fkog4xa1ttwg.jpg",
+      "page": "/services/",
+      "section": "Service Card 4: CARPENTRY",
+      "category": "technician_uniform",
+      "needs_business_bay_branding": true,
+      "description": "Two carpenters in t-shirts, aprons, goggles, and gloves working on wood plank."
+    },
+    {
+      "filename": "svc-electrical.jpg",
+      "local_path": "H:\\web developments\\repair\\assets\\toolhub-ref\\svc-electrical.jpg",
+      "source_url": "https://toolhub.ae/wp-content/uploads/elementor/thumbs/7947-qsm1bj1pt1kpu3b2lch0pxfubtxkecuxkgl117ff6o.jpg",
+      "page": "/services/",
+      "section": "Service Card 5: ELECTRICAL",
+      "category": "technician_uniform",
+      "needs_business_bay_branding": true,
+      "description": "Electrician in white hard hat, grey t-shirt, and dark overalls holding tablet by electrical panel."
+    },
+    {
+      "filename": "svc-masonry.jpg",
+      "local_path": "H:\\web developments\\repair\\assets\\toolhub-ref\\svc-masonry.jpg",
+      "source_url": "https://toolhub.ae/wp-content/uploads/elementor/thumbs/148451-qsm1dayqps07rkq8843nfhb6q16ixrwoh8y1o0snfk.jpg",
+      "page": "/services/",
+      "section": "Service Card 6: MASONRY",
+      "category": "environment_equipment",
+      "needs_business_bay_branding": false,
+      "description": "Close-up on gloved hands laying concrete blocks with trowel; worker shirt is out-of-focus background."
+    },
+    {
+      "filename": "svc-pest-control.jpg",
+      "local_path": "H:\\web developments\\repair\\assets\\toolhub-ref\\svc-pest-control.jpg",
+      "source_url": "https://toolhub.ae/wp-content/uploads/elementor/thumbs/259857-qsm1gzhzhf1n8ldpq7e1p1v6hd1a33itzgxic1c528.jpg",
+      "page": "/services/",
+      "section": "Service Card 7: PEST CONTROL",
+      "category": "technician_uniform",
+      "needs_business_bay_branding": true,
+      "description": "Technician in full light-blue protective coverall suit, respirator mask, and gloves with sprayer."
+    },
+    {
+      "filename": "svc-repairs.jpg",
+      "local_path": "H:\\web developments\\repair\\assets\\toolhub-ref\\svc-repairs.jpg",
+      "source_url": "https://toolhub.ae/wp-content/uploads/elementor/thumbs/22506-qsm1i3x1nakz3tr066v069o00xi2a2zah0zdyxo7mo.jpg",
+      "page": "/services/",
+      "section": "Service Card 8: REPAIRS",
+      "category": "technician_uniform",
+      "needs_business_bay_branding": true,
+      "description": "Technician in navy t-shirt and tool belt working on kitchen cabinetry."
+    },
+    {
+      "filename": "svc-water-heaters.jpg",
+      "local_path": "H:\\web developments\\repair\\assets\\toolhub-ref\\svc-water-heaters.jpg",
+      "source_url": "https://toolhub.ae/wp-content/uploads/elementor/thumbs/41195-qsm1jdz4y6c0wpw3p8rq2g1l4t71r924zcy6hhrx5s.jpg",
+      "page": "/services/",
+      "section": "Service Card 9: WATER HEATERS",
+      "category": "technician_uniform",
+      "needs_business_bay_branding": true,
+      "description": "Technician in navy t-shirt and jeans kneeling to service under-sink/water-heater plumbing."
+    },
+    {
+      "filename": "svc-water-tanks.jpg",
+      "local_path": "H:\\web developments\\repair\\assets\\toolhub-ref\\svc-water-tanks.jpg",
+      "source_url": "https://toolhub.ae/wp-content/uploads/elementor/thumbs/14178-qsm1kpwwmq5nctygxbhp3ly3fgmrntcg5y7xylsucg.jpg",
+      "page": "/services/",
+      "section": "Service Card 10: WATER TANKS",
+      "category": "technician_uniform",
+      "needs_business_bay_branding": true,
+      "description": "Technician in white hard hat, light-blue long-sleeve work shirt, and dark pants inside water tank."
+    },
+    {
+      "filename": "svc-solar-power.jpg",
+      "local_path": "H:\\web developments\\repair\\assets\\toolhub-ref\\svc-solar-power.jpg",
+      "source_url": "https://toolhub.ae/wp-content/uploads/elementor/thumbs/40436-qsm1lsgaexmekuehoa5efu7zs9ctfelfz8yumy7p9c.jpg",
+      "page": "/services/",
+      "section": "Service Card 11: SOLAR POWER",
+      "category": "technician_uniform",
+      "needs_business_bay_branding": true,
+      "description": "Technician in cap, mask, and dark navy work shirt inspecting rooftop solar panels with tablet."
+    },
+    {
+      "filename": "svc-data-cabling.jpg",
+      "local_path": "H:\\web developments\\repair\\assets\\toolhub-ref\\svc-data-cabling.jpg",
+      "source_url": "https://toolhub.ae/wp-content/uploads/elementor/thumbs/4756-qsm1njfh4u0m6pv0gjdekwbvl2qer4jgjwodshmbog.jpg",
+      "page": "/services/",
+      "section": "Service Card 12: DATA CABLING",
+      "category": "technician_uniform",
+      "needs_business_bay_branding": true,
+      "description": "Technician in grey collared work shirt patching fiber/network cables in server rack."
+    },
+    {
+      "filename": "ac-duct-cleaning.jpg",
+      "local_path": "H:\\web developments\\repair\\assets\\toolhub-ref\\ac-duct-cleaning.jpg",
+      "source_url": "https://toolhub.ae/wp-content/uploads/2025/03/AC-Duct-Cleaning.jpg",
+      "page": "/ac-repair-services-dubai/",
+      "section": "Flip Box 4: AC Duct Cleaning",
+      "element_id": "e0dc377",
+      "category": "technician_uniform",
+      "needs_business_bay_branding": true,
+      "description": "Two technicians in blue coveralls (with third-party 'IDEAL' back logo) cleaning AC duct with vacuum machine, paired with before/after duct photos."
+    }
+  ]
+}

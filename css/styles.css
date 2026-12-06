@@ -1100,6 +1100,7 @@ button {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center top;
   transition: transform 0.5s var(--ease-out-expo);
 }
 
@@ -1266,6 +1267,7 @@ button {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center top;
   z-index: 0;
 }
 
@@ -1441,6 +1443,21 @@ button {
   padding: 36px 32px;
   border-top: 4px solid var(--bb-sky);
   box-shadow: var(--shadow-pillar);
+  overflow: hidden;
+}
+
+.amc-tier-card__media {
+  margin: -36px -32px 24px;
+  height: 180px;
+  overflow: hidden;
+  border-bottom: 1px solid rgba(86, 180, 249, 0.25);
+}
+
+.amc-tier-card__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
 }
 
 .amc-tier-card__badge {
@@ -1495,6 +1512,11 @@ button {
 
   .amc-tier-card {
     padding: 28px 22px;
+  }
+
+  .amc-tier-card__media {
+    margin: -28px -22px 20px;
+    height: 160px;
   }
 }
 

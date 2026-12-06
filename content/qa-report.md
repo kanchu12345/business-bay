@@ -1,8 +1,8 @@
 # QA Audit Report — Business Bay Sri Lanka (`index.html`)
 
 - **Target URL**: `file:///H:/web%20developments/repair/index.html`
-- **Browser**: `C:\Program Files\Google\Chrome\Application\chrome.exe` (headless via Playwright)
-- **Audit Timestamp**: `2026-12-06T11:42:07Z`
+- **Browser**: `C:\Program Files\Google\Chrome\Application\chrome.exe --headless=new` (via Chrome DevTools Protocol)
+- **Audit Timestamp**: `2026-12-06T13:43:42Z`
 - **Overall Result**: **PASS** (All checks passed across `360x800`, `412x915`, and `1440x900`)
 
 ---
@@ -13,7 +13,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | `360x800` (Android) | `360` | `360` | `360` | `0px` | `0px` / `0px` / `0px` / `0px` | **PASS** |
 | `412x915` (Android Pixel) | `412` | `412` | `412` | `0px` | `0px` / `0px` / `0px` / `0px` | **PASS** |
-| `1440x900` (Desktop) | `1440` | `1440` | `1440` | `0px` | `0px` / `0px` / `0px` / `0px` | **PASS** |
+| `1440x900` (Desktop) | `1440` | `1425` | `1425` | `0px` | `0px` / `0px` / `0px` / `0px` | **PASS** |
 
 ---
 
@@ -21,7 +21,7 @@
 
 | Check | `360x800` | `412x915` | `1440x900` | Status |
 | --- | --- | --- | --- | --- |
-| Loaded `<img>` elements (`brokenImages === 0`) | `26 / 26` (`brokenImages: 0`) | `26 / 26` (`brokenImages: 0`) | `26 / 26` (`brokenImages: 0`) | **PASS** |
+| Loaded `<img>` elements (`brokenImages === 0`) | `27 / 27` (`brokenImages: 0`) | `27 / 27` (`brokenImages: 0`) | `27 / 27` (`brokenImages: 0`) | **PASS** |
 | JS `console.error` / `pageerror` | `0` | `0` | `0` | **PASS** |
 | Scroll-reveal (`[data-animate].is-visible`) | `50 / 50` visible | `50 / 50` visible | `50 / 50` visible | **PASS** |
 | Dubai / UAE / AED in visible body text | `0` matches | `0` matches | `0` matches | **PASS** |
