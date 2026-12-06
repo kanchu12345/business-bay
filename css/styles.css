@@ -2130,41 +2130,52 @@ button {
   color: var(--bb-sky);
 }
 
-/* Exact Crafted by INFINITE Pill Badge */
+/* Clean Inline Footer Credit Link */
 .infinite-credit-badge {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
-  min-height: 44px;
-  padding: 8px 16px;
-  border-radius: 50px;
-  background-color: #0b131e;
-  border: 1px solid rgba(184, 194, 204, 0.3);
-  color: #e2e8f0;
+  gap: 6px;
+  padding: 0;
+  border: none;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #B8C2CC;
   font-size: 0.8125rem;
-  font-weight: 500;
+  font-weight: 400;
+  line-height: 1.4;
   text-decoration: none;
-  transition: border-color var(--dur-fast) ease, background-color var(--dur-fast) ease,
-    transform var(--dur-fast) ease;
+  transition: color var(--dur-fast) ease;
+}
+
+.infinite-credit-badge svg {
+  flex-shrink: 0;
+  display: block;
 }
 
 .infinite-credit-badge:hover {
-  border-color: #56B4F9;
-  background-color: #111c2c;
-  transform: translateY(-1px);
+  color: #56B4F9;
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 .infinite-credit-badge__brand {
-  font-weight: 800;
-  letter-spacing: 0.08em;
+  font-weight: 600;
   color: #FFFFFF;
+  transition: color var(--dur-fast) ease;
 }
 
 .infinite-credit-badge__arrow {
-  color: #3BB873;
-  font-weight: 700;
-  font-size: 0.95rem;
+  color: currentColor;
+  font-weight: 600;
+  font-size: 0.875rem;
   line-height: 1;
+  transition: color var(--dur-fast) ease;
+}
+
+.infinite-credit-badge:hover .infinite-credit-badge__brand,
+.infinite-credit-badge:hover .infinite-credit-badge__arrow {
+  color: #56B4F9;
 }
 
 @media (max-width: 1023px) {
