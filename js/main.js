@@ -279,6 +279,9 @@ const LEGACY_SERVICE_ALIASES = {
   'painting': 'interior-exterior-painting',
   'handyman': 'handyman-carpentry',
   'water-tank': 'overhead-tank-cleaning',
+  'overhead-water-tank-cleaning': 'overhead-tank-cleaning',
+  'hot-water-geyser-repair': 'hot-water-geyser',
+  'pest-control-termite-care': 'pest-control-termite',
   'duct-cleaning': 'roof-wall-waterproofing',
   'amc': 'annual-contracts'
 };
@@ -408,10 +411,12 @@ document.addEventListener('DOMContentLoaded', () => {
   initScrollAnimations();
   initStatCounters();
   initFlipCards();
+  initServiceCatalogFilter();
   initReviews();
   initFaq();
   initModals();
   initForms();
+  initContactPageForm();
 });
 
 /* Sticky Header Shadow */
@@ -432,30 +437,33 @@ function initMobileMenu() {
   const accList = document.getElementById('mobileServicesSublist');
 
   if (toggle && drawer) {
-    const closeDrawer = () => {
+    const closeDrawer = (restoreFocus = false) => {
       drawer.classList.remove('open');
       toggle.setAttribute('aria-expanded', 'false');
+      document.body.style.overflow = '';
+      if (restoreFocus) toggle.focus();
     };
 
     toggle.addEventListener('click', () => {
       const isOpen = drawer.classList.toggle('open');
       toggle.setAttribute('aria-expanded', String(isOpen));
+      document.body.style.overflow = isOpen ? 'hidden' : '';
     });
 
     if (closeBtn) {
       closeBtn.addEventListener('click', (e) => {
         e.stopImmediatePropagation();
-        closeDrawer();
+        closeDrawer(true);
       });
     }
 
     drawer.querySelectorAll('a').forEach((link) => {
-      link.addEventListener('click', closeDrawer);
+      link.addEventListener('click', () => closeDrawer(false));
     });
 
     document.addEventListener('keydown', (e) => {
       if (e.key === 'Escape' && drawer.classList.contains('open')) {
-        closeDrawer();
+        closeDrawer(true);
       }
     });
   }
@@ -622,6 +630,7 @@ function initStatCounters() {
 
   const setFinalValue = (el) => {
     const target = parseFloat(el.dataset.count);
+    if (Number.isNaN(target)) return;
     const decimals = parseInt(el.dataset.decimals || '0', 10);
     const suffix = el.dataset.suffix || '';
     const prefix = el.dataset.prefix || '';
@@ -634,6 +643,8 @@ function initStatCounters() {
 
   const animate = (el) => {
     if (el.dataset.counted === 'true') return;
+    const target = parseFloat(el.dataset.count);
+    if (Number.isNaN(target)) return;
     el.dataset.counted = 'true';
 
     if (prefersReduced) {
@@ -641,7 +652,6 @@ function initStatCounters() {
       return;
     }
 
-    const target = parseFloat(el.dataset.count);
     const decimals = parseInt(el.dataset.decimals || '0', 10);
     const suffix = el.dataset.suffix || '';
     const prefix = el.dataset.prefix || '';
@@ -732,6 +742,7 @@ function initFlipCards() {
       } else if (e.key === 'Escape' && card.classList.contains('is-flipped')) {
         e.stopImmediatePropagation();
         setFlipped(false);
+        card.focus();
       }
     });
   });
@@ -787,7 +798,10 @@ function initReviews() {
 
 /* FAQ Accordion */
 function initFaq() {
-  document.querySelectorAll('.faq-question').forEach((btn) => {
+  const questions = document.querySelectorAll('.faq-question');
+  if (!questions.length) return;
+
+  questions.forEach((btn) => {
     btn.addEventListener('click', () => {
       const item = btn.closest('.faq-item');
       if (!item) return;
@@ -863,7 +877,27 @@ function closeModal(id) {
 function openQuoteModal(prefillService) {
   const select = document.getElementById('quoteService');
   if (select && prefillService) {
-    select.value = prefillService;
+    const quoteAliases = {
+      'ac jet wash & deep clean': 'Split & Inverter AC Service',
+      'ac-jet-wash': 'Split & Inverter AC Service',
+      'annual-contracts': 'Annual Maintenance Contract (AMC)',
+      amc: 'Annual Maintenance Contract (AMC)'
+    };
+    const normalized = prefillService.trim().toLowerCase();
+    const candidate = quoteAliases[normalized] || prefillService;
+    const matched = Array.from(select.options).find(
+      (opt) =>
+        opt.value === candidate ||
+        opt.value.toLowerCase() === normalized ||
+        opt.text.trim().toLowerCase() === normalized
+    );
+    if (matched) {
+      select.value = matched.value;
+    } else if (SERVICE_DATA[LEGACY_SERVICE_ALIASES[normalized] || normalized]) {
+      const svcTitle = SERVICE_DATA[LEGACY_SERVICE_ALIASES[normalized] || normalized].title;
+      const titleMatch = Array.from(select.options).find((opt) => opt.value === svcTitle);
+      if (titleMatch) select.value = titleMatch.value;
+    }
   }
   closeModal('serviceModal');
   openModal('quoteModal');
@@ -936,12 +970,12 @@ function initForms() {
   if (quoteForm) {
     quoteForm.addEventListener('submit', (e) => {
       e.preventDefault();
-      const name = document.getElementById('quoteName').value.trim();
-      const phone = document.getElementById('quotePhone').value.trim();
-      const email = document.getElementById('quoteEmail').value.trim();
-      const area = document.getElementById('quoteArea').value.trim();
-      const service = document.getElementById('quoteService').value.trim();
-      const notes = document.getElementById('quoteNotes').value.trim();
+      const name = (document.getElementById('quoteName')?.value || '').trim();
+      const phone = (document.getElementById('quotePhone')?.value || '').trim();
+      const email = (document.getElementById('quoteEmail')?.value || '').trim();
+      const area = (document.getElementById('quoteArea')?.value || '').trim();
+      const service = (document.getElementById('quoteService')?.value || '').trim();
+      const notes = (document.getElementById('quoteNotes')?.value || '').trim();
 
       const message = [
         'Hello Business Bay Sri Lanka, I would like a free quote:',
@@ -985,6 +1019,222 @@ function initForms() {
       showToast('Thank you for sharing your feedback with Business Bay Sri Lanka!');
     });
   }
+}
+
+/* Services Page Category Filter */
+function initServiceCatalogFilter() {
+  const filterBtns = document.querySelectorAll('.service-filter-pill');
+  const cards = document.querySelectorAll('.service-detail-card[data-category]');
+  const countLabel = document.getElementById('servicesFilterCount');
+  if (!filterBtns.length || !cards.length) return;
+
+  const applyFilter = (category) => {
+    let visibleCount = 0;
+    cards.forEach((card) => {
+      const match = category === 'all' || card.dataset.category === category;
+      card.hidden = !match;
+      if (match) visibleCount += 1;
+    });
+    if (countLabel) {
+      countLabel.textContent = `Showing ${visibleCount} of ${cards.length} services`;
+    }
+    observeScrollAnimations();
+  };
+
+  filterBtns.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      filterBtns.forEach((b) => {
+        b.classList.remove('active');
+        b.setAttribute('aria-pressed', 'false');
+      });
+      btn.classList.add('active');
+      btn.setAttribute('aria-pressed', 'true');
+      applyFilter(btn.dataset.serviceFilter || 'all');
+    });
+  });
+}
+
+/* Helper: Pre-select <select> option from URL param via exact value, alias map, or label */
+function selectOptionByParam(selectEl, rawParam, aliasMap = {}) {
+  if (!selectEl || !rawParam) return false;
+  const trimmed = rawParam.trim();
+  if (!trimmed) return false;
+
+  const lower = trimmed.toLowerCase();
+  const slugified = lower
+    .replace(/&/g, ' ')
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '');
+
+  const mappedValue = aliasMap[lower] || aliasMap[slugified] || trimmed;
+  const mappedLower = mappedValue.toLowerCase();
+
+  const options = Array.from(selectEl.options).filter((opt) => opt.value !== '');
+  const match =
+    options.find((opt) => opt.value.toLowerCase() === mappedLower) ||
+    options.find((opt) => opt.value.toLowerCase() === lower) ||
+    options.find((opt) => opt.text.trim().toLowerCase() === lower) ||
+    options.find((opt) => opt.text.trim().toLowerCase().includes(lower));
+
+  if (match) {
+    selectEl.value = match.value;
+    return true;
+  }
+  return false;
+}
+
+/* Contact Page Direct WhatsApp Form + URL Prefill */
+function initContactPageForm() {
+  const form = document.getElementById('contactWhatsAppForm');
+  if (!form) return;
+
+  const serviceSelect = document.getElementById('contactService');
+  const areaSelect = document.getElementById('contactArea');
+  const statusEl = document.getElementById('contactFormStatus');
+
+  const params = new URLSearchParams(window.location.search);
+  const serviceParam = params.get('service') || params.get('plan') || '';
+  const areaParam = params.get('area') || '';
+
+  const contactServiceAliases = {
+    ac: 'split-inverter-ac',
+    'ac-servicing': 'split-inverter-ac',
+    'ac-jet-wash': 'split-inverter-ac',
+    'coil-cleaning': 'split-inverter-ac',
+    'ac-installation': 'split-inverter-ac',
+    'ac-repair': 'split-inverter-ac',
+    handyman: 'handyman-carpentry',
+    carpentry: 'handyman-carpentry',
+    plumbing: 'plumbing-pump-repair',
+    waterproofing: 'roof-wall-waterproofing',
+    'duct-cleaning': 'roof-wall-waterproofing',
+    electrical: 'electrical-solar-backup',
+    painting: 'interior-exterior-painting',
+    masonry: 'masonry-tile-repairs',
+    'tile-repairs': 'masonry-tile-repairs',
+    'hot-water-geyser': 'hot-water-geyser-repair',
+    geyser: 'hot-water-geyser-repair',
+    'overhead-tank-cleaning': 'overhead-water-tank-cleaning',
+    'water-tank': 'overhead-water-tank-cleaning',
+    'pest-control-termite': 'pest-control-termite-care',
+    'pest-control': 'pest-control-termite-care',
+    termite: 'pest-control-termite-care',
+    solar: 'solar-inverter-backup',
+    cctv: 'cctv-smart-cabling',
+    amc: 'amc-villa',
+    'amc-custom': 'amc-villa',
+    'annual-contracts': 'amc-villa',
+    'annual-maintenance-contract': 'amc-villa',
+    'annual-maintenance-contract-amc': 'amc-villa',
+    apartment: 'amc-apartment',
+    'apartment-amc': 'amc-apartment',
+    villa: 'amc-villa',
+    'villa-amc': 'amc-villa',
+    'home-villa-amc': 'amc-villa',
+    commercial: 'amc-commercial',
+    'commercial-amc': 'amc-commercial'
+  };
+
+  const contactAreaAliases = {
+    colombo: 'colombo-01-15',
+    'colombo-01-15': 'colombo-01-15',
+    nawala: 'nawala-rajagiriya',
+    rajagiriya: 'nawala-rajagiriya',
+    battaramulla: 'nawala-rajagiriya',
+    nugegoda: 'nugegoda-maharagama',
+    kohuwala: 'nugegoda-maharagama',
+    maharagama: 'nugegoda-maharagama',
+    dehiwala: 'dehiwala-mt-lavinia',
+    'mount-lavinia': 'dehiwala-mt-lavinia',
+    'mt-lavinia': 'dehiwala-mt-lavinia',
+    ratmalana: 'dehiwala-mt-lavinia',
+    'western-province': 'western-province-other',
+    negombo: 'western-province-other',
+    gampaha: 'western-province-other',
+    panadura: 'western-province-other',
+    kandy: 'kandy',
+    galle: 'galle'
+  };
+
+  if (serviceParam) {
+    selectOptionByParam(serviceSelect, serviceParam, contactServiceAliases);
+  }
+
+  if (areaParam) {
+    selectOptionByParam(areaSelect, areaParam, contactAreaAliases);
+  }
+
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const honeypot = document.getElementById('contactWebsite');
+    if (honeypot && honeypot.value.trim() !== '') return;
+
+    const nameEl = document.getElementById('contactName');
+    const companyEl = document.getElementById('contactCompany');
+    const phoneEl = document.getElementById('contactPhone');
+    const emailEl = document.getElementById('contactEmail');
+    const messageEl = document.getElementById('contactMessage');
+
+    const name = (nameEl?.value || '').trim();
+    const company = (companyEl?.value || '').trim();
+    const phone = (phoneEl?.value || '').trim();
+    const email = (emailEl?.value || '').trim();
+    const serviceLabel =
+      serviceSelect && serviceSelect.selectedIndex >= 0
+        ? serviceSelect.options[serviceSelect.selectedIndex].text
+        : '';
+    const areaLabel =
+      areaSelect && areaSelect.selectedIndex >= 0
+        ? areaSelect.options[areaSelect.selectedIndex].text
+        : '';
+    const messageText = (messageEl?.value || '').trim();
+
+    if (!name || !phone || !serviceSelect?.value || !areaSelect?.value || !messageText) {
+      if (statusEl) {
+        statusEl.textContent = 'Please complete all required fields before sending via WhatsApp.';
+        statusEl.className = 'contact-form-status contact-form-status--error';
+      }
+      showToast('Please complete all required fields.');
+      const firstMissing = [
+        [!name, nameEl],
+        [!phone, phoneEl],
+        [!serviceSelect?.value, serviceSelect],
+        [!areaSelect?.value, areaSelect],
+        [!messageText, messageEl]
+      ].find(([missing]) => missing)?.[1];
+      if (firstMissing && typeof firstMissing.focus === 'function') {
+        firstMissing.focus();
+      }
+      return;
+    }
+
+    const waLines = [
+      'Hello Business Bay Sri Lanka, I would like to book / request a quote:',
+      `• Name: ${name}`,
+      company ? `• Company / Property: ${company}` : null,
+      `• Phone: ${phone}`,
+      email ? `• Email: ${email}` : null,
+      `• Service / Plan: ${serviceLabel}`,
+      `• Area / City: ${areaLabel}`,
+      `• Details: ${messageText}`
+    ].filter(Boolean);
+
+    const waUrl = 'https://wa.me/94741134881?text=' + encodeURIComponent(waLines.join('\n'));
+    window.__lastContactWaUrl = waUrl;
+
+    const win = window.open(waUrl, '_blank', 'noopener');
+    if (!win) {
+      window.location.href = waUrl;
+    }
+
+    form.reset();
+    if (statusEl) {
+      statusEl.textContent =
+        'Opening WhatsApp (+94 74 113 4881) with your inquiry details. Expect a written LKR response within 15 minutes.';
+      statusEl.className = 'contact-form-status contact-form-status--success';
+    }
+    showToast(`Opening WhatsApp with your ${serviceLabel} request, ${name}...`);
+  });
 }
 
 function showToast(message) {

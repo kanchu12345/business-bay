@@ -1,0 +1,1092 @@
+{
+  "meta": {
+    "locale": "en-LK",
+    "brandName": "Business Bay Sri Lanka",
+    "tagline": "Connected to Success",
+    "currency": "LKR",
+    "phoneDisplay": "074 113 4881",
+    "phoneRaw": "0741134881",
+    "telHref": "tel:+94741134881",
+    "whatsappDisplay": "+94 74 113 4881",
+    "whatsappHref": "https://wa.me/94741134881",
+    "email": "info@businessbay.lk",
+    "mailtoHref": "mailto:info@businessbay.lk",
+    "address": "No. 42, Galle Road, Colombo 03, Western Province, Sri Lanka",
+    "shortAddress": "No. 42, Galle Road, Colombo 03",
+    "operatingHours": "Mon–Sun: 7:00 AM – 9:00 PM (24/7 Emergency Dispatch)",
+    "serviceAreas": [
+      "Colombo 01–15",
+      "Nawala",
+      "Rajagiriya",
+      "Nugegoda",
+      "Dehiwala",
+      "Mount Lavinia",
+      "Kandy",
+      "Galle"
+    ],
+    "pages": {
+      "home": {
+        "file": "index.html",
+        "title": "Business Bay Sri Lanka | Home & Commercial Property Maintenance",
+        "description": "Trusted residential and commercial property maintenance across Colombo 01–15, Western Province, Kandy, and Galle. 12 in-house trades, upfront LKR quotes, and 60–90 minute Colombo dispatch. Call 074 113 4881."
+      },
+      "services": {
+        "file": "services.html",
+        "title": "12 Maintenance Services & AMC Plans (LKR) | Business Bay Sri Lanka",
+        "description": "Explore 12 specialized maintenance services in Sri Lanka—AC servicing, waterproofing, plumbing, CEB-compliant electrical, solar backup, tank cleaning & AMCs with transparent LKR rates."
+      },
+      "about": {
+        "file": "about.html",
+        "title": "About Us | Our Sri Lankan Engineering Team & Standards | Business Bay",
+        "description": "Meet Business Bay Sri Lanka—100% in-house uniformed technicians operating from No. 42, Galle Road, Colombo 03, serving Western Province, Kandy, and Galle with SLS-certified standards."
+      },
+      "contact": {
+        "file": "contact.html",
+        "title": "Contact & Instant Quote | 074 113 4881 | Business Bay Sri Lanka",
+        "description": "Book a vetted Sri Lankan technician or request a 15-minute WhatsApp quote. Call 074 113 4881, email info@businessbay.lk, or visit No. 42, Galle Road, Colombo 03."
+      }
+    }
+  },
+  "shared": {
+    "topBar": {
+      "locationLabel": "No. 42, Galle Road, Colombo 03 · Islandwide Dispatch",
+      "locationHref": "contact.html#coverage",
+      "email": "info@businessbay.lk",
+      "mailtoHref": "mailto:info@businessbay.lk",
+      "phoneDisplay": "074 113 4881",
+      "telHref": "tel:+94741134881",
+      "hoursShort": "7:00 AM – 9:00 PM Daily · 24/7 Emergency"
+    },
+    "navbar": {
+      "brandAlt": "Business Bay Sri Lanka Logo",
+      "links": [
+        { "label": "Home", "href": "index.html", "pageKey": "home" },
+        {
+          "label": "Services",
+          "href": "services.html",
+          "pageKey": "services",
+          "hasDropdown": true,
+          "dropdownItems": [
+            { "label": "All 12 Maintenance Services", "href": "services.html#all-services" },
+            { "label": "Split & Inverter AC Service", "href": "services.html#split-inverter-ac" },
+            { "label": "Roof & Wall Waterproofing", "href": "services.html#roof-wall-waterproofing" },
+            { "label": "Plumbing & Pump Repair", "href": "services.html#plumbing-pump-repair" },
+            { "label": "Electrical & Solar Backup", "href": "services.html#electrical-solar-backup" },
+            { "label": "8 Specialized AC Services", "href": "services.html#ac-services" },
+            { "label": "Annual Maintenance Plans (AMC)", "href": "services.html#amc" }
+          ]
+        },
+        { "label": "About Us", "href": "about.html", "pageKey": "about" },
+        { "label": "Contact", "href": "contact.html", "pageKey": "contact" }
+      ],
+      "primaryCta": {
+        "label": "Get Free Quote",
+        "href": "contact.html"
+      }
+    },
+    "floatingWhatsapp": {
+      "phoneRaw": "94741134881",
+      "href": "https://wa.me/94741134881",
+      "label": "Chat on WhatsApp"
+    }
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Business Bay Sri Lanka · Connected to Success",
+      "headline": "Dependable Property Maintenance Built for Sri Lanka’s Climate",
+      "subtitle": "From high-humidity split AC servicing and monsoon roof waterproofing to CEB-compliant electrical, pressure pumps, and solar backup across Colombo 01–15, Western Province, Kandy, and Galle—with clear LKR quotes upfront.",
+      "primaryCta": {
+        "label": "Get Free Quote",
+        "href": "contact.html"
+      },
+      "secondaryCta": {
+        "label": "Explore All Services",
+        "href": "services.html"
+      },
+      "trustChips": [
+        "60–90 Min Colombo Dispatch",
+        "Upfront LKR Quotes",
+        "Pay After Work Completion"
+      ]
+    },
+    "fourPillars": [
+      {
+        "key": "on-time",
+        "title": "Punctual Dispatch",
+        "description": "Dedicated service vans reach Colombo 01–15, Nawala, Nugegoda, and Dehiwala within your confirmed slot—plus scheduled routes to Kandy and Galle."
+      },
+      {
+        "key": "fair-lkr",
+        "title": "Honest LKR Pricing",
+        "description": "Clear Sri Lankan Rupee rates agreed before tools are unpacked, with zero hidden travel add-ons or inflated spare-part markups."
+      },
+      {
+        "key": "tropical-grade",
+        "title": "Tropical-Grade Quality",
+        "description": "Full-time uniformed technicians using SLS-certified waterproofing, corrosion-resistant fasteners, and genuine OEM parts made to outlast monsoon humidity."
+      },
+      {
+        "key": "pay-after",
+        "title": "Zero-Risk Billing",
+        "description": "Review before-and-after WhatsApp proof, test every repair yourself, and pay only upon sign-off via Cash, Bank Transfer, or LANKAQR."
+      }
+    ],
+    "whoWeArePreview": {
+      "eyebrow": "Who We Are",
+      "heading": "An In-House Sri Lankan Engineering Team You Can Welcome Into Your Home",
+      "paragraphs": [
+        "Maintaining a property in Sri Lanka shouldn’t mean chasing unverified tradespeople or repeating the same repair after every monsoon. Operating from No. 42, Galle Road, Colombo 03, Business Bay brings twelve essential building trades together under one accountable roof.",
+        "Whether coastal salt air in Mount Lavinia and Galle is corroding your outdoor AC condenser, or heavy rains in Nawala and Kandy are testing your roof slab and RCCB breakers, our background-checked staff arrive uniformed, protect your floors, and back every visit with a 90-day workmanship warranty."
+      ],
+      "highlights": [
+        "100% full-time, ID-verified technicians",
+        "90-day workmanship & up to 5-year waterproofing warranties",
+        "WhatsApp photo reporting for local & overseas homeowners"
+      ],
+      "cta": {
+        "label": "Read Our Full Story",
+        "href": "about.html"
+      }
+    },
+    "comprehensiveCta": {
+      "eyebrow": "One Number · Twelve Trades",
+      "heading": "Complete Technical Solutions for Homes, Apartments & Commercial Spaces",
+      "subtitle": "Skip juggling separate contractors. Book a single coordinated visit for AC, plumbing, electrical, waterproofing, solar, or carpentry.",
+      "primaryCta": {
+        "label": "View All 12 Services & LKR Rates",
+        "href": "services.html"
+      },
+      "secondaryCta": {
+        "label": "Call 074 113 4881",
+        "href": "tel:+94741134881"
+      }
+    },
+    "featuredServicesPreview": {
+      "eyebrow": "What We Do Best",
+      "heading": "Featured Property Maintenance Services",
+      "intro": "Tailored for Sri Lankan apartments, multi-storey residences, villas, and offices—priced transparently in LKR with same-day Colombo availability.",
+      "viewAllCta": {
+        "label": "Explore All 12 Services & AC Care",
+        "href": "services.html"
+      },
+      "cards": [
+        {
+          "slug": "split-inverter-ac",
+          "title": "Split & Inverter AC Service",
+          "priceBadge": "From LKR 3,500",
+          "summary": "14-point inverter & split AC tune-up and waterproof-bag jet wash to stop drain leaks, remove salt buildup, and lower CEB/LECO bills.",
+          "ctaLabel": "View Details",
+          "href": "services.html#split-inverter-ac"
+        },
+        {
+          "slug": "roof-wall-waterproofing",
+          "title": "Roof & Wall Waterproofing",
+          "priceBadge": "From LKR 450 / sq.ft",
+          "summary": "Moisture-meter leak mapping and SLS-certified UV elastomeric membranes engineered to stop southwest & northeast monsoon seepage.",
+          "ctaLabel": "View Details",
+          "href": "services.html#roof-wall-waterproofing"
+        },
+        {
+          "slug": "plumbing-pump-repair",
+          "title": "Plumbing & Pump Repair",
+          "priceBadge": "From LKR 3,500",
+          "summary": "Pressure pump overhauls, float switches, concealed leak detection, and high-pressure drain jetting without destructive wall hacking.",
+          "ctaLabel": "View Details",
+          "href": "services.html#plumbing-pump-repair"
+        },
+        {
+          "slug": "electrical-solar-backup",
+          "title": "Electrical & Solar Backup",
+          "priceBadge": "From LKR 3,500",
+          "summary": "CEB & IET-compliant fault tracing, tripping RCCB/MCB repairs, lightning surge protection (SPD), and inverter changeover wiring.",
+          "ctaLabel": "View Details",
+          "href": "services.html#electrical-solar-backup"
+        },
+        {
+          "slug": "handyman-carpentry",
+          "title": "Handyman & Carpentry",
+          "priceBadge": "From LKR 3,000",
+          "summary": "Swollen timber door planing, Yale & smart lock fitting, kitchen hinge tuning, TV mounting, and complete move-in snagging.",
+          "ctaLabel": "View Details",
+          "href": "services.html#handyman-carpentry"
+        },
+        {
+          "slug": "overhead-tank-cleaning",
+          "title": "Overhead Water Tank Cleaning",
+          "priceBadge": "From LKR 4,500",
+          "summary": "5-stage SLS food-safe dewatering, sludge extraction, rotary scrubbing, and antibacterial misting for polyethylene and concrete tanks.",
+          "ctaLabel": "View Details",
+          "href": "services.html#overhead-tank-cleaning"
+        }
+      ],
+      "allServiceAnchorLinks": [
+        { "title": "Split & Inverter AC Service", "href": "services.html#split-inverter-ac" },
+        { "title": "Handyman & Carpentry", "href": "services.html#handyman-carpentry" },
+        { "title": "Plumbing & Pump Repair", "href": "services.html#plumbing-pump-repair" },
+        { "title": "Roof & Wall Waterproofing", "href": "services.html#roof-wall-waterproofing" },
+        { "title": "Electrical & Solar Backup", "href": "services.html#electrical-solar-backup" },
+        { "title": "Interior & Exterior Painting", "href": "services.html#interior-exterior-painting" },
+        { "title": "Masonry & Tile Repairs", "href": "services.html#masonry-tile-repairs" },
+        { "title": "Hot Water & Geyser Repair", "href": "services.html#hot-water-geyser-repair" },
+        { "title": "Overhead Water Tank Cleaning", "href": "services.html#overhead-water-tank-cleaning" },
+        { "title": "Pest Control & Termite Care", "href": "services.html#pest-control-termite-care" },
+        { "title": "Solar & Inverter Backup", "href": "services.html#solar-inverter-backup" },
+        { "title": "CCTV & Smart Cabling", "href": "services.html#cctv-smart-cabling" }
+      ]
+    },
+    "amcSplit": {
+      "eyebrow": "Annual Maintenance Contracts",
+      "heading": "Year-Round Protection Without Surprise Repair Bills",
+      "description": "Sri Lanka’s heat, monsoon downpours, and voltage spikes wear down building systems silently. Our Annual Maintenance Contracts (AMCs) start from LKR 36,000/year—bundling quarterly AC servicing, preventive MEP & plumbing checks, annual overhead tank sanitization, and 24/7 priority callouts with zero labor callout fees.",
+      "highlights": [
+        "Quarterly scheduled AC & electrical safety inspections",
+        "Zero emergency callout labor fees all year",
+        "Priority 60–90 minute Colombo response SLA",
+        "Ideal for family homes, Colombo apartments, overseas owners & offices"
+      ],
+      "primaryCta": {
+        "label": "Compare AMC Plans (LKR)",
+        "href": "services.html#amc"
+      },
+      "secondaryCta": {
+        "label": "Request Custom AMC",
+        "href": "contact.html?plan=amc-custom"
+      }
+    },
+    "excellenceBanner": {
+      "eyebrow": "The Business Bay Standard",
+      "heading": "Excellence in Every Detail, Guaranteed Quality",
+      "description": "Every technician enters with protective shoe covers and drop cloths, shares a written LKR estimate before starting, installs genuine OEM spares, and issues a 90-day written warranty upon completion.",
+      "cta": {
+        "label": "Book a Vetted Technician",
+        "href": "contact.html"
+      }
+    },
+    "testimonials": {
+      "eyebrow": "Verified Sri Lankan Clients",
+      "heading": "Trusted by Homeowners & Businesses Across the Island",
+      "items": [
+        {
+          "name": "Nalin Jayasuriya",
+          "location": "Colombo 05 (Havelock Town)",
+          "service": "Split & Inverter AC Service",
+          "rating": 5,
+          "quote": "Our upstairs inverter AC started dripping down the bedroom wall right in the middle of April heat. Business Bay arrived within an hour of my call to 074 113 4881, used a proper jet-wash bag, cleared the clogged drain, and left the room spotless."
+        },
+        {
+          "name": "Chamari Senanayake",
+          "location": "Nawala, Rajagiriya",
+          "service": "Roof & Wall Waterproofing",
+          "rating": 5,
+          "quote": "After two rainy seasons of ceiling dampness, their team mapped our concrete roof slab with a moisture meter, repaired hairline cracks, and applied an elastomeric barrier. Even through heavy southwest monsoon storms, the ceiling is bone dry."
+        },
+        {
+          "name": "Roshan De Silva",
+          "location": "Mount Lavinia",
+          "service": "Electrical & Solar Backup",
+          "rating": 5,
+          "quote": "Salt air along the coast corroded our outdoor earthing and kept tripping the RCCB. Their electrician upgraded the DB board neatly, added surge protection, and billed us the exact LKR amount quoted on WhatsApp."
+        },
+        {
+          "name": "Anushka Wijeratne",
+          "location": "Nugegoda",
+          "service": "Overhead Water Tank Cleaning",
+          "rating": 5,
+          "quote": "Booked our two 2,000L overhead tanks and ground sump for cleaning. They sent before-and-after photos on WhatsApp, sealed the tank lids cleanly, and replaced a worn float valve during the same visit."
+        },
+        {
+          "name": "Dinesh Ratnayake",
+          "location": "Kandy",
+          "service": "Hot Water & Geyser Repair",
+          "rating": 5,
+          "quote": "Our solar hot water system in Kandy stopped heating properly and tripped the breaker. Business Bay’s technician descaled the tank, changed the faulty thermostat with an original spare, and restored hot water the same afternoon."
+        },
+        {
+          "name": "Ishara Samarakoon",
+          "location": "Galle",
+          "service": "Annual Maintenance Contract (AMC)",
+          "rating": 5,
+          "quote": "I manage our family villa in Galle while working in Colombo. Having Business Bay on an AMC means quarterly AC servicing, termite barrier checks, and monsoon drain clearing happen automatically with full photo proof."
+        }
+      ]
+    },
+    "footer": {
+      "brandColumn": {
+        "brandName": "BUSINESS BAY",
+        "tagline": "Connected to Success",
+        "bio": "Sri Lanka’s all-in-one residential and commercial property maintenance partner—delivering 12 in-house trades across Colombo 01–15, Western Province, Kandy, and Galle with upfront LKR pricing."
+      },
+      "companyColumn": {
+        "heading": "Company",
+        "links": [
+          { "label": "Home", "href": "index.html" },
+          { "label": "About Us", "href": "about.html" },
+          { "label": "12 Maintenance Services", "href": "services.html#all-services" },
+          { "label": "Annual Maintenance (AMC)", "href": "services.html#amc" },
+          { "label": "Coverage & FAQs", "href": "contact.html#faq" },
+          { "label": "Contact & Book", "href": "contact.html" }
+        ]
+      },
+      "servicesColumn": {
+        "heading": "Popular Services",
+        "links": [
+          { "label": "Split & Inverter AC Service", "href": "services.html#split-inverter-ac" },
+          { "label": "Roof & Wall Waterproofing", "href": "services.html#roof-wall-waterproofing" },
+          { "label": "Plumbing & Pump Repair", "href": "services.html#plumbing-pump-repair" },
+          { "label": "Electrical & Solar Backup", "href": "services.html#electrical-solar-backup" },
+          { "label": "Handyman & Carpentry", "href": "services.html#handyman-carpentry" },
+          { "label": "Overhead Water Tank Cleaning", "href": "services.html#overhead-water-tank-cleaning" }
+        ]
+      },
+      "officeColumn": {
+        "heading": "Colombo Head Office",
+        "address": "No. 42, Galle Road, Colombo 03, Sri Lanka",
+        "phoneDisplay": "074 113 4881",
+        "telHref": "tel:+94741134881",
+        "whatsappDisplay": "+94 74 113 4881",
+        "whatsappHref": "https://wa.me/94741134881",
+        "email": "info@businessbay.lk",
+        "mailtoHref": "mailto:info@businessbay.lk",
+        "hours": "Mon–Sun: 7:00 AM – 9:00 PM (24/7 Emergency)"
+      },
+      "bottomBar": {
+        "copyright": "Copyright © 2026 Business Bay Sri Lanka. All rights reserved.",
+        "creditLabel": "Crafted by INFINITE",
+        "creditHref": "https://infiniteweb.dev/?utm_source=client_footer&utm_medium=credit_badge"
+      }
+    }
+  },
+  "servicesPage": {
+    "pageBanner": {
+      "breadcrumb": [
+        { "label": "Home", "href": "index.html" },
+        { "label": "Services", "href": null }
+      ],
+      "eyebrow": "Transparent LKR Pricing · 90-Day Warranty",
+      "title": "Our 12 Maintenance Services & AC Care",
+      "subtitle": "Complete technical trades delivered by uniformed, full-time Sri Lankan technicians across Colombo 01–15, Western Province, Kandy, and Galle."
+    },
+    "intro": {
+      "heading": "Twelve Essential Trades Engineered for Tropical Properties",
+      "description": "From Colombo high-rise apartments and Nugegoda family homes to coastal villas in Galle and hillside residences in Kandy, Sri Lankan properties face relentless humidity, salt spray, and monsoon rain. Browse our full trade catalog below with upfront LKR estimates and instant WhatsApp booking.",
+      "categories": [
+        { "key": "all", "label": "All 12 Services" },
+        { "key": "cooling-power", "label": "Cooling, Electrical & Solar" },
+        { "key": "water-structure", "label": "Waterproofing, Plumbing & Tanks" },
+        { "key": "home-care", "label": "Carpentry, Painting, Pest & Smart" }
+      ]
+    },
+    "services": [
+      {
+        "order": 1,
+        "slug": "split-inverter-ac",
+        "category": "cooling-power",
+        "title": "Split & Inverter AC Service",
+        "shortSummary": "14-point inverter & split AC servicing and waterproof-bag jet wash to restore crisp cooling, stop indoor leaks, and cut CEB/LECO power bills.",
+        "priceRangeLkr": "LKR 3,500 – LKR 7,500 per unit",
+        "turnaround": "60 – 90 mins per unit · Same-day Colombo dispatch",
+        "warranty": "90-day workmanship warranty",
+        "overview": "Built for Sri Lanka’s year-round heat and coastal salt air, our 14-point inspection keeps inverter PCBs, blower wheels, and condenser coils running efficiently without dripping down your walls.",
+        "whatsIncluded": [
+          "Evaporator coil, air filter, and blower drum deep cleaning",
+          "High-pressure drain pipe flushing to eliminate indoor water leaks",
+          "Outdoor condenser fin wash and salt-corrosion check",
+          "Ampere draw, airflow temperature, and R32/R410A pressure check",
+          "Before-and-after WhatsApp photo proof"
+        ],
+        "idealFor": "Homes, apartments, clinics, and offices in Colombo 01–15, Dehiwala, Mount Lavinia, Kandy, and Galle.",
+        "ctaText": "Book AC Service",
+        "ctaHref": "contact.html?service=split-inverter-ac"
+      },
+      {
+        "order": 2,
+        "slug": "handyman-carpentry",
+        "category": "home-care",
+        "title": "Handyman & Carpentry",
+        "shortSummary": "Swollen timber door planing, smart & mortise lock fitting, pantry hinge alignment, laser-levelled TV mounting, and move-in snagging.",
+        "priceRangeLkr": "LKR 3,000 – LKR 12,000 per visit",
+        "turnaround": "Same-day or next-day scheduled slot",
+        "warranty": "90-day workmanship warranty",
+        "overview": "Monsoon humidity frequently causes teak and jak-wood doors to jam and kitchen cabinet hinges to loosen. Our carpenters and multi-trade handymen complete your snag list neatly in one visit.",
+        "whatsIncluded": [
+          "Swollen door planing, lockset, and soft-close hinge adjustment",
+          "Heavy TV bracket, mirror, curtain rail, and shelf mounting",
+          "Mosquito mesh frame and window latch repairs",
+          "Anti-fungal silicone re-sealing for sinks and shower screens",
+          "Apartment handover and landlord pre-tenancy snagging"
+        ],
+        "idealFor": "Homeowners, tenants, landlords, and offices needing clean multi-task finishing.",
+        "ctaText": "Book Handyman",
+        "ctaHref": "contact.html?service=handyman-carpentry"
+      },
+      {
+        "order": 3,
+        "slug": "plumbing-pump-repair",
+        "category": "water-structure",
+        "title": "Plumbing & Pump Repair",
+        "shortSummary": "Booster & pressure pump repairs, non-destructive leak tracing, monsoon gully jetting, mixer tap fitting, and concealed cistern servicing.",
+        "priceRangeLkr": "LKR 3,500 – LKR 15,000 (excl. major pumps)",
+        "turnaround": "60 – 90 min emergency response in Colombo",
+        "warranty": "90-day service warranty · 6-month OEM parts warranty",
+        "overview": "From noisy domestic pressure pumps and low top-floor water flow to overflowing monsoon gullies and leaking concealed cisterns, our plumbers resolve faults cleanly without unnecessary tile breaking.",
+        "whatsIncluded": [
+          "Pressure pump, pressure switch, float switch, and foot-valve repair",
+          "Acoustic and moisture-meter concealed leak detection",
+          "Concealed WC cistern, flush mechanism, and angle-valve replacement",
+          "High-pressure descaling of kitchen, bath, and balcony drains",
+          "NWSDB meter-line non-return valve installation"
+        ],
+        "idealFor": "Multi-storey homes, Colombo apartments, restaurants, and boutique villas.",
+        "ctaText": "Book Plumber",
+        "ctaHref": "contact.html?service=plumbing-pump-repair"
+      },
+      {
+        "order": 4,
+        "slug": "roof-wall-waterproofing",
+        "category": "water-structure",
+        "title": "Roof & Wall Waterproofing",
+        "shortSummary": "SLS-certified UV elastomeric roof slab, balcony, bathroom, and exterior wall waterproofing engineered for Sri Lanka’s heavy monsoons.",
+        "priceRangeLkr": "LKR 450 – LKR 1,250 per sq.ft.",
+        "turnaround": "Free moisture survey · 2 – 5 day application",
+        "warranty": "Up to 5-year waterproofing warranty",
+        "overview": "Intense tropical sun followed by driving monsoon rain quickly fractures ordinary concrete screeds. We pinpoint moisture entry paths first and apply multi-coat elastomeric or crystalline barriers.",
+        "whatsIncluded": [
+          "Digital moisture-meter survey of concrete slabs, parapets, and damp walls",
+          "V-groove crack routing, pressure washing, and bonding primer",
+          "Multi-coat UV-resistant elastomeric or torch-on membrane application",
+          "Non-hacking bathroom tile-joint epoxy waterproofing",
+          "48-hour ponding water test verification before sign-off"
+        ],
+        "idealFor": "Flat concrete roofs, open balconies, blind walls, and wet bathrooms islandwide.",
+        "ctaText": "Book Moisture Survey",
+        "ctaHref": "contact.html?service=roof-wall-waterproofing"
+      },
+      {
+        "order": 5,
+        "slug": "electrical-solar-backup",
+        "category": "cooling-power",
+        "title": "Electrical & Solar Backup",
+        "shortSummary": "CEB & IET-compliant fault finding, tripping RCCB/MCB fixes, DB board upgrades, lightning surge protection, and changeover wiring.",
+        "priceRangeLkr": "LKR 3,500 – LKR 18,000 per job",
+        "turnaround": "Same-day fault resolution",
+        "warranty": "90-day workmanship · 6-month genuine breaker warranty",
+        "overview": "Thunderstorms, earthing faults, and grid voltage swings demand properly rated distribution boards. Our licensed electricians trace hidden earth leaks safely and upgrade protection to modern standards.",
+        "whatsIncluded": [
+          "Tripping RCCB/ELCB earth-leakage tracing and breaker replacement",
+          "Single-phase and three-phase DB board rewiring and circuit labelling",
+          "Type-2 lightning & surge protection device (SPD) installation",
+          "Manual or automatic changeover wiring for backup inverters & generators",
+          "Ceiling fan, isolator switch, LED, and socket upgrades"
+        ],
+        "idealFor": "Homes, clinics, and commercial premises facing tripping breakers or lightning surges.",
+        "ctaText": "Book Electrician",
+        "ctaHref": "contact.html?service=electrical-solar-backup"
+      },
+      {
+        "order": 6,
+        "slug": "interior-exterior-painting",
+        "category": "home-care",
+        "title": "Interior & Exterior Painting",
+        "shortSummary": "Dust-free interior repaints, damp-wall alkali priming, and anti-fungal tropical WeatherShield exterior coatings for Sri Lankan weather.",
+        "priceRangeLkr": "LKR 110 – LKR 260 per sq.ft. (labor + material)",
+        "turnaround": "1 – 5 days depending on area",
+        "warranty": "1-year workmanship warranty against peeling",
+        "overview": "Tropical humidity and coastal winds encourage black algae streaks and bubbling paint. We strip loose layers, treat dampness with fungicidal primers, and finish with breathable washable coatings.",
+        "whatsIncluded": [
+          "Complete floor, furniture, and switch-plate masking prior to sanding",
+          "Anti-fungal exterior wash, skim-coat putty, and alkali-resistant primer",
+          "Two-coat washable interior emulsion or WeatherShield exterior paint",
+          "Timber door varnishing and gate/grille anti-rust enamel painting",
+          "Full post-job cleanup and walkthrough"
+        ],
+        "idealFor": "Move-in apartment refreshes, Kandy hillside homes, and coastal properties in Galle & Mount Lavinia.",
+        "ctaText": "Get Painting Quote",
+        "ctaHref": "contact.html?service=interior-exterior-painting"
+      },
+      {
+        "order": 7,
+        "slug": "masonry-tile-repairs",
+        "category": "home-care",
+        "title": "Masonry & Tile Repairs",
+        "shortSummary": "Popped or cracked tile replacement, waterproof epoxy regrouting, boundary wall plaster patching, and driveway interlocking fixes.",
+        "priceRangeLkr": "LKR 5,500 – LKR 25,000 per job",
+        "turnaround": "1 – 3 days scheduled",
+        "warranty": "90-day adhesion & structural warranty",
+        "overview": "Thermal expansion and settling frequently cause porcelain floor tiles to tent or boundary plaster to spall. Our masons use polymer-modified tile adhesives and stain-proof epoxy grouts for seamless repairs.",
+        "whatsIncluded": [
+          "Precision lifting and resetting of hollow, tented, or cracked tiles",
+          "Mold-resistant epoxy grouting for showers and kitchen backsplashes",
+          "External plaster repairs, lintel patching, and concrete spalling care",
+          "Interlocking block driveway re-leveling and kerb restoration",
+          "Neat rubble bagging and removal from site"
+        ],
+        "idealFor": "Villas, apartment bathrooms, boundary walls, and commercial lobbies.",
+        "ctaText": "Book Masonry Team",
+        "ctaHref": "contact.html?service=masonry-tile-repairs"
+      },
+      {
+        "order": 8,
+        "slug": "hot-water-geyser-repair",
+        "category": "water-structure",
+        "title": "Hot Water & Geyser Repair",
+        "shortSummary": "Electric storage geyser, instant shower heater, and solar hot water descaling, thermostat replacement, and safety valve servicing.",
+        "priceRangeLkr": "LKR 3,500 – LKR 11,500 (excl. heating element)",
+        "turnaround": "Same-day repair across Colombo & Kandy",
+        "warranty": "90-day service · 6-month OEM element warranty",
+        "overview": "Hard water scale and tripped thermal cutouts are the leading cause of cold showers and tripping circuit breakers. We service electric storage, instant, and rooftop solar water heaters safely.",
+        "whatsIncluded": [
+          "Heating element and dual-thermostat testing and OEM replacement",
+          "Sacrificial magnesium anode inspection and mineral scale flushing",
+          "Pressure relief valve (PRV) and non-return valve check",
+          "Dedicated 20A double-pole isolator and heat-resistant cable check",
+          "Solar thermal air-lock bleeding and backup booster check"
+        ],
+        "idealFor": "Apartments, family homes, and cooler hill-country residences in Kandy.",
+        "ctaText": "Book Geyser Repair",
+        "ctaHref": "contact.html?service=hot-water-geyser-repair"
+      },
+      {
+        "order": 9,
+        "slug": "overhead-water-tank-cleaning",
+        "category": "water-structure",
+        "title": "Overhead Water Tank Cleaning",
+        "shortSummary": "5-stage SLS food-safe draining, sludge vacuuming, high-pressure scrubbing, and antibacterial disinfection for overhead & sump tanks.",
+        "priceRangeLkr": "LKR 4,500 – LKR 9,500 per tank",
+        "turnaround": "90 – 120 mins per tank",
+        "warranty": "Certified hygiene & clarity inspection",
+        "overview": "Iron sediment, algae, and monsoon runoff build up rapidly inside polyethylene overhead tanks and concrete underground sumps. Our 5-stage food-grade process restores clean, odor-free household water.",
+        "whatsIncluded": [
+          "Controlled tank dewatering and bottom-sludge vacuum extraction",
+          "High-pressure rotary wall, floor, and baffle scrubbing",
+          "SLS food-safe antibacterial mist disinfection",
+          "Clean rinse, float-valve check, and secure lid sealing",
+          "Before-and-after interior photos shared via WhatsApp"
+        ],
+        "idealFor": "Houses, apartment complexes, schools, clinics, and restaurants.",
+        "ctaText": "Book Tank Cleaning",
+        "ctaHref": "contact.html?service=overhead-water-tank-cleaning"
+      },
+      {
+        "order": 10,
+        "slug": "pest-control-termite-care",
+        "category": "home-care",
+        "title": "Pest Control & Termite Care",
+        "shortSummary": "Low-odor gel & barrier treatments for cockroaches, ants, mosquitoes, rodents, and subterranean termite protection for timber roofs.",
+        "priceRangeLkr": "LKR 6,500 – LKR 28,000 depending on sq.ft.",
+        "turnaround": "60 – 120 mins (family & pet-friendly formulas)",
+        "warranty": "6-month general pest · up to 3-year termite warranty",
+        "overview": "Warm tropical humidity accelerates kitchen pest breeding and subterranean termite damage in timber roof trusses and door frames. We apply targeted, low-odor treatments with zero messy residue.",
+        "whatsIncluded": [
+          "Targeted gel baiting inside pantry hinges, drawers, and appliances",
+          "Perimeter residual barrier and monsoon mosquito breeding-spot treatment",
+          "Subterranean termite soil-barrier drilling and timber treatment",
+          "Tamper-resistant rodent bait stations for gardens and store rooms",
+          "Scheduled follow-up monitoring visit"
+        ],
+        "idealFor": "Residences, food outlets, offices, and timber-roofed villas.",
+        "ctaText": "Book Pest Control",
+        "ctaHref": "contact.html?service=pest-control-termite-care"
+      },
+      {
+        "order": 11,
+        "slug": "solar-inverter-backup",
+        "category": "cooling-power",
+        "title": "Solar & Inverter Backup",
+        "shortSummary": "Rooftop solar panel washing, hybrid inverter diagnostics, lithium/tubular battery health checks, and power-cut backup optimization.",
+        "priceRangeLkr": "LKR 4,500 – LKR 16,500 per visit",
+        "turnaround": "Same-day diagnostic & cleaning visit",
+        "warranty": "90-day service warranty",
+        "overview": "Road dust, bird droppings, and coastal salt film can reduce rooftop solar generation by 15%–25%. We wash arrays safely without scratching glass and inspect DC/AC protection and hybrid battery banks.",
+        "whatsIncluded": [
+          "Soft-brush solar panel cleaning to maximize CEB/LECO net-metering yield",
+          "MC4 connector, DC isolator, and surge arrester thermal inspection",
+          "Hybrid inverter MPPT string and automatic backup switchover test",
+          "Lithium & tubular battery voltage balancing and terminal care",
+          "Before-and-after generation output check"
+        ],
+        "idealFor": "Grid-tied and hybrid solar homes and commercial roofs across Sri Lanka.",
+        "ctaText": "Book Solar Service",
+        "ctaHref": "contact.html?service=solar-inverter-backup"
+      },
+      {
+        "order": 12,
+        "slug": "cctv-smart-cabling",
+        "category": "cooling-power",
+        "title": "CCTV & Smart Cabling",
+        "shortSummary": "HD & IP CCTV installation, NVR troubleshooting, weatherproof Cat6 cabling, Wi-Fi mesh setup, and smart doorbell wiring.",
+        "priceRangeLkr": "LKR 4,000 – LKR 15,000 per point / service",
+        "turnaround": "Same-day or next-day installation",
+        "warranty": "90-day cabling & termination warranty",
+        "overview": "Keep your Colombo home, Kandy estate, or retail shop connected and protected with weather-sealed outdoor conduits, surge-protected NVR cabinets, and seamless mobile viewing.",
+        "whatsIncluded": [
+          "IP and analog CCTV camera mounting, angle tuning, and night-vision check",
+          "NVR hard-drive diagnostics and smartphone remote viewing setup",
+          "Concealed Cat6 LAN cabling, RJ45 wall points, and rack neatening",
+          "Whole-home Wi-Fi mesh node placement for concrete-walled homes",
+          "Weatherproof outdoor junction-box sealing against monsoon rain"
+        ],
+        "idealFor": "Homes, gated compounds, retail outlets, and multi-floor offices.",
+        "ctaText": "Book CCTV & Cabling",
+        "ctaHref": "contact.html?service=cctv-smart-cabling"
+      }
+    ],
+    "acShowcase": {
+      "eyebrow": "Dedicated HVAC Division",
+      "heading": "8 Specialized AC Services Built for Sri Lankan Homes & Offices",
+      "description": "High humidity and coastal salt air force local AC compressors to work harder every month. Our in-house HVAC technicians service LG, Daikin, Mitsubishi, Panasonic, Singer, Abans, and Gree inverter and non-inverter systems—restoring cooling efficiency and lowering your CEB/LECO electricity bill.",
+      "ctaText": "Call 074 113 4881 for Same-Day AC Care",
+      "ctaHref": "tel:+94741134881"
+    },
+    "acFlipSection": {
+      "heading": "Explore Our 8 Specialized AC Services",
+      "subtext": "Hover or tap any card to view scope details and LKR starting rates.",
+      "cards": [
+        {
+          "key": "ac-installation",
+          "frontTitle": "AC Installation",
+          "frontSummary": "Precision split & inverter mounting with vacuum-tested copper lines and neat drain routing.",
+          "backTitle": "AC Installation",
+          "backDescription": "Complete wall-split, cassette, and floor-standing installation with heavy-gauge insulated copper piping, vacuum-pump dehydration, and dedicated MCB isolator wiring. From LKR 14,500.",
+          "ctaText": "Book Installation",
+          "ctaHref": "contact.html?service=split-inverter-ac"
+        },
+        {
+          "key": "ac-gas-refill",
+          "frontTitle": "AC Gas Refill & Leak Detection",
+          "frontSummary": "Nitrogen pressure testing, flare-nut sealing, and accurate R32, R410A, or R22 top-ups.",
+          "backTitle": "AC Gas Refill & Leak Detection",
+          "backDescription": "We never top up gas blindly. We trace pinhole coil or flare leaks with nitrogen testing, seal the fault, vacuum the circuit, and weigh-in genuine R32 or R410A refrigerant. From LKR 6,500.",
+          "ctaText": "Book Gas & Leak Check",
+          "ctaHref": "contact.html?service=split-inverter-ac"
+        },
+        {
+          "key": "ac-repair",
+          "frontTitle": "AC Repair & Troubleshooting",
+          "frontSummary": "Fast diagnosis for warm airflow, inverter error codes, noisy fans, and tripping breakers.",
+          "backTitle": "AC Repair & Troubleshooting",
+          "backDescription": "Accurate multimeter and manifold diagnostics for inverter PCB faults, weak capacitors, seized blower motors, and thermistor errors—repaired cleanly with written LKR approval.",
+          "ctaText": "Book AC Repair",
+          "ctaHref": "contact.html?service=split-inverter-ac"
+        },
+        {
+          "key": "ac-jet-wash",
+          "frontTitle": "AC Jet Wash & Deep Clean",
+          "frontSummary": "Waterproof-bag high-pressure wash to clear black mold, coastal salt, and musty odors.",
+          "backTitle": "AC Jet Wash & Deep Clean",
+          "backDescription": "Using a sealed waterproof catch-bag so walls and teak floors stay dry, we jet-wash evaporator fins, blower wheels, and drain trays to restore maximum cooling. From LKR 4,500 per unit.",
+          "ctaText": "Book Jet Wash",
+          "ctaHref": "contact.html?service=split-inverter-ac"
+        },
+        {
+          "key": "ac-maintenance",
+          "frontTitle": "AC Maintenance & Servicing",
+          "frontSummary": "Routine 14-point preventive care every 3–4 months to lower CEB/LECO tariffs.",
+          "backTitle": "AC Maintenance & Servicing",
+          "backDescription": "Scheduled filter, coil, drain-line, and terminal servicing tailored for Sri Lanka’s tropical humidity—preventing sudden breakdowns and high monthly power consumption. From LKR 3,500.",
+          "ctaText": "Schedule Service",
+          "ctaHref": "contact.html?service=split-inverter-ac"
+        },
+        {
+          "key": "ac-parts-replacement",
+          "frontTitle": "AC Parts Replacement",
+          "frontSummary": "Genuine OEM capacitors, inverter PCBs, swing motors, sensors, and condenser fans.",
+          "backTitle": "AC Parts Replacement",
+          "backDescription": "We install manufacturer-approved spare parts backed by a 6-month replacement warranty—never second-hand or mismatched components that damage inverter compressors.",
+          "ctaText": "Request OEM Parts",
+          "ctaHref": "contact.html?service=split-inverter-ac"
+        },
+        {
+          "key": "ac-emergency-247",
+          "frontTitle": "Emergency 24/7 AC Service",
+          "frontSummary": "60–90 minute Colombo dispatch for server rooms, clinics, and urgent home breakdowns.",
+          "backTitle": "Emergency 24/7 AC Service",
+          "backDescription": "When an AC leaks onto wooden floors or a server-room unit trips after hours, call 074 113 4881. Our on-call Colombo van arrives stocked for immediate stabilization.",
+          "ctaText": "Call 074 113 4881",
+          "ctaHref": "tel:+94741134881"
+        },
+        {
+          "key": "ac-residential-commercial",
+          "frontTitle": "Residential & Commercial AC",
+          "frontSummary": "Tailored cooling care for apartments, multi-storey homes, offices, and boutique hotels.",
+          "backTitle": "Residential & Commercial AC",
+          "backDescription": "From single-bedroom Colombo 03 apartments to commercial cassette and VRF offices in Kandy and Galle, we deliver scheduled AMC care, tax-ready invoicing, and priority SLAs.",
+          "ctaText": "Get Commercial Quote",
+          "ctaHref": "contact.html?plan=amc-commercial"
+        }
+      ]
+    },
+    "amcPackages": {
+      "eyebrow": "Annual Maintenance Contracts (AMC)",
+      "heading": "Proactive Annual Plans in LKR — Zero Surprise Callout Fees",
+      "description": "Lock in scheduled preventive care across all four Sri Lankan seasons and receive priority emergency dispatch whenever you need us.",
+      "tiers": [
+        {
+          "key": "amc-apartment",
+          "name": "Apartment Care AMC",
+          "priceLkr": "LKR 36,000 / year",
+          "monthlyEquivalent": "Equivalent to LKR 3,000 / month",
+          "idealFor": "1–3 Bedroom Apartments in Colombo 01–15 & Suburbs",
+          "features": [
+            "Quarterly 14-point servicing for up to 3 Split/Inverter ACs",
+            "2 preventive plumbing & electrical safety checks per year",
+            "Zero labor callout fee on emergency visits",
+            "10% discount on genuine OEM spare parts",
+            "Priority 90-minute Colombo dispatch"
+          ],
+          "ctaText": "Select Apartment AMC",
+          "ctaHref": "contact.html?plan=amc-apartment"
+        },
+        {
+          "key": "amc-villa",
+          "name": "Family Home & Villa AMC",
+          "badge": "Most Popular",
+          "priceLkr": "LKR 68,000 / year",
+          "monthlyEquivalent": "Equivalent to LKR 5,667 / month",
+          "idealFor": "Multi-Storey Houses & Villas (Colombo, Kandy, Galle)",
+          "features": [
+            "Quarterly servicing for up to 6 Split/Inverter ACs (incl. 1 Jet Wash/unit)",
+            "Annual overhead water tank & sump sanitization",
+            "Pre-monsoon roof drain, pump & DB board inspection",
+            "Unlimited emergency callout labor cover (24/7)",
+            "WhatsApp photo logs for overseas or busy owners"
+          ],
+          "ctaText": "Select Home & Villa AMC",
+          "ctaHref": "contact.html?plan=amc-villa"
+        },
+        {
+          "key": "amc-commercial",
+          "name": "Commercial & Office AMC",
+          "priceLkr": "From LKR 120,000 / year",
+          "monthlyEquivalent": "Tailored to Sq.Ft. & Unit Count",
+          "idealFor": "Offices, Clinics, Restaurants & Boutique Hotels",
+          "features": [
+            "Scheduled monthly/quarterly AC, cassette & VRF servicing",
+            "CEB/IET electrical load, SPD & generator changeover checks",
+            "Plumbing, pump, pest control & CCTV maintenance bundle",
+            "Dedicated account coordinator & consolidated LKR invoicing",
+            "60-minute Colombo priority SLA"
+          ],
+          "ctaText": "Request Commercial Proposal",
+          "ctaHref": "contact.html?plan=amc-commercial"
+        }
+      ]
+    },
+    "cta": {
+      "heading": "Need a Technician Today or a Custom LKR Estimate?",
+      "description": "Send a photo or brief description of your issue on WhatsApp for a written LKR estimate in 15 minutes—or book online now.",
+      "primaryCta": {
+        "label": "Book Service Now",
+        "href": "contact.html"
+      },
+      "secondaryCta": {
+        "label": "WhatsApp +94 74 113 4881",
+        "href": "https://wa.me/94741134881"
+      }
+    }
+  },
+  "aboutPage": {
+    "pageBanner": {
+      "breadcrumb": [
+        { "label": "Home", "href": "index.html" },
+        { "label": "About Us", "href": null }
+      ],
+      "eyebrow": "Business Bay · Connected to Success",
+      "title": "About Business Bay Sri Lanka",
+      "subtitle": "Raising the standard of residential and commercial property care across Colombo, Western Province, Kandy, and Galle."
+    },
+    "ourStory": {
+      "eyebrow": "Our Sri Lanka Story",
+      "heading": "Built to End Unreliable Repairs and Hidden Costs",
+      "paragraphs": [
+        "Every Sri Lankan homeowner knows the frustration: an AC leaks onto a bedroom floor, a roof slab seeps during the May monsoon, or a circuit breaker trips at night—and finding a punctual, qualified technician who stands behind their work feels almost impossible.",
+        "Business Bay Sri Lanka was established at No. 42, Galle Road, Colombo 03 to change that experience permanently. We built an all-in-one maintenance company staffed by 100% in-house, salaried Sri Lankan HVAC engineers, CEB-aware electricians, plumbers, waterproofers, masons, and carpenters.",
+        "Today, our mobile dispatch fleet serves Colombo 01–15, Nawala, Rajagiriya, Nugegoda, Dehiwala, and Mount Lavinia within 60–90 minutes, alongside dedicated regional teams supporting Kandy and Galle. Whether you live on-site or manage a family property from overseas, you receive clear LKR pricing upfront, live WhatsApp photo proof, and written warranties on every job."
+      ],
+      "kpis": [
+        { "value": "12", "label": "In-House Technical Trades" },
+        { "value": "60–90 min", "label": "Colombo Priority Dispatch" },
+        { "value": "90-Day", "label": "Written Workmanship Warranty" },
+        { "value": "4 Regions", "label": "Colombo, WP, Kandy & Galle" }
+      ]
+    },
+    "visionMission": {
+      "eyebrow": "Purpose & Direction",
+      "heading": "Our Vision & Mission",
+      "vision": {
+        "title": "Our Vision",
+        "description": "To become Sri Lanka’s most trusted household and commercial property care partner—known for punctual engineering discipline, honest LKR pricing, and climate-resilient workmanship that protects every building we touch."
+      },
+      "mission": {
+        "title": "Our Mission",
+        "description": "To replace guesswork and informal day-labor with vetted, uniformed Sri Lankan technicians, SLS-certified materials, transparent digital communication, and reliable preventive maintenance contracts that give property owners complete peace of mind."
+      }
+    },
+    "whyChoose": {
+      "eyebrow": "6 Reasons Homeowners & Corporates Stay With Us",
+      "heading": "Why Choose Business Bay Sri Lanka?",
+      "items": [
+        {
+          "number": "01",
+          "title": "100% In-House Uniformed Technicians",
+          "description": "Every HVAC specialist, electrician, plumber, and mason is a background-checked, full-time Business Bay employee wearing proper ID and branded navy polo uniform."
+        },
+        {
+          "number": "02",
+          "title": "60–90 Minute Colombo Priority Dispatch",
+          "description": "With vans staged around Colombo 03, Nawala, Nugegoda, and Dehiwala, urgent breakdowns are reached rapidly—supported by scheduled teams in Kandy and Galle."
+        },
+        {
+          "number": "03",
+          "title": "All 12 Trades Under One Roof",
+          "description": "One call to 074 113 4881 coordinates AC care, waterproofing, plumbing, electrical, solar backup, tank cleaning, painting, masonry, pest control, and CCTV."
+        },
+        {
+          "number": "04",
+          "title": "Upfront LKR Quotes & Pay After Sign-Off",
+          "description": "Receive a written Sri Lankan Rupee estimate on WhatsApp before work starts, and pay only after testing the result via Cash, Bank Transfer, or LANKAQR."
+        },
+        {
+          "number": "05",
+          "title": "Before & After WhatsApp Photo Proof",
+          "description": "See dirty vs. sanitized AC coils, cleaned overhead tank interiors, and moisture-meter readings directly on your phone—ideal for busy professionals and expat owners."
+        },
+        {
+          "number": "06",
+          "title": "Written 90-Day to 5-Year Warranties",
+          "description": "Every repair includes a 90-day workmanship guarantee, genuine OEM spare parts carry 6-month coverage, and roof waterproofing projects carry up to 5 years."
+        }
+      ]
+    },
+    "engineeringStandardsFleet": {
+      "eyebrow": "Operational Discipline",
+      "heading": "In-House Engineering Standards & Mobile Dispatch Fleet",
+      "description": "Quality maintenance starts before a tool touches your wall. Our operations hub at No. 42, Galle Road, Colombo 03 equips every service van with calibrated instruments, protective site gear, and SLS-grade materials.",
+      "standards": [
+        {
+          "title": "Diagnostic Precision",
+          "detail": "Digital manifold gauges, nitrogen leak-test rigs, clamp multimeters, thermal/moisture meters, and laser levels—eliminating guesswork."
+        },
+        {
+          "title": "Home & Floor Protection",
+          "detail": "Technicians wear shoe covers, lay canvas drop cloths, and use sealed waterproof AC jet-wash bags to protect teak floors, curtains, and walls."
+        },
+        {
+          "title": "Climate-Engineered Materials",
+          "detail": "UV-stable elastomeric membranes, marine-grade stainless fasteners for coastal Galle/Mount Lavinia air, and CEB/IET-rated switchgear."
+        },
+        {
+          "title": "Stocked Service Vans",
+          "detail": "Vans carry genuine capacitors, thermostats, float switches, angle valves, breakers, and food-safe tank sanitizers for faster first-visit fixes."
+        }
+      ],
+      "regionalHubs": [
+        {
+          "region": "Colombo 01–15",
+          "detail": "Same-day 60–90 minute emergency & scheduled dispatch from our Colombo 03 Galle Road headquarters."
+        },
+        {
+          "region": "Greater Western Province",
+          "detail": "Daily coverage across Nawala, Rajagiriya, Nugegoda, Battaramulla, Dehiwala, Mount Lavinia, and Moratuwa."
+        },
+        {
+          "region": "Kandy & Central Highlands",
+          "detail": "Dedicated highland service team specializing in solar hot water geysers, dampness control, and villa AMCs."
+        },
+        {
+          "region": "Galle & Southern Coast",
+          "detail": "Coastal-specialist support for salt-air AC protection, WeatherShield painting, waterproofing, and boutique villa upkeep."
+        }
+      ]
+    },
+    "cta": {
+      "heading": "Experience the Difference of an Accountable Maintenance Partner",
+      "description": "Explore our 12 specialized trades or speak directly with our Colombo dispatch desk on 074 113 4881.",
+      "primaryCta": {
+        "label": "Explore All 12 Services",
+        "href": "services.html"
+      },
+      "secondaryCta": {
+        "label": "Contact Our Team",
+        "href": "contact.html"
+      }
+    }
+  },
+  "contactPage": {
+    "pageBanner": {
+      "breadcrumb": [
+        { "label": "Home", "href": "index.html" },
+        { "label": "Contact", "href": null }
+      ],
+      "eyebrow": "Fast Dispatch · 15-Minute WhatsApp Quotes",
+      "title": "Contact & Book a Technician",
+      "subtitle": "Call 074 113 4881, message us on WhatsApp, or submit your job details below for a fast, obligation-free LKR quote."
+    },
+    "directContactCards": [
+      {
+        "key": "phone",
+        "title": "Call Dispatch Hotline",
+        "value": "074 113 4881",
+        "href": "tel:+94741134881",
+        "description": "Speak directly with our Colombo coordinator for urgent breakdowns or same-day booking.",
+        "actionLabel": "Call 074 113 4881"
+      },
+      {
+        "key": "whatsapp",
+        "title": "WhatsApp Instant Quote",
+        "value": "+94 74 113 4881",
+        "href": "https://wa.me/94741134881",
+        "description": "Send a quick photo or voice note of your AC, leak, or electrical issue for an LKR estimate in 15 minutes.",
+        "actionLabel": "Message on WhatsApp"
+      },
+      {
+        "key": "email",
+        "title": "Email & AMC Proposals",
+        "value": "info@businessbay.lk",
+        "href": "mailto:info@businessbay.lk",
+        "description": "Ideal for commercial facility contracts, apartment snag lists, and formal written LKR quotations.",
+        "actionLabel": "Email info@businessbay.lk"
+      },
+      {
+        "key": "office",
+        "title": "Colombo Head Office & Hours",
+        "value": "No. 42, Galle Road, Colombo 03",
+        "href": "#coverage",
+        "description": "Operating Hours: Mon–Sun, 7:00 AM – 9:00 PM · 24/7 Emergency Callout Dispatch available.",
+        "actionLabel": "View Coverage Zones"
+      }
+    ],
+    "quoteForm": {
+      "eyebrow": "Direct Booking & WhatsApp Quote",
+      "heading": "Request a Quote or Schedule a Visit",
+      "subtitle": "Fill in your property details below. Submit directly to info@businessbay.lk or launch a pre-filled WhatsApp message to our dispatch team.",
+      "fields": {
+        "fullName": {
+          "label": "Full Name",
+          "placeholder": "e.g., Kasun Perera",
+          "required": true
+        },
+        "phone": {
+          "label": "Sri Lankan Mobile / WhatsApp Number",
+          "placeholder": "e.g., 077 123 4567 or 074 113 4881",
+          "required": true
+        },
+        "email": {
+          "label": "Email Address (Optional)",
+          "placeholder": "e.g., name@example.lk",
+          "required": false
+        },
+        "service": {
+          "label": "Service or AMC Plan Required",
+          "placeholder": "Select a maintenance service...",
+          "required": true,
+          "options": [
+            { "value": "split-inverter-ac", "label": "Split & Inverter AC Service (From LKR 3,500)" },
+            { "value": "handyman-carpentry", "label": "Handyman & Carpentry (From LKR 3,000)" },
+            { "value": "plumbing-pump-repair", "label": "Plumbing & Pump Repair (From LKR 3,500)" },
+            { "value": "roof-wall-waterproofing", "label": "Roof & Wall Waterproofing (From LKR 450/sq.ft)" },
+            { "value": "electrical-solar-backup", "label": "Electrical & Solar Backup (From LKR 3,500)" },
+            { "value": "interior-exterior-painting", "label": "Interior & Exterior Painting (From LKR 110/sq.ft)" },
+            { "value": "masonry-tile-repairs", "label": "Masonry & Tile Repairs (From LKR 5,500)" },
+            { "value": "hot-water-geyser-repair", "label": "Hot Water & Geyser Repair (From LKR 3,500)" },
+            { "value": "overhead-water-tank-cleaning", "label": "Overhead Water Tank Cleaning (From LKR 4,500)" },
+            { "value": "pest-control-termite-care", "label": "Pest Control & Termite Care (From LKR 6,500)" },
+            { "value": "solar-inverter-backup", "label": "Solar & Inverter Backup (From LKR 4,500)" },
+            { "value": "cctv-smart-cabling", "label": "CCTV & Smart Cabling (From LKR 4,000)" },
+            { "value": "amc-apartment", "label": "AMC — Apartment Care (LKR 36,000/yr)" },
+            { "value": "amc-villa", "label": "AMC — Family Home & Villa (LKR 68,000/yr)" },
+            { "value": "amc-commercial", "label": "AMC — Commercial & Office (From LKR 120,000/yr)" }
+          ]
+        },
+        "location": {
+          "label": "Property Location",
+          "placeholder": "Select your city or zone...",
+          "required": true,
+          "options": [
+            { "value": "colombo-01-15", "label": "Colombo 01–15" },
+            { "value": "nawala-rajagiriya", "label": "Nawala / Rajagiriya / Battaramulla" },
+            { "value": "nugegoda-maharagama", "label": "Nugegoda / Kohuwala / Maharagama" },
+            { "value": "dehiwala-mt-lavinia", "label": "Dehiwala / Mount Lavinia / Ratmalana" },
+            { "value": "western-province-other", "label": "Other Western Province (Negombo / Gampaha / Panadura)" },
+            { "value": "kandy", "label": "Kandy & Surrounds" },
+            { "value": "galle", "label": "Galle & Southern Coast" }
+          ]
+        },
+        "urgency": {
+          "label": "Preferred Timing",
+          "required": false,
+          "options": [
+            { "value": "emergency-today", "label": "Emergency / Same-Day Dispatch" },
+            { "value": "within-48h", "label": "Within 24–48 Hours" },
+            { "value": "this-week", "label": "Flexible This Week / AMC Survey" }
+          ]
+        },
+        "message": {
+          "label": "Describe Your Issue or Number of Units",
+          "placeholder": "e.g., 2 inverter ACs need jet wash in Colombo 05, or bathroom ceiling showing monsoon dampness...",
+          "required": true
+        }
+      },
+      "submitButton": "Submit Booking Request",
+      "whatsappButton": "Send Directly via WhatsApp",
+      "successMessage": "Thank you! Your booking request has been logged for our Colombo dispatch team (info@businessbay.lk). Expect confirmation within 15 minutes, or call 074 113 4881 for immediate emergencies.",
+      "errorMessage": "Please check the highlighted fields and enter a valid Sri Lankan phone number."
+    },
+    "coverageAreas": {
+      "eyebrow": "Where Our Fleet Operates",
+      "heading": "Sri Lanka Service Coverage Zones",
+      "description": "Dispatched from No. 42, Galle Road, Colombo 03 with rapid-response units across Greater Colombo and dedicated teams in Kandy and Galle.",
+      "zones": [
+        {
+          "name": "Colombo 01–15",
+          "responseSla": "60 – 90 Min Rapid Dispatch",
+          "areas": "Fort, Kollupitiya (Colombo 03), Bambalapitiya, Havelock Town, Cinnamon Gardens (Colombo 07), Borella, Wellawatte, and Kirulapone."
+        },
+        {
+          "name": "Western Province Suburbs",
+          "responseSla": "Same-Day Scheduled Slots",
+          "areas": "Nawala, Rajagiriya, Battaramulla, Nugegoda, Dehiwala, Mount Lavinia, Thalawathugoda, Pelawatte, and Panadura."
+        },
+        {
+          "name": "Kandy & Central Province",
+          "responseSla": "Scheduled Regional Team",
+          "areas": "Kandy City, Peradeniya, Katugastota, Kundasale, and Digana—focused on geysers, damp control, AC, and villa AMCs."
+        },
+        {
+          "name": "Galle & Southern Coast",
+          "responseSla": "Scheduled Coastal Team",
+          "areas": "Galle Fort, Unawatuna, Hikkaduwa, Weligama, and Ahangama—salt-air AC care, WeatherShield painting, and waterproofing."
+        }
+      ]
+    },
+    "faqs": {
+      "eyebrow": "Common Questions",
+      "heading": "Frequently Asked Questions",
+      "items": [
+        {
+          "question": "Which parts of Sri Lanka do your technicians cover?",
+          "answer": "From our dispatch hub at No. 42, Galle Road, Colombo 03, we provide same-day service across Colombo 01–15, Nawala, Rajagiriya, Nugegoda, Dehiwala, and Mount Lavinia, along with dedicated teams covering Greater Western Province, Kandy, and Galle."
+        },
+        {
+          "question": "What are your standard AC service and jet-wash charges in LKR?",
+          "answer": "Standard 14-point split or inverter AC servicing starts from LKR 3,500 per unit, while a deep waterproof-bag jet wash starts from LKR 4,500 per unit. Multi-unit homes and offices receive discounted per-unit rates."
+        },
+        {
+          "question": "Do I have to pay an inspection fee to get an estimate?",
+          "answer": "Phone and WhatsApp estimates are 100% free. For on-site diagnostic tracing—such as concealed plumbing leaks, tripping RCCB electrical faults, or roof dampness—the inspection fee starts at LKR 2,500 and is waived in full when you proceed with the repair."
+        },
+        {
+          "question": "How often should air conditioners be serviced in Sri Lanka?",
+          "answer": "Due to year-round tropical heat, monsoon humidity, and coastal salt air, we recommend servicing residential ACs every 3–4 months and coastal or commercial units every 2–3 months to prevent drain clogs and keep CEB/LECO electricity bills down."
+        },
+        {
+          "question": "What payment methods and warranties do you provide?",
+          "answer": "You pay only after inspecting and testing the completed work—via Cash, Online Bank Transfer, or LANKAQR. Repairs carry a written 90-day workmanship warranty, OEM spare parts carry a 6-month warranty, and roof waterproofing carries up to 5 years."
+        },
+        {
+          "question": "How quickly can I get an emergency technician in Colombo?",
+          "answer": "Call 074 113 4881 or message us on WhatsApp at https://wa.me/94741134881. We confirm quotes within 15 minutes and offer 60–90 minute emergency dispatch across Colombo 01–15 and immediate suburbs."
+        }
+      ]
+    }
+  }
+}

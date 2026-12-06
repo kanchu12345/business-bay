@@ -3,5 +3,6 @@
 
 User-agent: *
 Allow: /
+Disallow: /content/
 
 Sitemap: https://businessbay.lk/sitemap.xml
