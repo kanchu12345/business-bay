@@ -1,5 +1,5 @@
 /* ==========================================================================
-   BUSINESS BAY SRI LANKA — Interactive Website Scripts
+   BUSINESS BAY SRI LANKA | Interactive Website Scripts
    ========================================================================== */
 
 const SERVICE_DATA = {
@@ -17,14 +17,14 @@ const SERVICE_DATA = {
       'High-pressure drain line flushing to prevent wall dampness',
       'Outdoor condenser fin wash and anti-corrosion check',
       'Ampere draw, airflow temperature, and refrigerant pressure verification',
-      'Before-and-after WhatsApp photo report — call 074 113 4881'
+      'Before-and-after WhatsApp photo report (call 074 113 4881)'
     ],
     idealFor: 'Apartments, family homes, and offices in Colombo 01–15, Dehiwala, Mount Lavinia, Kandy, and Galle.',
     ctaText: 'Book AC Service on WhatsApp'
   },
   'handyman-carpentry': {
     title: 'Handyman & Carpentry',
-    subtitle: 'Precision door and cupboard hinge alignment, timber repairs, TV wall mounting, curtain tracks, and full move-in property snagging.',
+    subtitle: 'Precision door and cupboard hinge alignment, timber repairs, TV wall mounting, curtain tracks, and full move-in property repairs.',
     badge: 'Multi-Skilled',
     pricing: 'LKR 3,000 – LKR 12,000 per job',
     response: 'Same-day or next-day scheduled slot',
@@ -36,7 +36,7 @@ const SERVICE_DATA = {
       'Heavy TV bracket, mirror, shelving, and artwork mounting',
       'Curtain rod, blind, and mosquito mesh frame installation',
       'Anti-fungal bathroom & pantry silicone re-sealing',
-      'Full apartment or villa handover snagging lists — call 074 113 4881'
+      'Full apartment or villa handover repair checklists (call 074 113 4881)'
     ],
     idealFor: 'Homeowners, landlords, and commercial offices needing reliable multi-task finishing.',
     ctaText: 'Request Handyman Quote'
@@ -55,7 +55,7 @@ const SERVICE_DATA = {
       'Moisture-meter and pressure-test leak tracing',
       'Concealed cistern, flush valve, and angle valve replacement',
       'Kitchen, bathroom, and balcony drain descaling & jetting',
-      'NWSDB supply line non-return valve installation — call 074 113 4881'
+      'NWSDB supply line non-return valve installation (call 074 113 4881)'
     ],
     idealFor: 'Multi-storey homes, Colombo apartments, and boutique guesthouses.',
     ctaText: 'Book Plumber Now'
@@ -74,7 +74,7 @@ const SERVICE_DATA = {
       'Crack routing, pressure-washing, and primer bonding',
       'Multi-coat UV-resistant elastomeric or torch-on membrane application',
       'Bathroom tile-joint epoxy grouting without hacking',
-      '48-hour ponding test verification before handover — call 074 113 4881'
+      '48-hour ponding test verification before handover (call 074 113 4881)'
     ],
     idealFor: 'Flat concrete roofs, balconies, parapet walls, and wet areas across Sri Lanka.',
     ctaText: 'Schedule Moisture Inspection'
@@ -93,7 +93,7 @@ const SERVICE_DATA = {
       'Single-phase and three-phase DB board neat rewiring & labeling',
       'Type-2 lightning & surge protection device (SPD) installation',
       'Changeover switch setup for inverters and backup generators',
-      'Ceiling fan, chandelier, water heater isolator, and LED upgrades — call 074 113 4881'
+      'Ceiling fan, chandelier, water heater isolator, and LED upgrades (call 074 113 4881)'
     ],
     idealFor: 'Homes, retail shops, and offices experiencing tripping breakers or voltage spikes.',
     ctaText: 'Book Licensed Electrician'
@@ -112,7 +112,7 @@ const SERVICE_DATA = {
       'Fungicidal wash, skim-coat putty, and damp-seal primer',
       'Two-coat washable interior emulsion or WeatherShield exterior finish',
       'Timber varnish, grille enamel, and gate touch-ups',
-      'Thorough post-paint cleanup and walkthrough — call 074 113 4881'
+      'Thorough post-paint cleanup and walkthrough (call 074 113 4881)'
     ],
     idealFor: 'Move-in apartment refreshes, Kandy hillside villas, and coastal homes in Galle & Mount Lavinia.',
     ctaText: 'Get Painting Estimate'
@@ -125,13 +125,13 @@ const SERVICE_DATA = {
     response: '1 – 3 days scheduled',
     warranty: '90-day structural & adhesion warranty',
     description:
-      'From popped porcelain tiles caused by thermal expansion to spalling boundary wall plaster, our masons match finishes seamlessly and use polymer-modified adhesives.',
+      'From popped porcelain tiles caused by thermal expansion to spalling boundary wall plaster, our masons match finishes cleanly and use polymer-modified adhesives.',
     highlights: [
       'Lifting and resetting hollow, tented, or cracked floor/wall tiles',
       'Stain-proof epoxy regrouting for bathrooms and kitchens',
       'External plaster patching, lintel repair, and spalling concrete care',
       'Driveway interlocking block re-leveling and drain kerb repairs',
-      'Debris bagging and clean site removal — call 074 113 4881'
+      'Debris bagging and clean site removal (call 074 113 4881)'
     ],
     idealFor: 'Residential villas, apartment bathrooms, and commercial lobbies.',
     ctaText: 'Book Masonry Team'
@@ -150,7 +150,7 @@ const SERVICE_DATA = {
       'Sacrificial magnesium anode check and tank descaling',
       'Safety relief (PRV) and non-return valve inspection',
       '20A DP isolator switch and heat-resistant wiring check',
-      'Solar thermal collector air-lock bleeding and sensor check — call 074 113 4881'
+      'Solar thermal collector air-lock bleeding and sensor check (call 074 113 4881)'
     ],
     idealFor: 'Homes, apartments, and hillside residences in Kandy and Colombo.',
     ctaText: 'Fix My Water Heater'
@@ -169,7 +169,7 @@ const SERVICE_DATA = {
       'High-pressure rotary wall and floor scrubbing',
       'SLS food-grade antibacterial mist disinfection',
       'Clean water rinse, float-valve check, and lid sealing',
-      'Before-and-after tank interior photos on WhatsApp — call 074 113 4881'
+      'Before-and-after tank interior photos on WhatsApp (call 074 113 4881)'
     ],
     idealFor: 'Family houses, apartment complexes, schools, and restaurants.',
     ctaText: 'Book Tank Sanitization'
@@ -188,14 +188,14 @@ const SERVICE_DATA = {
       'Perimeter residual spray and monsoon mosquito breeding-spot control',
       'Subterranean termite drilling & soil-barrier injection',
       'Tamper-proof rodent bait stations for gardens and stores',
-      'Follow-up inspection schedule — call 074 113 4881'
+      'Follow-up inspection schedule (call 074 113 4881)'
     ],
     idealFor: 'Homes, villas, food businesses, and timber-roofed properties.',
     ctaText: 'Book Pest Inspection'
   },
   'solar-inverter-backup': {
     title: 'Solar & Inverter Backup',
-    subtitle: 'Hybrid solar inverter diagnostics, lithium/tubular battery health checks, panel washing, and seamless power-cut backup tuning.',
+    subtitle: 'Hybrid solar inverter diagnostics, lithium/tubular battery health checks, panel washing, and reliable power-cut backup tuning.',
     badge: 'Yield Optimization',
     pricing: 'LKR 4,500 – LKR 16,500 per visit',
     response: 'Same-day diagnostic visit',
@@ -207,7 +207,7 @@ const SERVICE_DATA = {
       'DC isolator, MC4 connector, and surge arrester thermal check',
       'Hybrid inverter firmware, MPPT string, and changeover testing',
       'Battery bank voltage balancing and terminal anti-corrosion care',
-      'Generation yield report before and after cleaning — call 074 113 4881'
+      'Generation yield report before and after cleaning (call 074 113 4881)'
     ],
     idealFor: 'Grid-tied and hybrid solar homes and offices across Sri Lanka.',
     ctaText: 'Book Solar Service'
@@ -226,7 +226,7 @@ const SERVICE_DATA = {
       'NVR hard-drive health check and mobile app remote viewing setup',
       'Concealed Cat6 LAN cabling, wall jacks, and patch-panel neatening',
       'Whole-home Wi-Fi mesh placement for thick concrete walls',
-      'Outdoor junction box waterproofing against monsoon rain — call 074 113 4881'
+      'Outdoor junction box waterproofing against monsoon rain (call 074 113 4881)'
     ],
     idealFor: 'Homes, gated residences, retail stores, and multi-floor offices.',
     ctaText: 'Book CCTV & Cabling'
@@ -244,7 +244,7 @@ const SERVICE_DATA = {
       'Scheduled quarterly AC servicing & MEP preventive inspections',
       'Annual overhead water tank sanitization included',
       '24/7 priority emergency callouts with zero labor callout fees',
-      'Dedicated Business Bay coordinator & WhatsApp photo reports — call 074 113 4881'
+      'Dedicated Business Bay coordinator & WhatsApp photo reports (call 074 113 4881)'
     ],
     idealFor: 'Homeowners, overseas landlords, apartments, and commercial offices.',
     ctaText: 'Request Custom AMC Plan'
@@ -262,7 +262,7 @@ const SERVICE_DATA = {
       'Sealed waterproof catch-bag high-pressure indoor & outdoor wash',
       'Non-corrosive coil treatment for coastal salt-air buildup & mold',
       'Blower wheel, fin straightening & condensate drain line unblocking',
-      'Before-and-after WhatsApp photo proof — call 074 113 4881'
+      'Before-and-after WhatsApp photo proof (call 074 113 4881)'
     ],
     idealFor: 'Homes and offices with weak AC airflow or musty odors.',
     ctaText: 'Book Jet Wash'
@@ -294,7 +294,7 @@ const BLOG_ARTICLES = {
     body: `
       <p>In Sri Lanka's year-round tropical heat, coastal salt air, and heavy monsoon humidity, residential and commercial AC systems work significantly harder than units in temperate climates.</p>
       <h4>Recommended 3–4 Month Service Cycle</h4>
-      <p>For apartments across Colombo 01–15, homes in Nawala, Rajagiriya, and Nugegoda, as well as properties in Kandy and Galle, Business Bay engineers recommend a full preventive check every 3 to 4 months—especially ahead of the inter-monsoon heat and after heavy rains.</p>
+      <p>For apartments across Colombo 01–15, homes in Nawala, Rajagiriya, and Nugegoda, as well as properties in Kandy and Galle, Business Bay engineers recommend a full check every 3 to 4 months, especially ahead of the inter-monsoon heat and after heavy rains.</p>
       <h4>What Happens If You Skip Servicing?</h4>
       <ul>
         <li><strong>Higher CEB & LECO Bills:</strong> Dust and biofilm-coated coils force fans and compressors to consume 15–25% more electricity.</li>
@@ -313,10 +313,10 @@ const BLOG_ARTICLES = {
       <h4>Standard LKR Service Tiers</h4>
       <ul>
         <li><strong>14-Point Routine Service (From LKR 3,500 / unit):</strong> Filter wash, indoor/outdoor coil brush-down, drain line flush, amp draw check, and thermostat calibration.</li>
-        <li><strong>Waterproof Bag Jet Wash (From LKR 4,500 / unit):</strong> Full high-pressure chemical-safe wash inside a waterproof collection jacket—ideal for musty odors, damp mold, or weak airflow.</li>
+        <li><strong>Waterproof Bag Jet Wash (From LKR 4,500 / unit):</strong> Full high-pressure chemical-safe wash inside a waterproof collection jacket, ideal for musty odors, damp mold, or weak airflow.</li>
         <li><strong>Refrigerant Top-Up &amp; Leak Check:</strong> Quoted upfront in LKR only after pressure-testing with calibrated R32 / R410A gauges.</li>
       </ul>
-      <p>Every visit includes a written LKR estimate before we start—and you pay only after testing the cooling.</p>
+      <p>Every visit includes a written LKR estimate before we start, and you pay only after testing the cooling.</p>
     `
   },
   'travel-checklist': {
@@ -326,7 +326,7 @@ const BLOG_ARTICLES = {
     body: `
       <p>Leaving your Colombo apartment or family home vacant during monsoon season or overseas travel? Ten minutes of preparation prevents costly leaks, tropical humidity mold, and unpleasant odors when you return.</p>
       <ul>
-        <li><strong>Set AC Thermostats to 25°C (Dry / Auto):</strong> Never leave sealed rooms unventilated in tropical humidity—excess moisture warps timber doors and encourages mildew.</li>
+        <li><strong>Set AC Thermostats to 25°C (Dry / Auto):</strong> Never leave sealed rooms unventilated in tropical humidity, as excess moisture warps timber doors and encourages mildew.</li>
         <li><strong>Flush & Shut Angle Valves:</strong> Close washing machine and dishwasher supply valves to eliminate burst-hose risk during pressure surges.</li>
         <li><strong>Clear Balcony & Roof Drains:</strong> Falling leaves and debris can clog terrace scuppers before heavy monsoon downpours.</li>
         <li><strong>Book a Pre-Travel Inspection:</strong> Annual Contract members can request a quick pre-departure check before flying out.</li>
@@ -338,11 +338,11 @@ const BLOG_ARTICLES = {
     title: 'Residential vs. Commercial Annual Maintenance Contracts: Which Fits Best?',
     readTime: '4 min read',
     body: `
-      <p>Whether you manage an executive suite in Colombo 03 or own a family home in Nawala or Dehiwala, planned maintenance consistently costs less than reactive emergency callouts.</p>
+      <p>For both Colombo 03 offices and family homes in Nawala or Dehiwala, planned maintenance costs less than emergency callouts.</p>
       <h4>Residential AMC</h4>
-      <p>Designed for homeowners, tenants, and landlords—covering quarterly AC servicing, plumbing & electrical callouts, and priority 60-minute emergency attendance.</p>
+      <p>Built for homeowners, tenants, and landlords, covering quarterly AC servicing, plumbing & electrical callouts, and priority 60-minute emergency attendance.</p>
       <h4>Commercial AMC</h4>
-      <p>Tailored for Colombo offices, clinics, hospitality venues, and retail spaces—featuring after-hours servicing windows, SLA-backed uptime guarantees, and consolidated monthly compliance reports.</p>
+      <p>Built for Colombo offices, clinics, hospitality venues, and retail spaces, featuring after-hours servicing windows, SLA-backed uptime guarantees, and consolidated monthly compliance reports.</p>
     `
   }
 };

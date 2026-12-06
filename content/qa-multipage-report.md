@@ -1,75 +1,72 @@
 # Multi-Page QA Audit Report — Business Bay Sri Lanka
 
-- **Browser**: `C:\Program Files\Google\Chrome\Application\chrome.exe` (Headless Chromium via Python `playwright.sync_api`)
+- **Audit Phase**: Phase 6 — Final Copy & Responsive QA Audit
+- **Browser**: Google Chrome (`channel="chrome"`, Headless Chromium via Python `playwright.sync_api`)
 - **Server**: Ephemeral local Python `ThreadingHTTPServer` (`http://127.0.0.1:<port>`, shut down cleanly upon completion)
-- **Audit Timestamp**: `2026-12-06T17:22:04.847973+00:00`
+- **Audit Timestamp**: `2026-12-06T18:29:08.916269+00:00`
 - **Viewports Audited**: `360x800` (mobile), `412x915` (Android), `1440x900` (desktop)
 - **Pages Audited**:
   1. `index.html`
   2. `services.html`
   3. `about.html`
-  4. `contact.html`
-- **Overall Result**: **PASS** (12 / 12 page × viewport combinations passed all checks)
+  4. `contact.html` (`contact.html?service=plumbing-pump-repair`)
+- **Overall Result**: **PASS** (`12 / 12` page × viewport combinations passed all layout, media, error, and interactive checks; `0` em-dashes; `node --check js/main.js` passed; `css/styles.css` unmodified)
 
 ---
 
-## 1. Per-Page × Viewport PASS/FAIL Matrix
+## 1. Static Code, Copy & Design-Preservation Checks
 
-| Page | Viewport | Horizontal Overflow (Initial / 25% / 50% / 75% / 100%) | Images Loaded (`sl-branded/` Refs) | Console / Page / Network Errors | Dubai / UAE / AED / Toolhub Refs | Interactive Tests | Result |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| `index.html` | `360x800` | `0px` (`360/360`) / `0/0/0/0px` | `13/13` loaded (`9` `sl-branded/`, `0` broken) | `0` | `0` | PASS (`mobile_menu`, `quote_modal_and_form`) | **PASS** |
-| `index.html` | `412x915` | `0px` (`412/412`) / `0/0/0/0px` | `13/13` loaded (`9` `sl-branded/`, `0` broken) | `0` | `0` | PASS (`mobile_menu`, `quote_modal_and_form`) | **PASS** |
-| `index.html` | `1440x900` | `0px` (`1440/1440`) / `0/0/0/0px` | `13/13` loaded (`9` `sl-branded/`, `0` broken) | `0` | `0` | PASS (`quote_modal_and_form`) | **PASS** |
-| `services.html` | `360x800` | `0px` (`360/360`) / `0/0/0/0px` | `26/26` loaded (`16` `sl-branded/`, `0` broken) | `0` | `0` | PASS (`mobile_menu`, `service_filters`, `service_modal`, `flip_cards`) | **PASS** |
-| `services.html` | `412x915` | `0px` (`412/412`) / `0/0/0/0px` | `26/26` loaded (`16` `sl-branded/`, `0` broken) | `0` | `0` | PASS (`mobile_menu`, `service_filters`, `service_modal`, `flip_cards`) | **PASS** |
-| `services.html` | `1440x900` | `0px` (`1440/1440`) / `0/0/0/0px` | `26/26` loaded (`16` `sl-branded/`, `0` broken) | `0` | `0` | PASS (`service_filters`, `service_modal`, `flip_cards`) | **PASS** |
-| `about.html` | `360x800` | `0px` (`360/360`) / `0/0/0/0px` | `5/5` loaded (`1` `sl-branded/`, `0` broken) | `0` | `0` | PASS (`mobile_menu`, `review_filters`) | **PASS** |
-| `about.html` | `412x915` | `0px` (`412/412`) / `0/0/0/0px` | `5/5` loaded (`1` `sl-branded/`, `0` broken) | `0` | `0` | PASS (`mobile_menu`, `review_filters`) | **PASS** |
-| `about.html` | `1440x900` | `0px` (`1440/1440`) / `0/0/0/0px` | `5/5` loaded (`1` `sl-branded/`, `0` broken) | `0` | `0` | PASS (`review_filters`) | **PASS** |
-| `contact.html?service=plumbing-pump-repair` | `360x800` | `0px` (`360/360`) / `0/0/0/0px` | `4/4` loaded (`0` `sl-branded/`, `0` broken) | `0` | `0` | PASS (`mobile_menu`, `whatsapp_form`, `faq_accordion`) | **PASS** |
-| `contact.html?service=plumbing-pump-repair` | `412x915` | `0px` (`412/412`) / `0/0/0/0px` | `4/4` loaded (`0` `sl-branded/`, `0` broken) | `0` | `0` | PASS (`mobile_menu`, `whatsapp_form`, `faq_accordion`) | **PASS** |
-| `contact.html?service=plumbing-pump-repair` | `1440x900` | `0px` (`1440/1440`) / `0/0/0/0px` | `4/4` loaded (`0` `sl-branded/`, `0` broken) | `0` | `0` | PASS (`whatsapp_form`, `faq_accordion`) | **PASS** |
+| Check | Target | Result | Observed Details |
+| --- | --- | --- | --- |
+| **Em-dash scan** (`—`, `&mdash;`, `&#8212;`, `&#x2014;`) | `index.html`, `services.html`, `about.html`, `contact.html`, `js/main.js` | **PASS** (`0` matches) | `0` across all 5 files (`0 + 0 + 0 + 0 + 0`) |
+| **Placeholders & mojibake** (`TODO`, `FIXME`, `TBD`, `LOREM`, `IPSUM`, encoding artifacts) | `index.html`, `services.html`, `about.html`, `contact.html`, `js/main.js` | **PASS** (`0` matches) | `0` placeholders, `0` mojibake across all 5 files |
+| **JavaScript syntax check** (`node --check js/main.js`) | `js/main.js` | **PASS** (exit code `0`) | Valid syntax, no parse errors |
+| **No-design-change check** (`git diff css/styles.css`) | `css/styles.css` | **PASS** (empty diff) | `css/styles.css` untouched |
+| **JSON-LD structured data** (`script[type="application/ld+json"]`) | All 4 HTML pages | **PASS** (`5 / 5` valid) | `index.html` (`2`), `services.html` (`1`), `about.html` (`1`), `contact.html` (`1`) parsed as valid JSON |
 
 ---
 
-## 2. Layout, Media, Animation & Localization Details
+## 2. Per-Page × Viewport PASS/FAIL Matrix (`12 / 12` PASS)
 
-- **Horizontal Overflow (`scrollWidth <= innerWidth`)**:
-  - Verified `0px` horizontal overflow on initial load and across scrolled states (`25%`, `50%`, `75%`, `100%`) on every page and viewport (`360/360`, `412/412`, `1440/1440`).
-- **Image Loading (`complete && naturalWidth > 0`, `0` broken)**:
-  - All `12` `assets/images/sl-branded/*.jpg` files (`excellence.jpg`, `hero.jpg`, `svc-ac.jpg`, `svc-carpentry.jpg`, `svc-electrical.jpg`, `svc-handyman.jpg`, `svc-masonry.jpg`, `svc-plumbing.jpg`, `svc-repairs.jpg`, `svc-water-heaters.jpg`, `svc-water-tanks.jpg`, `who-we-are.jpg`) are referenced across the pages and loaded cleanly with `0` broken images across all 12 runs (`144` total `<img>` checks across the 12 runs: `13×3 + 26×3 + 5×3 + 4×3 = 144/144` loaded).
-- **Scroll-Reveal (`[data-animate].is-visible`)**:
-  - `index.html`: `18 / 18` visible across all 3 viewports.
-  - `services.html`: `29 / 29` visible across all 3 viewports.
-  - `about.html`: `31 / 31` visible across all 3 viewports.
-  - `contact.html`: `5 / 5` visible across all 3 viewports.
-- **Console / Runtime / Network Errors**:
-  - `0` `console.error`, `0` uncaught `pageerror` exceptions, and `0` failed requests across all 12 runs.
-- **Localization Check (Zero Dubai / UAE / AED / Toolhub)**:
-  - `0` matches for `Dubai`, `UAE`, `AED`, or `Toolhub` in rendered visible body text (`document.body.innerText`) across all 4 pages × 3 viewports.
-- **Footer Credit Badge (`.infinite-credit-badge`)**:
-  - Verified across all 4 pages × 3 viewports (`12 / 12`): `href="https://infiniteweb.dev/"`, `rel="noopener"` (no `nofollow`), text `"Design by Infinite Web Design ↗"`, `290.55px × 44px` (`scrollWidth === clientWidth === 289px`), fitting cleanly inside the viewport (`left: 16px, right: 306.55px` at `360px`/`412px`; `left: 999.45px, right: 1290px` at `1440px`) without wrapping or clipping.
-- **JSON-LD Structured Data (`script[type="application/ld+json"]`)**:
-  - All 5 JSON-LD blocks across the 4 pages (`index.html`: 2 blocks; `services.html`: 1 block; `about.html`: 1 block; `contact.html`: 1 block) parsed cleanly as valid JSON, and every page references `Infinite Web Design` (`https://infiniteweb.dev/`).
+| Page | Viewport | Horizontal Overflow (Initial / 25% / 50% / 75% / 100%) | Images Loaded (`sl-branded/` Refs) | Scroll-Reveal (`[data-animate].is-visible`) | Console / Page / Network Errors | Visible Old-Locale / Em-Dash | Interactive Tests | Result |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| `index.html` | `360x800` | `0px` (`360/360`) / `0/0/0/0px` | `13/13` loaded (`9` `sl-branded/`, `0` broken) | `18/18` | `0` | `0` / `0` | PASS (`mobile_menu`, `quote_modal_and_form`) | **PASS** |
+| `index.html` | `412x915` | `0px` (`412/412`) / `0/0/0/0px` | `13/13` loaded (`9` `sl-branded/`, `0` broken) | `18/18` | `0` | `0` / `0` | PASS (`mobile_menu`, `quote_modal_and_form`) | **PASS** |
+| `index.html` | `1440x900` | `0px` (`1440/1440`) / `0/0/0/0px` | `13/13` loaded (`9` `sl-branded/`, `0` broken) | `18/18` | `0` | `0` / `0` | PASS (`quote_modal_and_form`) | **PASS** |
+| `services.html` | `360x800` | `0px` (`360/360`) / `0/0/0/0px` | `26/26` loaded (`16` `sl-branded/`, `0` broken) | `29/29` | `0` | `0` / `0` | PASS (`mobile_menu`, `service_filters`, `service_modal`, `flip_cards`) | **PASS** |
+| `services.html` | `412x915` | `0px` (`412/412`) / `0/0/0/0px` | `26/26` loaded (`16` `sl-branded/`, `0` broken) | `29/29` | `0` | `0` / `0` | PASS (`mobile_menu`, `service_filters`, `service_modal`, `flip_cards`) | **PASS** |
+| `services.html` | `1440x900` | `0px` (`1440/1440`) / `0/0/0/0px` | `26/26` loaded (`16` `sl-branded/`, `0` broken) | `29/29` | `0` | `0` / `0` | PASS (`service_filters`, `service_modal`, `flip_cards`) | **PASS** |
+| `about.html` | `360x800` | `0px` (`360/360`) / `0/0/0/0px` | `5/5` loaded (`0` broken) | `31/31` | `0` | `0` / `0` | PASS (`mobile_menu`, `review_filters`) | **PASS** |
+| `about.html` | `412x915` | `0px` (`412/412`) / `0/0/0/0px` | `5/5` loaded (`0` broken) | `31/31` | `0` | `0` / `0` | PASS (`mobile_menu`, `review_filters`) | **PASS** |
+| `about.html` | `1440x900` | `0px` (`1440/1440`) / `0/0/0/0px` | `5/5` loaded (`0` broken) | `31/31` | `0` | `0` / `0` | PASS (`review_filters`) | **PASS** |
+| `contact.html?service=plumbing-pump-repair` | `360x800` | `0px` (`360/360`) / `0/0/0/0px` | `4/4` loaded (`0` broken) | `5/5` | `0` | `0` / `0` | PASS (`mobile_menu`, `whatsapp_form`, `faq_accordion`) | **PASS** |
+| `contact.html?service=plumbing-pump-repair` | `412x915` | `0px` (`412/412`) / `0/0/0/0px` | `4/4` loaded (`0` broken) | `5/5` | `0` | `0` / `0` | PASS (`mobile_menu`, `whatsapp_form`, `faq_accordion`) | **PASS** |
+| `contact.html?service=plumbing-pump-repair` | `1440x900` | `0px` (`1440/1440`) / `0/0/0/0px` | `4/4` loaded (`0` broken) | `5/5` | `0` | `0` / `0` | PASS (`whatsapp_form`, `faq_accordion`) | **PASS** |
 
 ---
 
-## 3. Interactive Feature Verification (Tested at `360x800`, `412x915`, `1440x900`)
+## 3. Verification Totals & Interactive Control Summary
 
-- **Mobile Navigation Drawer (`#mobileMenuToggle` -> `#mobileDrawer` -> `#mobileDrawerClose`)**: **PASS** across all 4 pages on both mobile viewports (`360x800`, `412x915`).
-- **`index.html` Quote Modal & Form (`[data-open-quote]` -> `#quoteModal` -> `#quoteForm`)**: **PASS** on all 3 viewports. Modal opens, form submits to `https://wa.me/94741134881?...`, and modal closes cleanly.
-- **`services.html` Category Filters (`.service-filter-pill`)**: **PASS** on all 3 viewports. `cooling-power` filters `.service-detail-card` from `12` to `4`, and `all` restores `12`.
-- **`services.html` Service Detail Modal (`[data-service-key="split-inverter-ac"]` -> `#serviceModal`)**: **PASS** on all 3 viewports. Opens with `LKR` pricing and `074 113 4881`.
-- **`services.html` Flip Cards (`.flip-card`)**: **PASS** on all 3 viewports. Toggles `.is-flipped` and `aria-expanded` (`"false"` ↔ `"true"`).
-- **`about.html` Review Filters (`.filter-pill` -> `#reviewsGrid`)**: **PASS** on all 3 viewports. `data-filter="ac"` filters `#reviewsGrid` from `6` to `2`, and `all` restores `6`.
-- **`contact.html?service=plumbing-pump-repair` WhatsApp Form (`#contactWhatsAppForm`)**: **PASS** on all 3 viewports. `#contactService` pre-selects `plumbing-pump-repair` and form submits to `https://wa.me/94741134881?...`.
-- **`contact.html` FAQ Accordion (`.faq-question`)**: **PASS** on all 3 viewports. Toggles `aria-expanded` (`"false"` ↔ `"true"`).
+- **Horizontal Overflow (`scrollWidth <= innerWidth`)**: `0px` overflow across all `12 / 12` page × viewport runs (both at initial load and at `25%`, `50%`, `75%`, and `100%` scroll positions; `60 / 60` overflow measurements = `0px`).
+- **Image Integrity (`complete && naturalWidth > 0`)**: `144 / 144` `<img>` checks loaded cleanly (`13×3 + 26×3 + 5×3 + 4×3 = 144`), with `0` broken images across all `12` runs.
+- **Console, Runtime & Network Errors**: `0` `console.error`, `0` uncaught `pageerror` exceptions, and `0` failed local HTTP requests across all `12` runs.
+- **Rendered Copy Localization & Em-Dash Check (`document.body.innerText`)**: `0` em-dashes and `0` matches for `Dubai`, `UAE`, `AED`, or `Toolhub` in rendered body text across all `12` runs.
+- **Footer Credit Badge (`.infinite-credit-badge`)**: Verified across all `12 / 12` runs: `href="https://infiniteweb.dev/"`, `rel="noopener"`, text `"Design by\nInfinite Web Design\n↗"`, `227.8px × 18.19px` (`scrollWidth === clientWidth === 228px`), fitting inside viewport bounds (`left: 16, right: 243.8` on `360px`/`412px`; `left: 1062.2, right: 1290` on `1440px`) with zero clipping.
+- **Interactive Controls Tested & Passed (`360x800`, `412x915`, `1440x900`)**:
+  - **Mobile Navigation Drawer (`#mobileMenuToggle` -> `#mobileDrawer.open` -> `#mobileDrawerClose`)**: **PASS** (`8 / 8` mobile runs across all 4 pages at `360x800` and `412x915`).
+  - **`index.html` Quote Modal & Form (`[data-open-quote]` -> `#quoteModal.open` -> `#quoteForm`)**: **PASS** (`3 / 3` viewports). Opens modal, fills required fields (`#quoteName`, `#quotePhone`, `#quoteArea`, `#quoteService`, `#quoteNotes`), submits to `https://wa.me/94741134881?...`, and closes modal cleanly.
+  - **`services.html` Category Filters (`.service-filter-pill[data-service-filter]`)**: **PASS** (`3 / 3` viewports). `cooling-power` filters `.service-detail-card` from `12` to `4`, and `all` restores `12`.
+  - **`services.html` Service Detail Modal (`[data-service-key="split-inverter-ac"]` -> `#serviceModal.open`)**: **PASS** (`3 / 3` viewports). Opens with `LKR` pricing, `074 113 4881`, `0` em-dashes, and closes via `[data-close-modal="serviceModal"]`.
+  - **`services.html` Flip Cards (`.flip-card`)**: **PASS** (`3 / 3` viewports). Toggles `.is-flipped` and `aria-expanded` (`"false"` -> `"true"` -> `"false"`).
+  - **`about.html` Review Filters (`.filter-pill[data-filter]` -> `#reviewsGrid`)**: **PASS** (`3 / 3` viewports). `data-filter="ac"` filters `#reviewsGrid` from `6` to `2`, and `all` restores `6`.
+  - **`contact.html?service=plumbing-pump-repair` WhatsApp Form (`#contactWhatsAppForm`)**: **PASS** (`3 / 3` viewports). `#contactService` pre-selects `plumbing-pump-repair`, validates required fields including `#contactArea`, and submits to `https://wa.me/94741134881?...`.
+  - **`contact.html` FAQ Accordion (`.faq-question`)**: **PASS** (`3 / 3` viewports). Toggles `aria-expanded` (`"false"` -> `"true"` -> `"false"`).
 
 ---
 
-## 4. Mobile Background Bounding Box & Aspect Ratio Audit (`360x800` & `412x915`)
+## 4. Prior Mobile Background Audit Reference (`2026-12-06T17:11:54.029466+00:00`)
 
-Verified at `2026-12-06T17:11:54.029466+00:00` across all 12 page × viewport combinations (`0px` horizontal overflow on initial load and at `25%`, `50%`, `75%`, `100%` scroll; `0` broken images across `144` `<img>` checks; `0` console, page, or network errors).
+Unchanged from the prior visual geometry check (`css/styles.css` verified unmodified via `git diff css/styles.css`):
 
 | Page | Selector | `360x800` Rendered (`W × H`) | `360x800` Ratio | `412x915` Rendered (`W × H`) | `412x915` Ratio | Natural (`W × H` / Ratio) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -83,12 +80,3 @@ Verified at `2026-12-06T17:11:54.029466+00:00` across all 12 page × viewport co
 | `about.html` | `.site-footer__bg` | `360 × 157.5` | `2.286` | `412 × 180.25` | `2.286` | `1600 × 747` (`2.142`) |
 | `contact.html` | `.subpage-hero__bg` | `360 × 180` | `2.000` | `412 × 206` | `2.000` | `1600 × 686` (`2.332`) |
 | `contact.html` | `.site-footer__bg` | `360 × 157.5` | `2.286` | `412 × 180.25` | `2.286` | `1600 × 747` (`2.142`) |
-
-**Conclusion**: All mobile background images now render in landscape proportions closely matching their natural aspect ratios (`1.778`–`2.333` vs. `1.501`–`2.763`), confirming that the ~44%–88% mobile cropping and footer stretching have been eliminated.
-
-### Android (`412x915`) Verification Screenshots
-
-- **Home Hero**: `C:\Users\kanch\.openmausbot\providers\antigravity\e81de7ffea8e59c3bd1975c7a1f6ec24fba89f580f5d2900570e203a0428fcdf\antigravity-acp\brain\ac733251-0abe-4115-b52a-174015e7c3be\scratch\android-412x915-home-hero.png`
-- **Home Excellence + Footer**: `C:\Users\kanch\.openmausbot\providers\antigravity\e81de7ffea8e59c3bd1975c7a1f6ec24fba89f580f5d2900570e203a0428fcdf\antigravity-acp\brain\ac733251-0abe-4115-b52a-174015e7c3be\scratch\android-412x915-home-excellence-footer.png`
-- **Services Hero + CTA**: `C:\Users\kanch\.openmausbot\providers\antigravity\e81de7ffea8e59c3bd1975c7a1f6ec24fba89f580f5d2900570e203a0428fcdf\antigravity-acp\brain\ac733251-0abe-4115-b52a-174015e7c3be\scratch\android-412x915-services-hero-cta.png`
-- **Contact Hero**: `C:\Users\kanch\.openmausbot\providers\antigravity\e81de7ffea8e59c3bd1975c7a1f6ec24fba89f580f5d2900570e203a0428fcdf\antigravity-acp\brain\ac733251-0abe-4115-b52a-174015e7c3be\scratch\android-412x915-contact-hero.png`
