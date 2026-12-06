@@ -1,152 +1,286 @@
 /* ==========================================================================
-   BUSINESS BAY — Interactive Website Scripts
+   BUSINESS BAY SRI LANKA — Interactive Website Scripts
    ========================================================================== */
 
 const SERVICE_DATA = {
+  'split-inverter-ac': {
+    title: 'Split & Inverter AC Service',
+    subtitle: '14-point split and inverter AC servicing to restore crisp cooling, stop indoor drain leaks, and lower monthly CEB or LECO electricity bills.',
+    badge: '14-Point Check',
+    pricing: 'LKR 3,500 – LKR 7,500 per unit',
+    response: '60 – 90 mins per unit (Same-day Colombo dispatch)',
+    warranty: '90-day workmanship warranty',
+    description:
+      'Designed for Sri Lanka’s humid tropical climate and coastal salt air, our 14-point service keeps inverter PCBs, blower wheels, and outdoor condensers running at peak efficiency across Colombo 01–15, Dehiwala, Mount Lavinia, Kandy, and Galle.',
+    highlights: [
+      'Filter, evaporator coil, and blower wheel deep cleaning',
+      'High-pressure drain line flushing to prevent wall dampness',
+      'Outdoor condenser fin wash and anti-corrosion check',
+      'Ampere draw, airflow temperature, and refrigerant pressure verification',
+      'Before-and-after WhatsApp photo report — call 074 113 4881'
+    ],
+    idealFor: 'Apartments, family homes, and offices in Colombo 01–15, Dehiwala, Mount Lavinia, Kandy, and Galle.',
+    ctaText: 'Book AC Service on WhatsApp'
+  },
+  'handyman-carpentry': {
+    title: 'Handyman & Carpentry',
+    subtitle: 'Precision door and cupboard hinge alignment, timber repairs, TV wall mounting, curtain tracks, and full move-in property snagging.',
+    badge: 'Multi-Skilled',
+    pricing: 'LKR 3,000 – LKR 12,000 per job',
+    response: 'Same-day or next-day scheduled slot',
+    warranty: '90-day workmanship warranty',
+    description:
+      'Monsoon humidity frequently causes teak and mahogany doors to swell and kitchen cabinetry hinges to sag. Our carpenters and multi-trade handymen handle precision fixes cleanly.',
+    highlights: [
+      'Door planing, mortise lock replacement, and soft-close hinge tuning',
+      'Heavy TV bracket, mirror, shelving, and artwork mounting',
+      'Curtain rod, blind, and mosquito mesh frame installation',
+      'Anti-fungal bathroom & pantry silicone re-sealing',
+      'Full apartment or villa handover snagging lists — call 074 113 4881'
+    ],
+    idealFor: 'Homeowners, landlords, and commercial offices needing reliable multi-task finishing.',
+    ctaText: 'Request Handyman Quote'
+  },
+  'plumbing-pump-repair': {
+    title: 'Plumbing & Pump Repair',
+    subtitle: 'Pressure pump servicing, concealed leak detection, monsoon drain jetting, mixer tap replacement, and toilet cistern repairs.',
+    badge: 'Zero Mess',
+    pricing: 'LKR 3,500 – LKR 15,000 (excl. major pumps)',
+    response: '60 – 90 min emergency response in Colombo',
+    warranty: '90-day service warranty · 6-month OEM parts warranty',
+    description:
+      'From noisy booster pumps and low top-floor water pressure to blocked monsoon gullies and dripping concealed valves, we resolve plumbing faults without unnecessary wall breaking.',
+    highlights: [
+      'Domestic pressure pump, float switch, and foot valve repair',
+      'Moisture-meter and pressure-test leak tracing',
+      'Concealed cistern, flush valve, and angle valve replacement',
+      'Kitchen, bathroom, and balcony drain descaling & jetting',
+      'NWSDB supply line non-return valve installation — call 074 113 4881'
+    ],
+    idealFor: 'Multi-storey homes, Colombo apartments, and boutique guesthouses.',
+    ctaText: 'Book Plumber Now'
+  },
+  'roof-wall-waterproofing': {
+    title: 'Roof & Wall Waterproofing',
+    subtitle: 'SLS-certified elastomeric roof slab, balcony, bathroom, and exterior wall waterproofing built to stop Sri Lankan monsoon seepage.',
+    badge: 'Monsoon Shield',
+    pricing: 'LKR 450 – LKR 1,250 per sq. ft.',
+    response: 'Free moisture inspection · 2 – 5 day application',
+    warranty: 'Up to 5-year waterproofing warranty',
+    description:
+      'Heavy monsoon downpours and intense UV exposure quickly crack standard cement screeds. We trace moisture paths first and apply multi-coat tropical elastomeric or crystalline systems.',
+    highlights: [
+      'Digital moisture-meter mapping of roof slabs and damp walls',
+      'Crack routing, pressure-washing, and primer bonding',
+      'Multi-coat UV-resistant elastomeric or torch-on membrane application',
+      'Bathroom tile-joint epoxy grouting without hacking',
+      '48-hour ponding test verification before handover — call 074 113 4881'
+    ],
+    idealFor: 'Flat concrete roofs, balconies, parapet walls, and wet areas across Sri Lanka.',
+    ctaText: 'Schedule Moisture Inspection'
+  },
+  'electrical-solar-backup': {
+    title: 'Electrical & Solar Backup',
+    subtitle: 'CEB & IET-compliant fault finding, tripping RCCB/MCB fixes, DB board upgrades, lightning surge protection, and backup wiring.',
+    badge: 'CEB & IET Compliant',
+    pricing: 'LKR 3,500 – LKR 18,000 per job',
+    response: 'Same-day fault resolution',
+    warranty: '90-day workmanship · 6-month genuine breaker warranty',
+    description:
+      'Grid voltage fluctuations and tropical thunderstorms demand safe earthing and properly rated distribution boards. Our licensed electricians keep your family and equipment protected.',
+    highlights: [
+      'Tripping RCCB/ELCB earth-leakage tracing and breaker replacement',
+      'Single-phase and three-phase DB board neat rewiring & labeling',
+      'Type-2 lightning & surge protection device (SPD) installation',
+      'Changeover switch setup for inverters and backup generators',
+      'Ceiling fan, chandelier, water heater isolator, and LED upgrades — call 074 113 4881'
+    ],
+    idealFor: 'Homes, retail shops, and offices experiencing tripping breakers or voltage spikes.',
+    ctaText: 'Book Licensed Electrician'
+  },
+  'interior-exterior-painting': {
+    title: 'Interior & Exterior Painting',
+    subtitle: 'Dust-free interior repaints, damp-wall treatment, and anti-fungal tropical WeatherShield exterior coatings for Sri Lankan homes.',
+    badge: 'Turnkey Finish',
+    pricing: 'LKR 110 – LKR 260 per sq. ft. (labor + material)',
+    response: '1 – 5 days depending on area',
+    warranty: '1-year workmanship warranty against peeling',
+    description:
+      'High humidity and coastal salt air cause algae streaks and blistering paint. We prepare surfaces thoroughly with alkali-resistant primers and breathable tropical exterior emulsions.',
+    highlights: [
+      'Full floor, furniture, and fixture masking before sanding',
+      'Fungicidal wash, skim-coat putty, and damp-seal primer',
+      'Two-coat washable interior emulsion or WeatherShield exterior finish',
+      'Timber varnish, grille enamel, and gate touch-ups',
+      'Thorough post-paint cleanup and walkthrough — call 074 113 4881'
+    ],
+    idealFor: 'Move-in apartment refreshes, Kandy hillside villas, and coastal homes in Galle & Mount Lavinia.',
+    ctaText: 'Get Painting Estimate'
+  },
+  'masonry-tile-repairs': {
+    title: 'Masonry & Tile Repairs',
+    subtitle: 'Hollow or cracked floor tile replacement, boundary wall plastering, interlocking paving fixes, and waterproof epoxy grouting.',
+    badge: 'Structural Care',
+    pricing: 'LKR 5,500 – LKR 25,000 per job',
+    response: '1 – 3 days scheduled',
+    warranty: '90-day structural & adhesion warranty',
+    description:
+      'From popped porcelain tiles caused by thermal expansion to spalling boundary wall plaster, our masons match finishes seamlessly and use polymer-modified adhesives.',
+    highlights: [
+      'Lifting and resetting hollow, tented, or cracked floor/wall tiles',
+      'Stain-proof epoxy regrouting for bathrooms and kitchens',
+      'External plaster patching, lintel repair, and spalling concrete care',
+      'Driveway interlocking block re-leveling and drain kerb repairs',
+      'Debris bagging and clean site removal — call 074 113 4881'
+    ],
+    idealFor: 'Residential villas, apartment bathrooms, and commercial lobbies.',
+    ctaText: 'Book Masonry Team'
+  },
+  'hot-water-geyser': {
+    title: 'Hot Water & Geyser Repair',
+    subtitle: 'Electric storage geyser, instant shower heater, and solar hot water descaling, thermostat replacement, and pressure-valve servicing.',
+    badge: 'Same-Day Fix',
+    pricing: 'LKR 3,500 – LKR 11,500 (excl. heating element)',
+    response: 'Same-day repair across Colombo & Kandy',
+    warranty: '90-day service · 6-month OEM element warranty',
+    description:
+      'Mineral scale buildup and tripping thermal cutouts are the top causes of lukewarm water or tripping breakers. We service all major storage, instant, and solar water heaters safely.',
+    highlights: [
+      'Heating element and thermostat testing and OEM replacement',
+      'Sacrificial magnesium anode check and tank descaling',
+      'Safety relief (PRV) and non-return valve inspection',
+      '20A DP isolator switch and heat-resistant wiring check',
+      'Solar thermal collector air-lock bleeding and sensor check — call 074 113 4881'
+    ],
+    idealFor: 'Homes, apartments, and hillside residences in Kandy and Colombo.',
+    ctaText: 'Fix My Water Heater'
+  },
+  'overhead-tank-cleaning': {
+    title: 'Overhead Water Tank Cleaning',
+    subtitle: 'SLS food-safe draining, high-pressure scrubbing, and antibacterial disinfection for overhead polyethylene and concrete sump tanks.',
+    badge: 'Food-Safe Certified',
+    pricing: 'LKR 4,500 – LKR 9,500 per tank',
+    response: '90 – 120 mins per tank',
+    warranty: 'Certified hygiene & clarity check',
+    description:
+      'Sediment, iron sludge, and monsoon runoff accumulate quickly in overhead tanks and underground sumps. Our 5-stage food-safe sanitization restores clean, odor-free household water.',
+    highlights: [
+      'Controlled dewatering and sludge vacuum extraction',
+      'High-pressure rotary wall and floor scrubbing',
+      'SLS food-grade antibacterial mist disinfection',
+      'Clean water rinse, float-valve check, and lid sealing',
+      'Before-and-after tank interior photos on WhatsApp — call 074 113 4881'
+    ],
+    idealFor: 'Family houses, apartment complexes, schools, and restaurants.',
+    ctaText: 'Book Tank Sanitization'
+  },
+  'pest-control-termite': {
+    title: 'Pest Control & Termite Care',
+    subtitle: 'Odorless gel & barrier treatments for cockroaches, ants, mosquitoes, rodents, and subterranean termite protection for timber roofs.',
+    badge: 'Family-Safe Formulas',
+    pricing: 'LKR 6,500 – LKR 28,000 depending on sq. ft.',
+    response: '60 – 120 mins (low-odor family-safe formulas)',
+    warranty: '6-month general pest · up to 3-year termite warranty',
+    description:
+      'Sri Lanka’s warm, damp climate accelerates subterranean termite activity and kitchen pest breeding. We use targeted, child- and pet-friendly treatments with zero messy residue.',
+    highlights: [
+      'Gel baiting for kitchen cabinets, hinges, and appliances',
+      'Perimeter residual spray and monsoon mosquito breeding-spot control',
+      'Subterranean termite drilling & soil-barrier injection',
+      'Tamper-proof rodent bait stations for gardens and stores',
+      'Follow-up inspection schedule — call 074 113 4881'
+    ],
+    idealFor: 'Homes, villas, food businesses, and timber-roofed properties.',
+    ctaText: 'Book Pest Inspection'
+  },
+  'solar-inverter-backup': {
+    title: 'Solar & Inverter Backup',
+    subtitle: 'Hybrid solar inverter diagnostics, lithium/tubular battery health checks, panel washing, and seamless power-cut backup tuning.',
+    badge: 'Yield Optimization',
+    pricing: 'LKR 4,500 – LKR 16,500 per visit',
+    response: 'Same-day diagnostic visit',
+    warranty: '90-day service warranty',
+    description:
+      'Dust, bird droppings, and coastal salt film can cut rooftop solar yield by up to 25%. We clean panels safely with soft deionized brushes and optimize hybrid inverter backup settings.',
+    highlights: [
+      'Soft-brush solar panel wash for maximum CEB/LECO net-metering output',
+      'DC isolator, MC4 connector, and surge arrester thermal check',
+      'Hybrid inverter firmware, MPPT string, and changeover testing',
+      'Battery bank voltage balancing and terminal anti-corrosion care',
+      'Generation yield report before and after cleaning — call 074 113 4881'
+    ],
+    idealFor: 'Grid-tied and hybrid solar homes and offices across Sri Lanka.',
+    ctaText: 'Book Solar Service'
+  },
+  'cctv-smart-cabling': {
+    title: 'CCTV & Smart Cabling',
+    subtitle: 'HD/IP CCTV camera installation, NVR troubleshooting, weatherproof Cat6 cabling, Wi-Fi mesh setup, and smart doorbell wiring.',
+    badge: 'Security & Wi-Fi',
+    pricing: 'LKR 4,000 – LKR 15,000 per point / service',
+    response: 'Same-day or next-day installation',
+    warranty: '90-day cabling & termination warranty',
+    description:
+      'Keep your Colombo residence, Kandy villa, or office connected and secure with weather-sealed outdoor conduits, surge-protected NVR racks, and reliable mobile viewing.',
+    highlights: [
+      'IP & analog CCTV camera mounting, aiming, and night-vision check',
+      'NVR hard-drive health check and mobile app remote viewing setup',
+      'Concealed Cat6 LAN cabling, wall jacks, and patch-panel neatening',
+      'Whole-home Wi-Fi mesh placement for thick concrete walls',
+      'Outdoor junction box waterproofing against monsoon rain — call 074 113 4881'
+    ],
+    idealFor: 'Homes, gated residences, retail stores, and multi-floor offices.',
+    ctaText: 'Book CCTV & Cabling'
+  },
   'annual-contracts': {
-    title: 'Annual Maintenance Plans',
+    title: 'Annual Maintenance Contract (AMC)',
     subtitle: 'Year-round peace of mind for Sri Lankan homes, apartments, and commercial suites.',
     badge: 'Most Popular',
-    pricing: 'Plans from LKR 4,500 / month',
-    response: 'Priority Colombo Dispatch',
-    warranty: '90-Day Service & 6-Month Parts Warranty',
+    pricing: 'From LKR 36,000 / year',
+    response: '24/7 Priority Colombo Dispatch',
+    warranty: '90-day workmanship · 6-month OEM parts warranty',
     description:
-      'Protect your Colombo 01–15 residence, Nawala or Rajagiriya home, Mount Lavinia villa, or commercial office with scheduled preventive visits and 24/7 emergency callouts across Western Province, Kandy, and Galle. Transparent LKR annual plans with zero surprise repair bills — call 074 113 4881 for a free property assessment.',
+      'Protect your Sri Lankan home, apartment, or commercial office from unexpected monsoon leaks, electrical trips, and AC breakdowns with scheduled quarterly AC & MEP inspections, overhead tank cleaning, and zero labor callout fees.',
     highlights: [
-      '3 to 4 scheduled AC, electrical, plumbing & waterproofing inspections per year',
-      '24/7 priority emergency callout coverage with zero inspection fees',
-      'Dedicated Business Bay coordinator, digital job cards & CEB/IET safety checks',
-      'Tailored packages for Apartments, Bungalows, Villas & Commercial Offices'
-    ]
+      'Scheduled quarterly AC servicing & MEP preventive inspections',
+      'Annual overhead water tank sanitization included',
+      '24/7 priority emergency callouts with zero labor callout fees',
+      'Dedicated Business Bay coordinator & WhatsApp photo reports — call 074 113 4881'
+    ],
+    idealFor: 'Homeowners, overseas landlords, apartments, and commercial offices.',
+    ctaText: 'Request Custom AMC Plan'
   },
-  'ac-servicing': {
-    title: 'Split & Inverter AC Service',
-    subtitle: '14-point HVAC inspection engineered for Sri Lanka’s tropical heat and monsoon humidity.',
-    badge: '14-Point Check',
-    pricing: 'From LKR 3,500 per unit',
-    response: 'Same-Day Technician Dispatch',
-    warranty: '90-Day Workmanship Warranty',
-    description:
-      'Keep your cooling crisp and CEB/LECO electricity bills low through Sri Lanka’s year-round heat and coastal humidity. Our qualified HVAC technicians service all major Inverter & Split brands (Daikin, LG, Abans, Singer, Gree, Mitsubishi) across Colombo, Nugegoda, Dehiwala, Kandy, and Galle.',
-    highlights: [
-      'Full 14-point cooling efficiency, airflow & inverter PCB diagnostic',
-      'Filter wash, condensate drain flush & anti-fungal tropical treatment',
-      'R32 / R410A refrigerant pressure check & leak inspection',
-      'Free on-site inspection for multi-unit homes — call 074 113 4881 to book'
-    ]
-  },
-  'coil-cleaning': {
+  'ac-jet-wash': {
     title: 'AC Jet Wash & Deep Clean',
-    subtitle: 'High-pressure bag-wash & evaporator coil restoration for peak cooling and clean air.',
+    subtitle: 'Waterproof-bag high-pressure jet wash to blast out black mold, coastal salt, and musty odors.',
     badge: 'Deep Hygiene',
-    pricing: 'From LKR 5,500 per unit',
-    response: 'Same-Day Service Available',
-    warranty: '6-Month Cooling Efficiency Guarantee',
+    pricing: 'From LKR 4,500 per unit',
+    response: 'Same-day service available',
+    warranty: '90-day workmanship warranty',
     description:
-      'Clogged evaporator coils and blower wheels force your AC to draw excess CEB/LECO power while circulating monsoon mold and musty odors. Our mess-free waterproof collection-bag Jet Wash removes biofilm and coastal salt-air residue safely.',
+      'Using a sealed waterproof catch-bag so your walls and furniture stay spotless, we jet-wash the evaporator fins, blower drum, and drain pan to restore full airflow.',
     highlights: [
-      'Mess-free waterproof jacket high-pressure indoor & outdoor unit wash',
-      'Non-corrosive coil treatment to strip coastal salt-air buildup & mold',
+      'Sealed waterproof catch-bag high-pressure indoor & outdoor wash',
+      'Non-corrosive coil treatment for coastal salt-air buildup & mold',
       'Blower wheel, fin straightening & condensate drain line unblocking',
-      'Immediate drop in vent temperature — call 074 113 4881 for multi-AC discounts'
-    ]
-  },
-  'waterproofing': {
-    title: 'Roof & Wall Waterproofing',
-    subtitle: 'Monsoon-proof terrace, bathroom, and exterior wall dampness protection.',
-    badge: 'Monsoon Shield',
-    pricing: 'Free Moisture Survey · From LKR 1,200 / sq.ft',
-    response: 'Site Inspection Within 24 Hours',
-    warranty: 'Up to 5-Year Waterproofing Warranty',
-    description:
-      'Stop monsoon roof leaks, ceiling seepage, and rising wall dampness before structural damage sets in. Using SLS-certified elastomeric membranes, crystalline slurries, and PU injection grouting, we protect flat roofs, balconies, and wet areas across Colombo, Kandy, and Galle.',
-    highlights: [
-      'Thermal & moisture-meter dampness tracing with zero guesswork',
-      'Flat roof, slab & balcony UV-resistant elastomeric membrane coating',
-      'Bathroom & tiled wet-area epoxy grouting without breaking tiles',
-      'Rising damp treatment & salt-efflorescence wall barrier — call 074 113 4881'
-    ]
-  },
-  'electrical': {
-    title: 'Electrical & Solar Backup',
-    subtitle: 'CEB & IET-compliant electricians for DB boards, solar inverters, and generator changeover.',
-    badge: '24/7 Emergency',
-    pricing: 'Inspection from LKR 2,500',
-    response: '60–90 Min Colombo Dispatch',
-    warranty: '90-Day Service Warranty',
-    description:
-      'From tripping RCD breakers and DB board upgrades to solar/hybrid inverter backup wiring, automatic generator changeover switches, and lightning-surge protection, our licensed electricians keep your Sri Lankan home or office safe and powered.',
-    highlights: [
-      'CEB & IET-compliant DB board upgrades, earthing & RCD/MCB replacements',
-      'Hybrid solar inverter, battery backup & generator changeover wiring',
-      'Lightning-surge arrestors, short-circuit tracing & thermal fault checks',
-      '24/7 emergency fault callouts across Colombo & suburbs on 074 113 4881'
-    ]
-  },
-  'plumbing': {
-    title: 'Plumbing & Pump Repair',
-    subtitle: 'Pressure pump servicing, geyser repairs, concealed leak tracing, and drain jetting.',
-    badge: 'Zero Mess',
-    pricing: 'Inspection from LKR 2,500',
-    response: '60–90 Min Urgent Callout',
-    warranty: '90-Day Workmanship Warranty',
-    description:
-      'Keep water pressure steady and stop hidden leaks before they damage walls or inflate your NWSDB water bill. Our master plumbers service domestic pressure pumps, float switches, hot water geysers, and monsoon-blocked drains.',
-    highlights: [
-      'Pressure pump, booster & automatic float-switch repair & replacement',
-      'Acoustic & thermal concealed pipe leak detection with minimal tile disturbance',
-      'Hot water geyser thermostat, heating element & pressure valve servicing',
-      'High-pressure drain jetting & sanitaryware installation — call 074 113 4881'
-    ]
-  },
-  'painting': {
-    title: 'Interior & Exterior Painting',
-    subtitle: 'Monsoon-proof Nippon & Dulux WeatherShield finishes for homes, villas, and offices.',
-    badge: 'Turnkey Finish',
-    pricing: 'Free On-Site Quote · From LKR 95 / sq.ft',
-    response: 'Free Color & Scope Survey in 24 Hours',
-    warranty: '6-Month Workmanship Warranty',
-    description:
-      'Whether refreshing a Colombo 03 apartment between tenants or protecting a coastal facade in Dehiwala, Mount Lavinia, or Galle, we treat monsoon dampness, apply anti-fungal primers, and deliver crisp, clean WeatherShield finishes on schedule.',
-    highlights: [
-      'Full floor, furniture & skirting masking with spotless post-job clean-up',
-      'Crack filling, damp-seal priming & anti-fungal tropical wall preparation',
-      'Genuine SLS-certified Nippon, Dulux & Robbialac WeatherShield coatings',
-      'Free measurement & fixed LKR quotation — call 074 113 4881'
-    ]
-  },
-  'handyman': {
-    title: 'Carpentry & Handyman',
-    subtitle: 'Door locks, teak furniture repairs, precision mounting, and property snagging fixes.',
-    badge: 'Multi-Skilled',
-    pricing: 'From LKR 2,500 per visit',
-    response: 'Flexible Same-Day & Weekend Slots',
-    warranty: '90-Day Service Warranty',
-    description:
-      'Knock out your entire home or office repair list in a single visit. Our uniformed Business Bay technicians handle swollen monsoon timber doors, Yale/smart lock installations, cabinetry hinges, TV mounting, and bathroom silicone resealing.',
-    highlights: [
-      'Door lock, smart lock, closer & monsoon-swollen timber door alignment',
-      'Kitchen pantry hinge, drawer runner & custom carpentry repairs',
-      'Laser-levelled TV, mirror, curtain track & heavy shelving mounting',
-      'Anti-fungal bathroom silicone resealing & handover snagging — call 074 113 4881'
-    ]
-  },
-  'water-tank': {
-    title: 'Overhead Water Tank Cleaning',
-    subtitle: 'SLS food-safe overhead & underground sump tank scrubbing, flushing, and disinfection.',
-    badge: 'Food-Safe Certified',
-    pricing: 'From LKR 4,500 per tank',
-    response: 'Scheduled Within 24–48 Hours',
-    warranty: 'Completion Certificate & Photo Proof',
-    description:
-      'Clean tap water starts at the tank. We drain, sludge-vacuum, high-pressure scrub, and disinfect overhead black/poly tanks and underground sumps with SLS food-grade solutions for homes, apartments, and offices across Sri Lanka.',
-    highlights: [
-      'Complete draining, sediment sludge removal & high-pressure rotary wash',
-      'Food-safe, non-toxic disinfection & UV/chlorine-safe rinsing',
-      'Ball-cock float valve check, overflow mesh & tank lid sealing',
-      'Before/after photo report & TDS clarity check — book on 074 113 4881'
-    ]
+      'Before-and-after WhatsApp photo proof — call 074 113 4881'
+    ],
+    idealFor: 'Homes and offices with weak AC airflow or musty odors.',
+    ctaText: 'Book Jet Wash'
   }
+};
+
+// Alias legacy keys to the 12 canonical Sri Lanka service keys
+const LEGACY_SERVICE_ALIASES = {
+  'ac-servicing': 'split-inverter-ac',
+  'coil-cleaning': 'ac-jet-wash',
+  'waterproofing': 'roof-wall-waterproofing',
+  'electrical': 'electrical-solar-backup',
+  'plumbing': 'plumbing-pump-repair',
+  'painting': 'interior-exterior-painting',
+  'handyman': 'handyman-carpentry',
+  'water-tank': 'overhead-tank-cleaning',
+  'duct-cleaning': 'roof-wall-waterproofing',
+  'amc': 'annual-contracts'
 };
 
 const BLOG_ARTICLES = {
@@ -176,7 +310,7 @@ const BLOG_ARTICLES = {
       <h4>Standard LKR Service Tiers</h4>
       <ul>
         <li><strong>14-Point Routine Service (From LKR 3,500 / unit):</strong> Filter wash, indoor/outdoor coil brush-down, drain line flush, amp draw check, and thermostat calibration.</li>
-        <li><strong>Waterproof Bag Jet Wash (From LKR 5,500 / unit):</strong> Full high-pressure chemical-safe wash inside a waterproof collection jacket—ideal for musty odors, damp mold, or weak airflow.</li>
+        <li><strong>Waterproof Bag Jet Wash (From LKR 4,500 / unit):</strong> Full high-pressure chemical-safe wash inside a waterproof collection jacket—ideal for musty odors, damp mold, or weak airflow.</li>
         <li><strong>Refrigerant Top-Up &amp; Leak Check:</strong> Quoted upfront in LKR only after pressure-testing with calibrated R32 / R410A gauges.</li>
       </ul>
       <p>Every visit includes a written LKR estimate before we start—and you pay only after testing the cooling.</p>
@@ -212,89 +346,127 @@ const BLOG_ARTICLES = {
 
 const REVIEWS_DATA = [
   {
-    name: 'Kasun Perera',
-    area: 'Colombo 07',
+    name: 'Ruwan Perera',
+    area: 'Colombo 07 (Cinnamon Gardens)',
     category: 'ac',
-    categoryLabel: 'AC & Cooling',
-    date: 'Nov 2026',
+    categoryLabel: 'Inverter AC Jet Wash & AMC',
+    date: 'Verified Client',
     rating: 5,
-    text: 'Our bedroom inverter AC was dripping water onto the wall. The technician arrived on time, cleared the blocked drain line, and did a full jet wash with the waterproof bag so nothing got wet. Paid by bank transfer after testing.'
+    text: 'Best maintenance team we have dealt with in Colombo. They jet-washed four inverter ACs using catch-bags without a single drop on our teak floors, and our CEB bill dropped noticeably the very next month.'
   },
   {
     name: 'Dilani Jayawardena',
-    area: 'Nawala',
-    category: 'amc',
-    categoryLabel: 'Annual Contract',
-    date: 'Nov 2026',
-    rating: 5,
-    text: 'We signed up for their residential AMC for our parents’ house in Nawala. Having one team handle quarterly AC servicing and small plumbing fixes without having to chase different baas is a huge relief.'
-  },
-  {
-    name: 'Nalin Wijesekera',
-    area: 'Colombo 03',
-    category: 'electrical',
-    categoryLabel: 'Electrical',
-    date: 'Oct 2026',
-    rating: 5,
-    text: 'Our office trip switch kept going off every time the water heater and AC ran together. Their electrician traced a loose neutral in the DB board within 30 minutes and gave a clear written bill.'
-  },
-  {
-    name: 'Roshani Fernando',
-    area: 'Mount Lavinia',
+    area: 'Nawala, Rajagiriya',
     category: 'plumbing',
-    categoryLabel: 'Plumbing',
-    date: 'Oct 2026',
-    rating: 4,
-    text: 'They arrived about 20 minutes late because of Galle Road traffic, but called ahead to let us know. Replaced our faulty pressure pump switch cleanly and checked for leaks before leaving.'
+    categoryLabel: 'Roof & Balcony Waterproofing',
+    date: 'Verified Client',
+    rating: 5,
+    text: 'Two contractors failed to stop our upper balcony leaking during the May monsoon. Business Bay traced the dampness with a moisture meter, applied an elastomeric membrane, and tested it for 48 hours. Completely dry since.'
   },
   {
-    name: 'Ashan Silva',
-    area: 'Kandy',
+    name: 'Kasun Wickramasinghe',
+    area: 'Nugegoda',
+    category: 'electrical',
+    categoryLabel: 'DB Board & Solar Backup',
+    date: 'Verified Client',
+    rating: 5,
+    text: 'Our main RCCB kept tripping every time it rained. Their electrician found the earth-leakage fault in twenty minutes, replaced the faulty breaker neatly, and gave a clear LKR invoice.'
+  },
+  {
+    name: 'Shalini Fernando',
+    area: 'Mount Lavinia',
     category: 'ac',
-    categoryLabel: 'AC & Cooling',
-    date: 'Sep 2026',
+    categoryLabel: 'AC Service & Exterior Painting',
+    date: 'Verified Client',
     rating: 5,
-    text: 'Had three split units serviced before the warm weather picked up. No pushy upselling for gas refills—they showed me the pressure gauge reading and said the gas level was already fine.'
+    text: 'Living near the beach, salt air ruins outdoor AC units and exterior paint fast. Business Bay coated our condenser fins, repainted with anti-fungal WeatherShield, and finished right on schedule.'
   },
   {
-    name: 'Tharini De Silva',
-    area: 'Galle',
-    category: 'amc',
-    categoryLabel: 'Annual Contract',
-    date: 'Sep 2026',
+    name: 'Tharindu Bandara',
+    area: 'Kandy',
+    category: 'plumbing',
+    categoryLabel: 'Hot Water Geyser & Plumbing',
+    date: 'Verified Client',
     rating: 5,
-    text: 'Salt air in Galle corrodes outdoor AC units fast. Their team washes the condenser coils properly every quarter and sends before-and-after photos on WhatsApp since I’m not always on site.'
+    text: 'Booked via WhatsApp for our family home in Kandy. They descaled our solar hot water tank, replaced a leaking pressure pump valve, and sent before-and-after photos while I was at work in Colombo.'
+  },
+  {
+    name: 'Fathima Rizvi',
+    area: 'Galle Fort',
+    category: 'amc',
+    categoryLabel: 'Annual Maintenance Contract',
+    date: 'Verified Client',
+    rating: 5,
+    text: 'Managing a boutique villa remotely used to be stressful. Business Bay’s AMC team handles our quarterly AC servicing, termite checks, and plumbing touch-ups reliably every single time.'
   }
 ];
 
 document.addEventListener('DOMContentLoaded', () => {
+  initStickyHeader();
   initMobileMenu();
   initSearch();
   initScrollAnimations();
   initStatCounters();
+  initFlipCards();
   initReviews();
   initFaq();
   initModals();
   initForms();
 });
 
-/* Mobile Navigation Drawer */
+/* Sticky Header Shadow */
+function initStickyHeader() {
+  const header = document.getElementById('siteHeader');
+  if (!header) return;
+  const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 24);
+  onScroll();
+  window.addEventListener('scroll', onScroll, { passive: true });
+}
+
+/* Mobile Navigation Drawer + Services Accordion */
 function initMobileMenu() {
   const toggle = document.getElementById('mobileMenuToggle');
   const drawer = document.getElementById('mobileDrawer');
-  if (!toggle || !drawer) return;
+  const closeBtn = document.getElementById('mobileDrawerClose');
+  const accBtn = document.getElementById('mobileServicesAccordionBtn');
+  const accList = document.getElementById('mobileServicesSublist');
 
-  toggle.addEventListener('click', () => {
-    const isOpen = drawer.classList.toggle('open');
-    toggle.setAttribute('aria-expanded', String(isOpen));
-  });
-
-  drawer.querySelectorAll('a').forEach((link) => {
-    link.addEventListener('click', () => {
+  if (toggle && drawer) {
+    const closeDrawer = () => {
       drawer.classList.remove('open');
       toggle.setAttribute('aria-expanded', 'false');
+    };
+
+    toggle.addEventListener('click', () => {
+      const isOpen = drawer.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', String(isOpen));
     });
-  });
+
+    if (closeBtn) {
+      closeBtn.addEventListener('click', (e) => {
+        e.stopImmediatePropagation();
+        closeDrawer();
+      });
+    }
+
+    drawer.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', closeDrawer);
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && drawer.classList.contains('open')) {
+        closeDrawer();
+      }
+    });
+  }
+
+  if (accBtn && accList) {
+    accBtn.addEventListener('click', (e) => {
+      e.stopImmediatePropagation();
+      const isOpen = accList.classList.toggle('open');
+      accBtn.setAttribute('aria-expanded', String(isOpen));
+    });
+  }
 }
 
 /* Live Search Popover */
@@ -309,10 +481,9 @@ function initSearch() {
       desc: s.subtitle,
       action: () => openServiceModal(key)
     })),
-    { title: 'How We Compare', desc: 'See why Business Bay outperforms standard contractors', href: '#compare' },
-    { title: 'Customer Testimonials', desc: '4.8/5 client rating across Colombo & island-wide jobs', href: '#testimonials' },
-    { title: 'FAQ & Pricing Policy', desc: 'Answers on callouts, warranties & island-wide coverage', href: '#faq' },
-    { title: 'Get a Free Quote', desc: 'Request an instant callback or estimation', action: () => openQuoteModal('') }
+    { title: 'Customer Testimonials', desc: 'Verified client reviews across Colombo, Kandy & Galle', href: '#testimonials' },
+    { title: 'FAQ & Pricing Policy', desc: 'Answers on callouts, LKR rates & warranties', href: '#faq' },
+    { title: 'Get a Free Quote', desc: 'Request an instant WhatsApp or callback estimate', action: () => openQuoteModal('') }
   ];
 
   input.addEventListener('input', () => {
@@ -328,7 +499,7 @@ function initSearch() {
       .slice(0, 5);
 
     if (!matches.length) {
-      popover.innerHTML = '<div class="search-result-item">No matching services found.<small>Try "AC", "Plumbing", "Contract", or "Painting"</small></div>';
+      popover.innerHTML = '<div class="search-result-item">No matching services found.<small>Try "AC", "Plumbing", "Waterproofing", or "Solar"</small></div>';
     } else {
       popover.innerHTML = '';
       matches.forEach((m) => {
@@ -522,6 +693,50 @@ function initStatCounters() {
   }
 }
 
+/* Touch- & Keyboard-Friendly Flip Cards (8 Specialized AC Cards) */
+function initFlipCards() {
+  const cards = document.querySelectorAll('.flip-card');
+  if (!cards.length) return;
+
+  cards.forEach((card) => {
+    const setFlipped = (force) => {
+      const next = typeof force === 'boolean' ? force : !card.classList.contains('is-flipped');
+      card.classList.toggle('is-flipped', next);
+      card.setAttribute('aria-expanded', String(next));
+    };
+
+    card.addEventListener('click', (e) => {
+      if (e.target.closest('.flip-back__close')) {
+        e.stopPropagation();
+        e.stopImmediatePropagation();
+        setFlipped(false);
+        return;
+      }
+
+      // Allow back-face links and [data-open-quote] CTAs to execute without toggling flip
+      if (e.target.closest('a, button:not(.flip-back__close)')) {
+        return;
+      }
+
+      e.stopImmediatePropagation();
+      setFlipped();
+    });
+
+    card.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        if (e.target === card) {
+          e.preventDefault();
+          e.stopImmediatePropagation();
+          setFlipped();
+        }
+      } else if (e.key === 'Escape' && card.classList.contains('is-flipped')) {
+        e.stopImmediatePropagation();
+        setFlipped(false);
+      }
+    });
+  });
+}
+
 /* Reviews Filter & Rendering */
 function initReviews() {
   const grid = document.getElementById('reviewsGrid');
@@ -559,9 +774,13 @@ function initReviews() {
 
   pills.forEach((pill) => {
     pill.addEventListener('click', () => {
-      pills.forEach((p) => p.classList.remove('active'));
+      pills.forEach((p) => {
+        p.classList.remove('active');
+        p.setAttribute('aria-pressed', 'false');
+      });
       pill.classList.add('active');
-      render(pill.dataset.filter);
+      pill.setAttribute('aria-pressed', 'true');
+      render(pill.dataset.filter || 'all');
     });
   });
 }
@@ -571,6 +790,7 @@ function initFaq() {
   document.querySelectorAll('.faq-question').forEach((btn) => {
     btn.addEventListener('click', () => {
       const item = btn.closest('.faq-item');
+      if (!item) return;
       const isOpen = item.classList.toggle('open');
       btn.setAttribute('aria-expanded', String(isOpen));
     });
@@ -649,17 +869,17 @@ function openQuoteModal(prefillService) {
   openModal('quoteModal');
 }
 
-const LEGACY_SERVICE_ALIASES = {
-  'duct-cleaning': 'waterproofing'
-};
-
 function openServiceModal(key) {
   const resolvedKey = LEGACY_SERVICE_ALIASES[key] || key;
   const data = SERVICE_DATA[resolvedKey];
   if (!data) return;
 
-  document.getElementById('serviceModalTitle').textContent = data.title;
-  document.getElementById('serviceModalBody').innerHTML = `
+  const titleEl = document.getElementById('serviceModalTitle');
+  const bodyEl = document.getElementById('serviceModalBody');
+  if (!titleEl || !bodyEl) return;
+
+  titleEl.textContent = data.title;
+  bodyEl.innerHTML = `
     <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px;">
       <span class="review-badge">${data.badge}</span>
       ${data.pricing ? `<span class="review-badge" style="background:#EEF6FF;color:#004A99;font-weight:700;">${data.pricing}</span>` : ''}
@@ -668,15 +888,22 @@ function openServiceModal(key) {
     </div>
     <p style="margin-top:0;color:#1E293B;">${data.description}</p>
     <h4 style="margin:16px 0 10px;color:#06142B;font-size:0.95rem;text-transform:uppercase;letter-spacing:0.04em;">What Is Included</h4>
-    <ul style="padding-left:18px;margin:0 0 22px;color:#526071;font-size:0.92rem;">
+    <ul style="padding-left:18px;margin:0 0 18px;color:#526071;font-size:0.92rem;">
       ${data.highlights.map((h) => `<li style="margin-bottom:7px;">${h}</li>`).join('')}
     </ul>
+    ${data.idealFor ? `<p style="margin:0 0 20px;font-size:0.88rem;color:#526071;"><strong>Ideal for:</strong> ${data.idealFor}</p>` : ''}
     <div style="display:flex;gap:12px;flex-wrap:wrap;">
-      <button type="button" class="btn btn-primary" onclick="openQuoteModal('${data.title}')">Book / Get Free Quote</button>
+      <button type="button" class="btn btn-primary" data-modal-quote-btn="true">${data.ctaText || 'Book / Get Free Quote'}</button>
       <a href="tel:+94741134881" class="btn btn-outline-navy">Call 074 113 4881</a>
-      <a href="https://wa.me/94741134881" target="_blank" rel="noopener noreferrer" class="btn btn-outline-navy">WhatsApp Us</a>
+      <a href="https://wa.me/94741134881?text=${encodeURIComponent(`Hello Business Bay Sri Lanka, I would like to inquire about ${data.title}.`)}" target="_blank" rel="noopener noreferrer" class="btn btn-outline-navy">WhatsApp Us</a>
     </div>
   `;
+
+  const quoteBtn = bodyEl.querySelector('[data-modal-quote-btn]');
+  if (quoteBtn) {
+    quoteBtn.addEventListener('click', () => openQuoteModal(data.title));
+  }
+
   openModal('serviceModal');
 }
 
@@ -684,8 +911,12 @@ function openBlogModal(key) {
   const article = BLOG_ARTICLES[key];
   if (!article) return;
 
-  document.getElementById('blogModalTitle').textContent = article.title;
-  document.getElementById('blogModalBody').innerHTML = `
+  const titleEl = document.getElementById('blogModalTitle');
+  const bodyEl = document.getElementById('blogModalBody');
+  if (!titleEl || !bodyEl) return;
+
+  titleEl.textContent = article.title;
+  bodyEl.innerHTML = `
     <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;font-size:0.82rem;color:#526071;">
       <span class="review-badge">${article.tag}</span>
       <span>${article.readTime}</span>
@@ -693,13 +924,13 @@ function openBlogModal(key) {
     <div style="color:#1E293B;font-size:0.95rem;line-height:1.7;">${article.body}</div>
     <div style="margin-top:22px;padding-top:16px;border-top:1px solid #E2E7EC;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;">
       <strong style="color:#06142B;font-size:0.9rem;">Need an engineer in Colombo, Kandy, or Galle?</strong>
-      <button type="button" class="btn btn-primary" onclick="closeModal('blogModal');openQuoteModal('AC Servicing & Repair')">Request Free Quote</button>
+      <button type="button" class="btn btn-primary" onclick="closeModal('blogModal');openQuoteModal('Split & Inverter AC Service')">Request Free Quote</button>
     </div>
   `;
   openModal('blogModal');
 }
 
-/* Form Handlers + Toast Feedback */
+/* Form Handlers + WhatsApp Deep-Link + Toast Feedback */
 function initForms() {
   const quoteForm = document.getElementById('quoteForm');
   if (quoteForm) {

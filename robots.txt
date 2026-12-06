@@ -1,3 +1,6 @@
+# Business Bay Sri Lanka — robots.txt
+# Website by Infinite Design (https://infiniteweb.dev/)
+
 User-agent: *
 Allow: /
 
