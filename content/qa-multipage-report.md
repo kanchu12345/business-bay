@@ -2,7 +2,7 @@
 
 - **Browser**: `C:\Program Files\Google\Chrome\Application\chrome.exe` (Headless Chromium via Python `playwright.sync_api`)
 - **Server**: Ephemeral local Python `ThreadingHTTPServer` (`http://127.0.0.1:<port>`, shut down cleanly upon completion)
-- **Audit Timestamp**: `2026-12-06T17:11:54.029466+00:00`
+- **Audit Timestamp**: `2026-12-06T17:22:04.847973+00:00`
 - **Viewports Audited**: `360x800` (mobile), `412x915` (Android), `1440x900` (desktop)
 - **Pages Audited**:
   1. `index.html`
@@ -47,8 +47,10 @@
   - `0` `console.error`, `0` uncaught `pageerror` exceptions, and `0` failed requests across all 12 runs.
 - **Localization Check (Zero Dubai / UAE / AED / Toolhub)**:
   - `0` matches for `Dubai`, `UAE`, `AED`, or `Toolhub` in rendered visible body text (`document.body.innerText`) across all 4 pages × 3 viewports.
-- **Footer Credit Badge (`Crafted by INFINITE`)**:
-  - Present and visible across all 4 pages × 3 viewports.
+- **Footer Credit Badge (`.infinite-credit-badge`)**:
+  - Verified across all 4 pages × 3 viewports (`12 / 12`): `href="https://infiniteweb.dev/"`, `rel="noopener"` (no `nofollow`), text `"Design by Infinite Web Design ↗"`, `290.55px × 44px` (`scrollWidth === clientWidth === 289px`), fitting cleanly inside the viewport (`left: 16px, right: 306.55px` at `360px`/`412px`; `left: 999.45px, right: 1290px` at `1440px`) without wrapping or clipping.
+- **JSON-LD Structured Data (`script[type="application/ld+json"]`)**:
+  - All 5 JSON-LD blocks across the 4 pages (`index.html`: 2 blocks; `services.html`: 1 block; `about.html`: 1 block; `contact.html`: 1 block) parsed cleanly as valid JSON, and every page references `Infinite Web Design` (`https://infiniteweb.dev/`).
 
 ---
 
