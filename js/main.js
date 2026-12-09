@@ -312,8 +312,8 @@ const BLOG_ARTICLES = {
       <p>Knowing standard local LKR rates before booking helps you avoid surprise add-on charges on site. Here is how Business Bay prices residential and office AC care in Colombo:</p>
       <h4>Standard LKR Service Tiers</h4>
       <ul>
-        <li><strong>14-Point Routine Service (From LKR 3,500 / unit):</strong> Filter wash, indoor/outdoor coil brush-down, drain line flush, amp draw check, and thermostat calibration.</li>
-        <li><strong>Waterproof Bag Jet Wash (From LKR 4,500 / unit):</strong> Full high-pressure chemical-safe wash inside a waterproof collection jacket, ideal for musty odors, damp mold, or weak airflow.</li>
+        <li><strong>14-Point Routine Service:</strong> Filter wash, indoor/outdoor coil brush-down, drain line flush, amp draw check, and thermostat calibration.</li>
+        <li><strong>Waterproof Bag Jet Wash:</strong> Full high-pressure chemical-safe wash inside a waterproof collection jacket, ideal for musty odors, damp mold, or weak airflow.</li>
         <li><strong>Refrigerant Top-Up &amp; Leak Check:</strong> Quoted upfront in LKR only after pressure-testing with calibrated R32 / R410A gauges.</li>
       </ul>
       <p>Every visit includes a written LKR estimate before we start, and you pay only after testing the cooling.</p>
@@ -916,7 +916,6 @@ function openServiceModal(key) {
   bodyEl.innerHTML = `
     <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px;">
       <span class="review-badge">${data.badge}</span>
-      ${data.pricing ? `<span class="review-badge" style="background:#EEF6FF;color:#004A99;font-weight:700;">${data.pricing}</span>` : ''}
       <span class="review-badge" style="background:#F4F7FA;color:#06142B;">${data.response}</span>
       <span class="review-badge" style="background:#F4F7FA;color:#004A99;">${data.warranty}</span>
     </div>
