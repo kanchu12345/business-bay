@@ -9,7 +9,7 @@ const SERVICE_DATA = {
     badge: '14-Point Check',
     pricing: 'LKR 3,500 – LKR 7,500 per unit',
     response: '60 – 90 mins per unit (Same-day Colombo dispatch)',
-    warranty: '90-day workmanship warranty',
+    warranty: '',
     description:
       'Designed for Sri Lanka’s humid tropical climate and coastal salt air, our 14-point service keeps inverter PCBs, blower wheels, and outdoor condensers running at peak efficiency across Colombo 01–15, Dehiwala, Mount Lavinia, Kandy, and Galle.',
     highlights: [
@@ -28,7 +28,7 @@ const SERVICE_DATA = {
     badge: 'Multi-Skilled',
     pricing: 'LKR 3,000 – LKR 12,000 per job',
     response: 'Same-day or next-day scheduled slot',
-    warranty: '90-day workmanship warranty',
+    warranty: '',
     description:
       'Monsoon humidity frequently causes teak and mahogany doors to swell and kitchen cabinetry hinges to sag. Our carpenters and multi-trade handymen handle precision fixes cleanly.',
     highlights: [
@@ -47,7 +47,7 @@ const SERVICE_DATA = {
     badge: 'Zero Mess',
     pricing: 'LKR 3,500 – LKR 15,000 (excl. major pumps)',
     response: '60 – 90 min emergency response in Colombo',
-    warranty: '90-day service warranty · 6-month OEM parts warranty',
+    warranty: '6-month OEM parts warranty',
     description:
       'From noisy booster pumps and low top-floor water pressure to blocked monsoon gullies and dripping concealed valves, we resolve plumbing faults without unnecessary wall breaking.',
     highlights: [
@@ -85,7 +85,7 @@ const SERVICE_DATA = {
     badge: 'CEB & IET Compliant',
     pricing: 'LKR 3,500 – LKR 18,000 per job',
     response: 'Same-day fault resolution',
-    warranty: '90-day workmanship · 6-month genuine breaker warranty',
+    warranty: '6-month genuine breaker warranty',
     description:
       'Grid voltage fluctuations and tropical thunderstorms demand safe earthing and properly rated distribution boards. Our licensed electricians keep your family and equipment protected.',
     highlights: [
@@ -123,7 +123,7 @@ const SERVICE_DATA = {
     badge: 'Structural Care',
     pricing: 'LKR 5,500 – LKR 25,000 per job',
     response: '1 – 3 days scheduled',
-    warranty: '90-day structural & adhesion warranty',
+    warranty: '',
     description:
       'From popped porcelain tiles caused by thermal expansion to spalling boundary wall plaster, our masons match finishes cleanly and use polymer-modified adhesives.',
     highlights: [
@@ -142,7 +142,7 @@ const SERVICE_DATA = {
     badge: 'Same-Day Fix',
     pricing: 'LKR 3,500 – LKR 11,500 (excl. heating element)',
     response: 'Same-day repair across Colombo & Kandy',
-    warranty: '90-day service · 6-month OEM element warranty',
+    warranty: '6-month OEM element warranty',
     description:
       'Mineral scale buildup and tripping thermal cutouts are the top causes of lukewarm water or tripping breakers. We service all major storage, instant, and solar water heaters safely.',
     highlights: [
@@ -199,7 +199,7 @@ const SERVICE_DATA = {
     badge: 'Yield Optimization',
     pricing: 'LKR 4,500 – LKR 16,500 per visit',
     response: 'Same-day diagnostic visit',
-    warranty: '90-day service warranty',
+    warranty: '',
     description:
       'Dust, bird droppings, and coastal salt film can cut rooftop solar yield by up to 25%. We clean panels safely with soft deionized brushes and optimize hybrid inverter backup settings.',
     highlights: [
@@ -218,7 +218,7 @@ const SERVICE_DATA = {
     badge: 'Security & Wi-Fi',
     pricing: 'LKR 4,000 – LKR 15,000 per point / service',
     response: 'Same-day or next-day installation',
-    warranty: '90-day cabling & termination warranty',
+    warranty: '',
     description:
       'Keep your Colombo residence, Kandy villa, or office connected and secure with weather-sealed outdoor conduits, surge-protected NVR racks, and reliable mobile viewing.',
     highlights: [
@@ -237,7 +237,7 @@ const SERVICE_DATA = {
     badge: 'Most Popular',
     pricing: 'From LKR 36,000 / year',
     response: '24/7 Priority Colombo Dispatch',
-    warranty: '90-day workmanship · 6-month OEM parts warranty',
+    warranty: '6-month OEM parts warranty',
     description:
       'Protect your Sri Lankan home, apartment, or commercial office from unexpected monsoon leaks, electrical trips, and AC breakdowns with scheduled quarterly AC & MEP inspections, overhead tank cleaning, and zero labor callout fees.',
     highlights: [
@@ -255,7 +255,7 @@ const SERVICE_DATA = {
     badge: 'Deep Hygiene',
     pricing: 'From LKR 4,500 per unit',
     response: 'Same-day service available',
-    warranty: '90-day workmanship warranty',
+    warranty: '',
     description:
       'Using a sealed waterproof catch-bag so your walls and furniture stay spotless, we jet-wash the evaporator fins, blower drum, and drain pan to restore full airflow.',
     highlights: [
@@ -916,7 +916,7 @@ function openServiceModal(key) {
     <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px;">
       <span class="review-badge">${data.badge}</span>
       <span class="review-badge" style="background:#F4F7FA;color:#06142B;">${data.response}</span>
-      <span class="review-badge" style="background:#F4F7FA;color:#004A99;">${data.warranty}</span>
+      ${data.warranty ? `<span class="review-badge" style="background:#F4F7FA;color:#004A99;">${data.warranty}</span>` : ''}
     </div>
     <p style="margin-top:0;color:#1E293B;">${data.description}</p>
     <h4 style="margin:16px 0 10px;color:#06142B;font-size:0.95rem;text-transform:uppercase;letter-spacing:0.04em;">What Is Included</h4>
