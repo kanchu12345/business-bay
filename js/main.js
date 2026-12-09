@@ -763,7 +763,6 @@ function initReviews() {
       <article class="review-card" data-animate="fade-up" style="--anim-delay: ${Math.min(idx * 60, 300)}ms;">
         <div>
           <div class="review-card-head">
-            <span class="review-stars" aria-label="${r.rating} out of 5 stars">${'★'.repeat(r.rating)}${'☆'.repeat(5 - r.rating)}</span>
             <span class="review-badge">${r.categoryLabel}</span>
           </div>
           <p class="review-text">“${r.text}”</p>
